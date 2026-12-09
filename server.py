@@ -1,4 +1,4 @@
-import random
+import os, random
 from datetime import datetime, timezone
 from fastapi import FastAPI, Depends, HTTPException
 from fastapi.responses import FileResponse
@@ -8,13 +8,17 @@ from sqlalchemy.orm import declarative_base, sessionmaker, Session
 from sympy import sympify, simplify
 from sympy.core.sympify import SympifyError
 
-DATABASE_URL = "sqlite:///./math_science_dealings.db"
-engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
+DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./math_science_dealings.db")
+if DATABASE_URL.startswith("postgres://"):
+    DATABASE_URL = DATABASE_URL.replace("postgres://", "postgresql://", 1)
+
+connect_args = {"check_same_thread": False} if DATABASE_URL.startswith("sqlite") else {}
+engine = create_engine(DATABASE_URL, connect_args=connect_args)
 SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
 Base = declarative_base()
 
 app = FastAPI(title="Math and Science Dealings API")
-TUTOR_ADMIN_PIN = "1234"
+TUTOR_ADMIN_PIN = os.getenv("TUTOR_ADMIN_PIN", "1234")
 
 class Student(Base):
     __tablename__ = "students"
@@ -86,9 +90,7 @@ def seed_sample_questions():
             t = Topic(grade=grade, subject=subj, name=tname)
             db.add(t)
             db.flush()
-            q = Question(topic_id=t.id, marks=marks, prompt=prompt, answer_type=atype,
-                         correct_answer=ans, hints=hints, full_solution=sol)
-            db.add(q)
+            db.add(Question(topic_id=t.id, marks=marks, prompt=prompt, answer_type=atype, correct_answer=ans, hints=hints, full_solution=sol))
         db.commit()
     db.close()
 
@@ -159,39 +161,19 @@ def get_student_question(student_id: int, db: Session = Depends(get_db)):
     student = db.query(Student).filter(Student.id == student_id).first()
     if not student:
         raise HTTPException(status_code=404, detail="Student not found")
-
     topics = db.query(Topic).filter(Topic.grade == student.grade).all()
     if not topics:
         raise HTTPException(status_code=404, detail="No topics yet for this grade")
-
-    # Prioritize topics where this student has the lowest mastery
-    scored_topics = []
+    scored = []
     for t in topics:
-        m = db.query(StudentMastery).filter(
-            StudentMastery.student_id == student.id,
-            StudentMastery.topic_id == t.id
-        ).first()
-        scored_topics.append((m.mastery_score if m else 0.5, t))
-
-    scored_topics.sort(key=lambda item: item[0])
-    lowest_score = scored_topics[0][0]
-    weakest_candidates = [t for score, t in scored_topics if score == lowest_score]
-    chosen_topic = random.choice(weakest_candidates)
-
-    questions = db.query(Question).filter(Question.topic_id == chosen_topic.id).all()
-    q = random.choice(questions)
-
-    return {
-        "student_name": student.name,
-        "grade": student.grade,
-        "subject": chosen_topic.subject,
-        "topic_name": chosen_topic.name,
-        "current_mastery": round(lowest_score * 100),
-        "question_id": q.id,
-        "marks": q.marks,
-        "prompt": q.prompt,
-        "total_hints": len(q.hints)
-    }
+        m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id, StudentMastery.topic_id == t.id).first()
+        scored.append((m.mastery_score if m else 0.5, t))
+    scored.sort(key=lambda x: x[0])
+    lowest = scored[0][0]
+    chosen_topic = random.choice([t for s, t in scored if s == lowest])
+    q = random.choice(db.query(Question).filter(Question.topic_id == chosen_topic.id).all())
+    return {"student_name": student.name, "grade": student.grade, "subject": chosen_topic.subject, "topic_name": chosen_topic.name,
+            "current_mastery": round(lowest * 100), "question_id": q.id, "marks": q.marks, "prompt": q.prompt, "total_hints": len(q.hints)}
 
 @app.get("/questions/{question_id}/hint/{step}")
 def get_hint(question_id: int, step: int, db: Session = Depends(get_db)):
@@ -202,15 +184,10 @@ def get_hint(question_id: int, step: int, db: Session = Depends(get_db)):
 def submit_answer(payload: SubmitAttempt, db: Session = Depends(get_db)):
     q = db.query(Question).filter(Question.id == payload.question_id).first()
     is_correct = grade_answer(payload.submitted_answer, q.correct_answer, q.answer_type)
-
-    m = db.query(StudentMastery).filter(
-        StudentMastery.student_id == payload.student_id,
-        StudentMastery.topic_id == q.topic_id
-    ).first()
+    m = db.query(StudentMastery).filter(StudentMastery.student_id == payload.student_id, StudentMastery.topic_id == q.topic_id).first()
     if not m:
         m = StudentMastery(student_id=payload.student_id, topic_id=q.topic_id, mastery_score=0.5, attempts=0)
         db.add(m)
-
     m.attempts += 1
     if is_correct:
         m.mastery_score = min(1.0, round(m.mastery_score + max(0.05, 0.15 - payload.hints_used * 0.04), 2))
@@ -226,47 +203,19 @@ def submit_answer(payload: SubmitAttempt, db: Session = Depends(get_db)):
 def admin_add_question(payload: AdminQuestionCreate, db: Session = Depends(get_db)):
     if payload.pin != TUTOR_ADMIN_PIN:
         raise HTTPException(status_code=401, detail="Invalid Tutor PIN")
-    topic = db.query(Topic).filter(
-        Topic.grade == payload.grade,
-        Topic.subject == payload.subject,
-        Topic.name.ilike(payload.topic_name.strip())
-    ).first()
+    topic = db.query(Topic).filter(Topic.grade == payload.grade, Topic.subject == payload.subject, Topic.name.ilike(payload.topic_name.strip())).first()
     if not topic:
         topic = Topic(grade=payload.grade, subject=payload.subject, name=payload.topic_name.strip())
         db.add(topic)
         db.flush()
-    q = Question(
-        topic_id=topic.id,
-        marks=payload.marks,
-        prompt=payload.prompt.strip(),
-        answer_type=payload.answer_type,
-        correct_answer=payload.correct_answer.strip(),
-        hints=payload.hints,
-        full_solution=payload.full_solution.strip()
-    )
+    q = Question(topic_id=topic.id, marks=payload.marks, prompt=payload.prompt.strip(), answer_type=payload.answer_type,
+                 correct_answer=payload.correct_answer.strip(), hints=payload.hints, full_solution=payload.full_solution.strip())
     db.add(q)
     db.commit()
     db.refresh(q)
     return {"question_id": q.id, "topic_name": topic.name}
 
-
 @app.get("/admin/progress")
 def admin_student_progress(pin: str, db: Session = Depends(get_db)):
     if pin != TUTOR_ADMIN_PIN:
         raise HTTPException(status_code=401, detail="Invalid Tutor PIN")
-    rows = db.query(StudentMastery, Student, Topic).join(
-        Student, StudentMastery.student_id == Student.id
-    ).join(
-        Topic, StudentMastery.topic_id == Topic.id
-    ).all()
-    return [
-        {
-            "student_name": s.name,
-            "grade": s.grade,
-            "subject": t.subject,
-            "topic": t.name,
-            "mastery_percent": round(m.mastery_score * 100),
-            "attempts": m.attempts
-        }
-        for m, s, t in rows
-    ]
