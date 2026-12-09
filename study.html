@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math and Science Dealings | Grade 8–11</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; padding: 16px; max-width: 480px; margin: auto; }
+    .card { background: #1e293b; border-radius: 12px; padding: 18px; margin-top: 14px; }
+    .badge { background: #2563eb; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+    select, input { width: 100%; padding: 12px; margin-top: 10px; border-radius: 8px; border: 1px solid #475569; background: #0f172a; color: white; font-size: 16px; box-sizing: border-box; }
+    button { width: 100%; padding: 12px; margin-top: 10px; border-radius: 8px; border: none; font-weight: 700; font-size: 15px; cursor: pointer; }
+    .btn-primary { background: #22c55e; color: #052e16; }
+    .btn-hint { background: #334155; color: #e2e8f0; }
+    .box { margin-top: 12px; padding: 12px; border-radius: 8px; background: #0f172a; font-size: 14px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <h2 style="margin-bottom:2px;">Math and Science Dealings</h2>
+  <p style="margin-top:0; font-size:13px; color:#94a3b8;">CAPS Grade 8–11 Past Paper Practice</p>
+
+  <div id="loginCard" class="card">
+    <h3 style="margin-top:0;">Start Practicing</h3>
+    <input id="studentName" placeholder="Your Full Name (e.g. Thabo Mokoena)" />
+    <input id="studentPhone" placeholder="WhatsApp Number (e.g. 0821234567)" />
+    <select id="gradeSelect">
+      <option value="8">Grade 8</option>
+      <option value="9">Grade 9</option>
+      <option value="10" selected>Grade 10</option>
+      <option value="11">Grade 11</option>
+    </select>
+    <button class="btn-primary" onclick="startSession()">Start Studying</button>
+  </div>
+
+  <div id="practiceCard" class="card" style="display:none;">
+    <span class="badge" id="meta">Loading...</span>
+    <p id="mastery" style="font-size:13px; color:#94a3b8; margin-top:8px;"></p>
+    <p id="prompt" style="font-size: 18px; font-weight: 600; margin-top: 12px;"></p>
+    <button class="btn-hint" id="hintBtn" onclick="loadHint()">Need a Hint?</button>
+    <div id="hintsBox"></div>
+    <input id="answerInput" placeholder="Type your answer here..." />
+    <button class="btn-primary" onclick="submitAns()">Submit Answer</button>
+    <div id="resultBox"></div>
+  </div>
+
+  <script>
+    let studentId = null;
+    let currentQ = null;
+    let hintStep = 0;
+
+    async function startSession() {
+      const name = document.getElementById('studentName').value;
+      const phone = document.getElementById('studentPhone').value;
+      const grade = Number(document.getElementById('gradeSelect').value);
+      if (!name || !phone) { alert('Please enter your name and WhatsApp number'); return; }
+
+      const res = await fetch('/students/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: name, phone: phone, grade: grade })
+      });
+      const data = await res.json();
+      studentId = data.student_id;
+      document.getElementById('loginCard').style.display = 'none';
+      document.getElementById('practiceCard').style.display = 'block';
+      loadQuestion();
+    }
+
+    async function loadQuestion() {
+      hintStep = 0;
+      document.getElementById('hintsBox').innerHTML = '';
+      document.getElementById('resultBox').innerHTML = '';
+      document.getElementById('answerInput').value = '';
+
+      const res = await fetch('/practice/student/' + studentId);
+      const data = await res.json();
+      currentQ = data;
+      document.getElementById('meta').innerText = data.student_name + ' • Gr ' + data.grade + ' ' + data.subject + ' (' + data.marks + ' marks)';
+      document.getElementById('mastery').innerText = 'Topic: ' + data.topic_name + ' | Your Mastery: ' + data.current_mastery + '%';
+      document.getElementById('prompt').innerText = data.prompt;
+      document.getElementById('hintBtn').innerText = 'Need a Hint? (0/' + data.total_hints + ' used)';
+    }
+
+    async function loadHint() {
+      if (!currentQ || hintStep >= currentQ.total_hints) return;
+      hintStep++;
+      const res = await fetch('/questions/' + currentQ.question_id + '/hint/' + hintStep);
+      const data = await res.json();
+      document.getElementById('hintsBox').innerHTML += '<div class="box"><b>Hint ' + data.hint_number + ':</b> ' + data.hint + '</div>';
+      document.getElementById('hintBtn').innerText = 'Need a Hint? (' + hintStep + '/' + currentQ.total_hints + ' used)';
+    }
+
+    async function submitAns() {
+      const ans = document.getElementById('answerInput').value;
+      if (!ans) return;
+      const res = await fetch('/attempts/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ student_id: studentId, question_id: currentQ.question_id, submitted_answer: ans, hints_used: hintStep })
+      });
+      const data = await res.json();
+      const color = data.is_correct ? '#22c55e' : '#ef4444';
+      const title = data.is_correct ? 'Correct!' : 'Not quite yet';
+      document.getElementById('resultBox').innerHTML =
+        '<div class="box" style="border: 1px solid ' + color + '">' +
+        '<b style="color:' + color + '">' + title + '</b><br/>' +
+        'Your New Mastery: <b>' + Math.round(data.new_mastery_score * 100) + '%</b><br/>' +
+        '<i>' + data.recommendation + '</i><hr style="border-color:#334155"/>' +
+        '<b>Full Memo:</b><br/>' + data.full_solution +
+        '<button class="btn-hint" style="margin-top:12px;" onclick="loadQuestion()">Next Question</button>' +
+        '</div>';
+    }
+  </script>
+</body>
