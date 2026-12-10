@@ -221,22 +221,33 @@ def login_or_register(payload: StudentLogin, db: Session = Depends(get_db)):
     return {"student_id": student.id, "name": student.name, "grade": student.grade}
 
 
+@app.get("/topics/{grade}")
+def list_topics(grade: int, db: Session = Depends(get_db)):
+    topics = db.query(Topic).filter(Topic.grade == grade).order_by(Topic.id).all()
+    return {"topics": [{"id": t.id, "subject": t.subject, "name": t.name} for t in topics]}
+
 @app.get("/practice/student/{student_id}")
-def get_student_question(student_id: int, exclude_id: int | None = None, db: Session = Depends(get_db)):
+def get_student_question(student_id: int, exclude_id: int | None = None, topic_id: int | None = None, db: Session = Depends(get_db)):
     student = db.query(Student).filter(Student.id == student_id).first()
     if not student:
         raise HTTPException(status_code=404, detail="Student not found")
-    topics = db.query(Topic).filter(Topic.grade == student.grade).all()
-    if not topics:
-        raise HTTPException(status_code=404, detail="No topics yet for this grade")
-    scored = list()
-    for t in topics:
-        m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id,
-                                            StudentMastery.topic_id == t.id).first()
-        scored.append((m.mastery_score if m else 0.5, t))
-    scored.sort(key=lambda x: x[0])
-    lowest = scored[0][0]
-    chosen_topic = random.choice([t for s, t in scored if s == lowest])
+    if topic_id:
+        chosen_topic = db.query(Topic).filter(Topic.id == topic_id).first()
+        if not chosen_topic:
+            raise HTTPException(status_code=404, detail="Topic not found")
+        m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id, StudentMastery.topic_id == chosen_topic.id).first()
+        lowest = m.mastery_score if m else 0.5
+    else:
+        topics = db.query(Topic).filter(Topic.grade == student.grade).all()
+        if not topics:
+            raise HTTPException(status_code=404, detail="No topics yet for this grade")
+        scored = list()
+        for t in topics:
+            m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id, StudentMastery.topic_id == t.id).first()
+            scored.append((m.mastery_score if m else 0.5, t))
+        scored.sort(key=lambda x: x[0])
+        lowest = scored[0][0]
+        chosen_topic = random.choice([t for s, t in scored if s == lowest])
     questions = db.query(Question).filter(Question.topic_id == chosen_topic.id).all()
     if exclude_id and len(questions) > 1:
         questions = [q for q in questions if q.id != exclude_id]
