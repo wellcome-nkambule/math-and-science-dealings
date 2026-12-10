@@ -57,7 +57,6 @@
     <div id="hintsBox"></div>
 
     <div class="symbol-bar" aria-label="Math, Physics and Chemistry Symbols">
-      <!-- Row 1: Powers, Roots & Operators -->
       <button type="button" class="sym-btn" onclick="insertSymbol('²')">x²</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('³')">x³</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('⁻¹')">⁻¹</button>
@@ -69,8 +68,6 @@
       <button type="button" class="sym-btn" onclick="insertSymbol('÷')">÷</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('×10^')">×10^</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('±')">±</button>
-
-      <!-- Row 2: Angles, Trig & Greek Letters -->
       <button type="button" class="sym-btn" onclick="insertSymbol('°')">°</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('θ')">θ</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('α')">α</button>
@@ -81,8 +78,6 @@
       <button type="button" class="sym-btn" onclick="insertSymbol('Φ')">Φ</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('ε')">ε</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('Ω')">Ω</button>
-
-      <!-- Row 3: Physics Units & Relations -->
       <button type="button" class="sym-btn" onclick="insertSymbol('m·s⁻¹')">m·s⁻¹</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('m·s⁻²')">m·s⁻²</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('N·C⁻¹')">N·C⁻¹</button>
@@ -91,8 +86,6 @@
       <button type="button" class="sym-btn" onclick="insertSymbol('≤')">≤</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('≥')">≥</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('→')">→</button>
-
-      <!-- Row 4: Chemistry Subscripts, Ions & Units -->
       <button type="button" class="sym-btn" onclick="insertSymbol('₂')">₂</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('₃')">₃</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('₄')">₄</button>
@@ -107,7 +100,6 @@
       <button type="button" class="sym-btn" onclick="insertSymbol('mol·dm⁻³')">mol·dm⁻³</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('kJ·mol⁻¹')">kJ·mol⁻¹</button>
     </div>
-
     <input id="answerInput" placeholder="Type your answer here..." />
     <button class="btn-primary" onclick="submitAns()">Submit Answer</button>
     <div id="resultBox"></div>
@@ -181,3 +173,50 @@
       const data = await res.json();
       currentQ = data;
 
+      document.getElementById('meta').innerText = data.student_name + ' • Gr ' + data.grade + ' ' + data.subject + ' (' + data.marks + ' marks)';
+      document.getElementById('mastery').innerText = 'Topic: ' + data.topic_name + ' | Your Mastery: ' + data.current_mastery + '%';
+
+      const guideBox = document.getElementById('guideBox');
+      if (data.topic_notes) {
+        guideBox.style.display = 'block';
+        document.getElementById('guideContent').innerText = data.topic_notes;
+      } else {
+        guideBox.style.display = 'none';
+      }
+
+      document.getElementById('prompt').innerText = data.prompt;
+      document.getElementById('hintBtn').innerText = 'Need a Hint? (0/' + data.total_hints + ' used)';
+    }
+
+    async function loadHint() {
+      if (!currentQ || hintStep >= currentQ.total_hints) return;
+      hintStep++;
+      const res = await fetch('/questions/' + currentQ.question_id + '/hint/' + hintStep);
+      const data = await res.json();
+      document.getElementById('hintsBox').innerHTML += '<div class="box"><b>Hint ' + data.hint_number + ':</b> ' + data.hint + '</div>';
+      document.getElementById('hintBtn').innerText = 'Need a Hint? (' + hintStep + '/' + currentQ.total_hints + ' used)';
+    }
+
+    async function submitAns() {
+      const ans = document.getElementById('answerInput').value;
+      if (!ans) return;
+      const res = await fetch('/attempts/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ student_id: studentId, question_id: currentQ.question_id, submitted_answer: ans, hints_used: hintStep })
+      });
+      const data = await res.json();
+      const color = data.is_correct ? '#22c55e' : '#ef4444';
+      const title = data.is_correct ? 'Correct!' : 'Not quite yet';
+      document.getElementById('resultBox').innerHTML =
+        '<div class="box" style="border: 1px solid ' + color + '">' +
+        '<b style="color:' + color + '">' + title + '</b><br/>' +
+        'Your New Mastery: <b>' + Math.round(data.new_mastery_score * 100) + '%</b><br/>' +
+        '<i>' + data.recommendation + '</i><hr style="border-color:#334155"/>' +
+        '<b>Full Memo:</b><br/>' + data.full_solution +
+        '<button class="btn-hint" style="margin-top:12px;" onclick="loadQuestion()">Next Question</button>' +
+        '</div>';
+    }
+  </script>
+</body>
+</html>
