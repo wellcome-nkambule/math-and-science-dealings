@@ -3,4 +3,4 @@ uvicorn
 sqlalchemy
 pydantic
 sympy
-psycopg2-binary
+psycopg
