@@ -268,11 +268,7 @@ def get_student_question(student_id: int, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="No topics yet for this grade")
     scored = []
     for t in topics:
-        m = (
-            db.query(StudentMastery)
-            .filter(StudentMastery.student_id == student.id, StudentMastery.topic_id == t.id)
-            .first()
-        )
+        m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id, StudentMastery.topic_id == t.id).first()
         scored.append((m.mastery_score if m else 0.5, t))
     scored.sort(key=lambda x: x[0])
     lowest = scored[0][0]
@@ -303,3 +299,72 @@ def get_hint(question_id: int, step: int, db: Session = Depends(get_db)):
 def submit_answer(payload: SubmitAttempt, db: Session = Depends(get_db)):
     q = db.query(Question).filter(Question.id == payload.question_id).first()
     if not q:
+        raise HTTPException(status_code=404, detail="Question not found")
+    is_correct = grade_answer(payload.submitted_answer, q.correct_answer, q.answer_type)
+    m = db.query(StudentMastery).filter(StudentMastery.student_id == payload.student_id, StudentMastery.topic_id == q.topic_id).first()
+    if not m:
+        m = StudentMastery(student_id=payload.student_id, topic_id=q.topic_id, mastery_score=0.5, attempts=0)
+        db.add(m)
+    m.attempts += 1
+    if is_correct:
+        m.mastery_score = min(1.0, round(m.mastery_score + max(0.05, 0.15 - payload.hints_used * 0.04), 2))
+        rec = "Awesome! Your personal mastery score climbed."
+    else:
+        m.mastery_score = max(0.0, round(m.mastery_score - 0.12, 2))
+        rec = "Check the step-by-step memo below and try another one."
+    m.updated_at = datetime.now(timezone.utc)
+    db.commit()
+    return {
+        "is_correct": is_correct,
+        "new_mastery_score": m.mastery_score,
+        "recommendation": rec,
+        "full_solution": q.full_solution,
+    }
+
+
+@app.post("/admin/questions")
+def admin_add_question(payload: AdminQuestionCreate, db: Session = Depends(get_db)):
+    if payload.pin != TUTOR_ADMIN_PIN:
+        raise HTTPException(status_code=401, detail="Invalid Tutor PIN")
+    topic = db.query(Topic).filter(Topic.grade == payload.grade, Topic.subject == payload.subject, Topic.name.ilike(payload.topic_name.strip())).first()
+    if not topic:
+        topic = Topic(grade=payload.grade, subject=payload.subject, name=payload.topic_name.strip())
+        db.add(topic)
+        db.flush()
+    q = Question(
+        topic_id=topic.id,
+        marks=payload.marks,
+        prompt=payload.prompt.strip(),
+        answer_type=payload.answer_type,
+        correct_answer=payload.correct_answer.strip(),
+        hints=payload.hints,
+        full_solution=payload.full_solution.strip(),
+    )
+    db.add(q)
+    db.commit()
+    db.refresh(q)
+    return {"question_id": q.id, "topic_name": topic.name}
+
+
+@app.get("/admin/progress")
+def admin_student_progress(pin: str, db: Session = Depends(get_db)):
+    if pin != TUTOR_ADMIN_PIN:
+        raise HTTPException(status_code=401, detail="Invalid Tutor PIN")
+    records = db.query(StudentMastery).all()
+    results = list()
+    for r in records:
+        student = db.query(Student).filter(Student.id == r.student_id).first()
+        topic = db.query(Topic).filter(Topic.id == r.topic_id).first()
+        if student and topic:
+            results.append({
+                "student_name": student.name,
+                "phone": student.phone,
+                "grade": student.grade,
+                "subject": topic.subject,
+                "topic_name": topic.name,
+                "mastery_percent": round(r.mastery_score * 100),
+                "attempts": r.attempts,
+                "updated_at": r.updated_at.isoformat() if r.updated_at else None,
+            })
+    return {"progress": results}
+
