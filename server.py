@@ -119,7 +119,7 @@ def seed_sample_questions():
                  (4, "A 240 V kettle has a power rating of 1500 W. Calculate the resistance of its heating element in Ohms.", "numeric", "38.4", ["R = V² / P.", "R = 240² / 1500."], "R = 57600 / 1500 = 38,4 Ω"),
              ]),
         ]
-                for grade, subj, tname, notes, questions in topics_data:
+        for grade, subj, tname, notes, questions in topics_data:
             topic = db.query(Topic).filter(Topic.grade == grade, Topic.subject == subj, Topic.name == tname).first()
             if not topic:
                 topic = Topic(grade=grade, subject=subj, name=tname, notes=notes)
@@ -130,19 +130,24 @@ def seed_sample_questions():
             for marks, prompt, atype, ans, hints, sol in questions:
                 exists = db.query(Question).filter(Question.topic_id == topic.id, Question.prompt == prompt).first()
                 if not exists:
-                    db.add(Question(topic_id=topic.id, marks=marks, prompt=prompt, answer_type=atype, correct_answer=ans, hints=hints, full_solution=sol))
+                    db.add(
+                        Question(topic_id=topic.id, marks=marks, prompt=prompt, answer_type=atype, correct_answer=ans,
+                                 hints=hints, full_solution=sol))
         db.commit()
     finally:
         db.close()
+
 
 seed_sample_questions()
 
 TRANSFORMATIONS = standard_transformations + (implicit_multiplication_application,)
 
+
 def clean_math_input(raw: str) -> str:
     if "=" in raw:
         raw = raw.split("=")[-1]
     return raw.strip().replace("^", "**")
+
 
 def grade_answer(student_ans: str, correct_ans: str, answer_type: str) -> bool:
     s_clean = clean_math_input(student_ans)
@@ -164,16 +169,19 @@ def grade_answer(student_ans: str, correct_ans: str, answer_type: str) -> bool:
             return False
     return s_clean.lower() == c_clean.lower()
 
+
 class StudentLogin(BaseModel):
     name: str
     phone: str
     grade: int
+
 
 class SubmitAttempt(BaseModel):
     student_id: int
     question_id: int
     submitted_answer: str
     hints_used: int = 0
+
 
 class AdminQuestionCreate(BaseModel):
     pin: str
@@ -187,13 +195,16 @@ class AdminQuestionCreate(BaseModel):
     hints: list[str] = list()
     full_solution: str
 
+
 @app.get("/")
 def home():
     return FileResponse("study.html")
 
+
 @app.get("/admin")
 def admin_page():
     return FileResponse("admin.html")
+
 
 @app.post("/students/login")
 def login_or_register(payload: StudentLogin, db: Session = Depends(get_db)):
@@ -209,6 +220,7 @@ def login_or_register(payload: StudentLogin, db: Session = Depends(get_db)):
         db.commit()
     return {"student_id": student.id, "name": student.name, "grade": student.grade}
 
+
 @app.get("/practice/student/{student_id}")
 def get_student_question(student_id: int, exclude_id: int | None = None, db: Session = Depends(get_db)):
     student = db.query(Student).filter(Student.id == student_id).first()
@@ -219,7 +231,8 @@ def get_student_question(student_id: int, exclude_id: int | None = None, db: Ses
         raise HTTPException(status_code=404, detail="No topics yet for this grade")
     scored = list()
     for t in topics:
-        m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id, StudentMastery.topic_id == t.id).first()
+        m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id,
+                                            StudentMastery.topic_id == t.id).first()
         scored.append((m.mastery_score if m else 0.5, t))
     scored.sort(key=lambda x: x[0])
     lowest = scored[0][0]
@@ -241,6 +254,7 @@ def get_student_question(student_id: int, exclude_id: int | None = None, db: Ses
         "total_hints": len(q.hints),
     }
 
+
 @app.get("/questions/{question_id}/hint/{step}")
 def get_hint(question_id: int, step: int, db: Session = Depends(get_db)):
     q = db.query(Question).filter(Question.id == question_id).first()
@@ -248,13 +262,15 @@ def get_hint(question_id: int, step: int, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="Hint not found")
     return {"hint_number": step, "total_hints": len(q.hints), "hint": q.hints[step - 1]}
 
+
 @app.post("/attempts/submit")
 def submit_answer(payload: SubmitAttempt, db: Session = Depends(get_db)):
     q = db.query(Question).filter(Question.id == payload.question_id).first()
     if not q:
         raise HTTPException(status_code=404, detail="Question not found")
     is_correct = grade_answer(payload.submitted_answer, q.correct_answer, q.answer_type)
-    m = db.query(StudentMastery).filter(StudentMastery.student_id == payload.student_id, StudentMastery.topic_id == q.topic_id).first()
+    m = db.query(StudentMastery).filter(StudentMastery.student_id == payload.student_id,
+                                        StudentMastery.topic_id == q.topic_id).first()
     if not m:
         m = StudentMastery(student_id=payload.student_id, topic_id=q.topic_id, mastery_score=0.5, attempts=0)
         db.add(m)
@@ -267,22 +283,28 @@ def submit_answer(payload: SubmitAttempt, db: Session = Depends(get_db)):
         rec = "Check the step-by-step memo below and try another one."
     m.updated_at = datetime.now(timezone.utc)
     db.commit()
-    return {"is_correct": is_correct, "new_mastery_score": m.mastery_score, "recommendation": rec, "full_solution": q.full_solution}
+    return {"is_correct": is_correct, "new_mastery_score": m.mastery_score, "recommendation": rec,
+            "full_solution": q.full_solution}
+
 
 @app.post("/admin/questions")
 def admin_add_question(payload: AdminQuestionCreate, db: Session = Depends(get_db)):
     if payload.pin != TUTOR_ADMIN_PIN:
         raise HTTPException(status_code=401, detail="Invalid Tutor PIN")
-    topic = db.query(Topic).filter(Topic.grade == payload.grade, Topic.subject == payload.subject, Topic.name.ilike(payload.topic_name.strip())).first()
+    topic = db.query(Topic).filter(Topic.grade == payload.grade, Topic.subject == payload.subject,
+                                   Topic.name.ilike(payload.topic_name.strip())).first()
     if not topic:
         topic = Topic(grade=payload.grade, subject=payload.subject, name=payload.topic_name.strip())
         db.add(topic)
         db.flush()
-    q = Question(topic_id=topic.id, marks=payload.marks, prompt=payload.prompt.strip(), answer_type=payload.answer_type, correct_answer=payload.correct_answer.strip(), hints=payload.hints, full_solution=payload.full_solution.strip())
+    q = Question(topic_id=topic.id, marks=payload.marks, prompt=payload.prompt.strip(), answer_type=payload.answer_type,
+                 correct_answer=payload.correct_answer.strip(), hints=payload.hints,
+                 full_solution=payload.full_solution.strip())
     db.add(q)
     db.commit()
     db.refresh(q)
     return {"question_id": q.id, "topic_name": topic.name}
+
 
 @app.get("/admin/progress")
 def admin_student_progress(pin: str, db: Session = Depends(get_db)):
@@ -294,6 +316,8 @@ def admin_student_progress(pin: str, db: Session = Depends(get_db)):
         student = db.query(Student).filter(Student.id == r.student_id).first()
         topic = db.query(Topic).filter(Topic.id == r.topic_id).first()
         if student and topic:
-            results.append({"student_name": student.name, "phone": student.phone, "grade": student.grade, "subject": topic.subject, "topic_name": topic.name, "mastery_percent": round(r.mastery_score * 100), "attempts": r.attempts, "updated_at": r.updated_at.isoformat() if r.updated_at else None})
+            results.append(
+                {"student_name": student.name, "phone": student.phone, "grade": student.grade, "subject": topic.subject,
+                 "topic_name": topic.name, "mastery_percent": round(r.mastery_score * 100), "attempts": r.attempts,
+                 "updated_at": r.updated_at.isoformat() if r.updated_at else None})
     return {"progress": results}
-
