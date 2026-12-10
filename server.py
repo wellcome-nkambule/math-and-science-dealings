@@ -118,6 +118,98 @@ def seed_sample_questions():
                  (4, "Two resistors of 4 Ω and 12 Ω are connected in parallel. Calculate their equivalent resistance in Ohms.", "numeric", "3", ["1/Rp = 1/4 + 1/12 = 4/12.", "Rp = 12 / 4."], "1/Rp = 4/12 -> Rp = 3 Ω"),
                  (4, "A 240 V kettle has a power rating of 1500 W. Calculate the resistance of its heating element in Ohms.", "numeric", "38.4", ["R = V² / P.", "R = 240² / 1500."], "R = 57600 / 1500 = 38,4 Ω"),
              ]),
+            (11, "Chemistry (Paper 2)", "3. Atomic Combinations",
+             "• Covalent Bond: Sharing of valence electron pairs between non-metal atoms.\n• VSEPR Shapes: Linear (AX₂), Bent/Angular (AX₂E₂, e.g. H₂O), Trigonal Planar (AX₃), Trigonal Pyramidal (AX₃E, e.g. NH₃), Tetrahedral (AX₄, e.g. CH₄).\n• Electronegativity Difference (ΔEN): 0 = Non-polar covalent; 0,1–2,0 = Polar covalent; >2,1 = Ionic.\n• Symmetrical molecules with polar bonds (like CO₂ and CCl₄) are NON-POLAR overall.",
+             [
+                 (3, "Calculate the electronegativity difference between Hydrogen (2,1) and Oxygen (3,5).", "numeric",
+                  "1.4", ["Subtract the smaller electronegativity from the larger one.", "3,5 - 2,1."],
+                  "ΔEN = 3,5 - 2,1 = 1,4 (strong polar covalent bond)."),
+                 (3, "Use VSEPR theory to state the molecular shape of ammonia (NH₃).", "text", "trigonal pyramidal",
+                  ["Nitrogen has 3 bonding pairs and 1 lone pair (AX₃E).",
+                   "The lone pair pushes the 3 H atoms downward into a pyramid."],
+                  "Trigonal pyramidal (general formula AX₃E: 3 bonding pairs + 1 lone pair)."),
+                 (3, "State whether a carbon dioxide (CO₂) molecule is polar or non-polar.", "text", "non-polar",
+                  ["CO₂ is linear and completely symmetrical (O=C=O).",
+                   "The two equal bond dipoles cancel each other out."],
+                  "Non-polar (although C=O bonds are polar, the linear shape is symmetrical)."),
+             ]),
+            (11, "Chemistry (Paper 2)", "4. Intermolecular Forces",
+             "• Interatomic (intramolecular) forces hold atoms together inside a molecule; Intermolecular forces (IMFs) act between molecules.\n• Types of IMFs: Ion-dipole (salt in water), Hydrogen bonding (H bonded to N, O, or F), Dipole-dipole (polar molecules), Induced dipole / London forces (non-polar molecules).\n• Stronger IMFs = higher boiling/melting point, higher viscosity, and slower evaporation.",
+             [
+                 (3, "Name the strongest type of intermolecular force present between water (H₂O) molecules.", "text",
+                  "hydrogen bonding",
+                  ["Water has H atoms covalently bonded directly to highly electronegative Oxygen atoms.",
+                   "This is a special, strong type of dipole-dipole force."], "Hydrogen bonding (or hydrogen bonds)."),
+                 (3, "Name the only intermolecular force found between non-polar methane (CH₄) molecules.", "text",
+                  "induced dipole", ["Methane is tetrahedral and non-polar.",
+                                     "Non-polar molecules only have temporary/momentary dipoles."],
+                  "Induced dipole forces (also accepted: London forces / dispersion forces)."),
+             ]),
+            (11, "Chemistry (Paper 2)", "7. Ideal Gases",
+             "• Convert Celsius to Kelvin: T(K) = T(°C) + 273.\n• Boyle's Law (constant T): p₁V₁ = p₂V₂ | Charles' Law (constant p): V₁/T₁ = V₂/T₂ | Gay-Lussac (constant V): p₁/T₁ = p₂/T₂.\n• General Gas Equation: p₁V₁/T₁ = p₂V₂/T₂.\n• Ideal Gas Equation: pV = nRT (SI units required: p in Pa, V in m³, T in K, R = 8,314 J·K⁻¹·mol⁻¹).",
+             [
+                 (4,
+                  "A sample of helium occupies 160 cm³ at 100 kPa. If the pressure is lowered to 80 kPa at constant temperature, calculate the new volume in cm³.",
+                  "numeric", "200", ["Use Boyle's Law: p₁V₁ = p₂V₂.", "(100)(160) = (80)V₂."],
+                  "V₂ = (100 × 160) / 80 = 200 cm³"),
+                 (4, "Convert a temperature of 27 °C into Kelvin (K).", "numeric", "300",
+                  ["Use T(K) = T(°C) + 273.", "27 + 273."], "T = 27 + 273 = 300 K"),
+                 (5,
+                  "2 moles of O₂ gas occupy 0,025 m³ at a temperature of 313 K. Calculate the pressure in Pascals (Pa) using R = 8,314 J·K⁻¹·mol⁻¹.",
+                  "numeric", "208182.56", ["Use pV = nRT rearranged as p = nRT / V.", "p = (2 × 8,314 × 313) / 0,025."],
+                  "p = (2 × 8,314 × 313) / 0,025 = 5204,564 / 0,025 = 208 182,56 Pa"),
+             ]),
+            (11, "Chemistry (Paper 2)", "8. Quantitative Aspects of Chemical Change",
+             "• Moles: n = m / M | Molar gas volume at STP: V = 22,4 × n (in dm³).\n• Concentration: C = n / V (in mol·dm⁻³; divide cm³ by 1000 for dm³).\n• Titration: (C_a · V_a) / n_a = (C_b · V_b) / n_b.\n• % Yield = (actual yield / theoretical yield) × 100 | % Purity = (mass of pure compound / mass of sample) × 100.",
+             [
+                 (3, "Calculate the volume (in dm³) occupied by 2,3 mol of hydrogen gas (H₂) at STP.", "numeric",
+                  "51.52", ["At STP, 1 mol of gas occupies 22,4 dm³.", "Multiply 2,3 mol by 22,4."],
+                  "V = 22,4 × 2,3 = 51,52 dm³"),
+                 (4,
+                  "25 cm³ of 0,2 mol·dm⁻³ HCl neutralises 15 cm³ of NaOH (1:1 mole ratio). Calculate the concentration of NaOH in mol·dm⁻³ (round to 2 decimal places).",
+                  "numeric", "0.33", ["Use Ca·Va / na = Cb·Vb / nb with na = 1 and nb = 1.", "(0,2 × 25) = Cb × 15."],
+                  "Cb = (0,2 × 25) / 15 = 5 / 15 = 0,33 mol·dm⁻³"),
+                 (4,
+                  "A 5 g impure shell sample contains 2,7 g of pure CaCO₃. Calculate the percentage purity of the shell.",
+                  "numeric", "54",
+                  ["% purity = (mass of pure compound / total sample mass) × 100.", "(2,7 / 5) × 100."],
+                  "% purity = (2,7 / 5) × 100 = 54%"),
+             ]),
+            (11, "Chemistry (Paper 2)", "12. Energy and Chemical Change",
+             "• Bond breaking absorbs energy; bond forming releases energy.\n• Heat of Reaction: ΔH = E_products - E_reactants.\n• Exothermic: Releases heat (ΔH < 0, negative). Endothermic: Absorbs heat (ΔH > 0, positive).\n• Activation Energy (Ea): Minimum energy needed to start a reaction (E_activated_complex - E_reactants).",
+             [
+                 (3,
+                  "In a reaction, the energy of the reactants is 45 kJ and the energy of the products is 10 kJ. Calculate ΔH in kJ.",
+                  "numeric", "-35", ["Use ΔH = E_products - E_reactants.", "10 - 45."],
+                  "ΔH = 10 kJ - 45 kJ = -35 kJ (exothermic)"),
+                 (3,
+                  "If the reactants have 45 kJ of energy and the activated complex has 103 kJ of energy, calculate the activation energy in kJ.",
+                  "numeric", "58", ["Activation energy = E(activated complex) - E(reactants).", "103 - 45."],
+                  "Ea = 103 kJ - 45 kJ = 58 kJ"),
+             ]),
+            (11, "Chemistry (Paper 2)", "13. Acids, Bases & Redox Reactions",
+             "• Brønsted-Lowry: Acid = proton (H⁺) donor; Base = proton (H⁺) acceptor. Ampholyte (e.g. H₂O, HCO₃⁻) can act as both.\n• Acid + Metal Hydroxide -> Salt + H₂O | Acid + Metal Carbonate -> Salt + H₂O + CO₂.\n• Redox (OIL RIG): Oxidation Is Loss of electrons (oxidation number increases); Reduction Is Gain (oxidation number decreases).",
+             [
+                 (3, "Determine the oxidation number of sulfur (S) in the sulfate ion (SO₄²⁻).", "numeric", "6",
+                  ["Oxygen has an oxidation number of -2 (4 × -2 = -8).", "x + (-8) = -2."],
+                  "x + 4(-2) = -2 -> x - 8 = -2 -> x = +6"),
+                 (3, "Determine the oxidation number of nitrogen (N) in ammonia (NH₃).", "numeric", "-3",
+                  ["Hydrogen has an oxidation number of +1 (3 × +1 = +3).", "x + 3 = 0."], "x + 3(+1) = 0 -> x = -3"),
+             ]),
+            (11, "Chemistry (Paper 2)", "14. The Lithosphere",
+             "• Lithosphere: Solid outermost shell of the Earth (crust + upper mantle).\n• Ore: Rock containing valuable minerals profitable to mine.\n• Gold Extraction (Cyanidation): Crushed ore + NaCN + O₂ + H₂O oxidises gold into solution; Zinc dust is then added to precipitate pure gold (reduction).",
+             [
+                 (2,
+                  "What is the name given to a volume of rock that contains valuable minerals profitable for mining?",
+                  "text", "ore",
+                  ["It is a 3-letter word starting with 'o'.", "Examples include gold-bearing rock or hematite."],
+                  "Ore"),
+                 (3, "Which metal dust is added to a gold-cyanide solution to displace and precipitate pure gold?",
+                  "text", "zinc",
+                  ["This metal acts as a reducing agent to replace gold in solution.", "Its chemical symbol is Zn."],
+                  "Zinc (Zn)"),
+             ]),
+
         ]
         for grade, subj, tname, notes, questions in topics_data:
             topic = db.query(Topic).filter(Topic.grade == grade, Topic.subject == subj, Topic.name == tname).first()
@@ -164,6 +256,12 @@ def clean_math_input(raw: str) -> str:
     return raw.strip()
 
 
+def normalize_chem_text(raw: str) -> str:
+    subscripts = {"₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4", "₅": "5", "₆": "6", "₇": "7", "₈": "8", "₉": "9"}
+    for old, new in subscripts.items():
+        raw = raw.replace(old, new)
+    return " ".join(raw.strip().lower().split())
+
 
 def grade_answer(student_ans: str, correct_ans: str, answer_type: str) -> bool:
     s_clean = clean_math_input(student_ans)
@@ -183,7 +281,8 @@ def grade_answer(student_ans: str, correct_ans: str, answer_type: str) -> bool:
             return abs(float(num_only) - float(c_clean)) <= 0.05
         except ValueError:
             return False
-    return s_clean.lower() == c_clean.lower()
+    return normalize_chem_text(student_ans) == normalize_chem_text(correct_ans)
+
 
 
 class StudentLogin(BaseModel):
