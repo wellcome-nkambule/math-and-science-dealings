@@ -16,6 +16,9 @@
     details.guide { margin-top: 12px; padding: 12px; border-radius: 8px; background: #0f172a; border: 1px solid #3b82f6; font-size: 14px; line-height: 1.5; }
     details.guide summary { font-weight: 700; color: #60a5fa; cursor: pointer; }
     .guide-text { margin-top: 8px; white-space: pre-line; color: #e2e8f0; }
+    .symbol-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .sym-btn { width: auto; padding: 6px 10px; margin-top: 0; border-radius: 6px; background: #334155; color: #f8fafc; font-size: 14px; font-weight: 600; border: 1px solid #475569; }
+    .sym-btn:hover { background: #475569; }
   </style>
 </head>
 <body>
@@ -52,6 +55,23 @@
     <p id="prompt" style="font-size: 18px; font-weight: 600; margin-top: 14px;"></p>
     <button class="btn-hint" id="hintBtn" onclick="loadHint()">Need a Hint?</button>
     <div id="hintsBox"></div>
+
+    <div class="symbol-bar" aria-label="Math and Science Symbols">
+      <button type="button" class="sym-btn" onclick="insertSymbol('²')">x²</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('³')">x³</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('^')">^</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('√(')">√</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('×')">×</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('÷')">÷</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('×10^')">×10^</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('°')">°</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('θ')">θ</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('π')">π</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('Δ')">Δ</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('Ω')">Ω</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('μ')">μ</button>
+    </div>
+
     <input id="answerInput" placeholder="Type your answer here..." />
     <button class="btn-primary" onclick="submitAns()">Submit Answer</button>
     <div id="resultBox"></div>
@@ -61,6 +81,15 @@
     let studentId = null;
     let currentQ = null;
     let hintStep = 0;
+
+    function insertSymbol(sym) {
+      const input = document.getElementById('answerInput');
+      const start = input.selectionStart || input.value.length;
+      const end = input.selectionEnd || input.value.length;
+      input.value = input.value.substring(0, start) + sym + input.value.substring(end);
+      input.focus();
+      input.setSelectionRange(start + sym.length, start + sym.length);
+    }
 
     async function startSession() {
       const name = document.getElementById('studentName').value;
