@@ -56,20 +56,40 @@
     <button class="btn-hint" id="hintBtn" onclick="loadHint()">Need a Hint?</button>
     <div id="hintsBox"></div>
 
-    <div class="symbol-bar" aria-label="Math and Science Symbols">
+      <div class="symbol-bar" aria-label="Math and Science Symbols">
+      <!-- Row 1: Powers, Roots & Operators -->
       <button type="button" class="sym-btn" onclick="insertSymbol('²')">x²</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('³')">x³</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('⁻¹')">⁻¹</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('⁻²')">⁻²</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('^')">^</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('√(')">√</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('×')">×</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('÷')">÷</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('×10^')">×10^</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('±')">±</button>
+
+      <!-- Row 2: Angles, Trig & Greek Letters -->
       <button type="button" class="sym-btn" onclick="insertSymbol('°')">°</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('θ')">θ</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('α')">α</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('π')">π</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('Δ')">Δ</button>
-      <button type="button" class="sym-btn" onclick="insertSymbol('Ω')">Ω</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('λ')">λ</button>
       <button type="button" class="sym-btn" onclick="insertSymbol('μ')">μ</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('Φ')">Φ</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('ε')">ε</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('Ω')">Ω</button>
+
+      <!-- Row 3: Physics Units & Relations -->
+      <button type="button" class="sym-btn" onclick="insertSymbol('m·s⁻¹')">m·s⁻¹</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('m·s⁻²')">m·s⁻²</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('N·C⁻¹')">N·C⁻¹</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('·')">·</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('∝')">∝</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('≤')">≤</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('≥')">≥</button>
+      <button type="button" class="sym-btn" onclick="insertSymbol('→')">→</button>
     </div>
 
     <input id="answerInput" placeholder="Type your answer here..." />
