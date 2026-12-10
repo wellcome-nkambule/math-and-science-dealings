@@ -37,6 +37,11 @@
 
   <div id="practiceCard" class="card" style="display:none;">
     <span class="badge" id="meta">Loading...</span>
+
+    <select id="topicSelect" onchange="changeTopic()" style="display:none;">
+      <option value="">🎯 Smart Practice (Weakest Topic First)</option>
+    </select>
+
     <p id="mastery" style="font-size:13px; color:#94a3b8; margin-top:8px;"></p>
 
     <details id="guideBox" class="guide" open>
@@ -70,8 +75,30 @@
       });
       const data = await res.json();
       studentId = data.student_id;
+
+      const select = document.getElementById('topicSelect');
+      select.value = '';
+      if (grade === 11) {
+        const topicRes = await fetch('/topics/11');
+        const topicData = await topicRes.json();
+        select.innerHTML = '<option value="">🎯 Smart Practice (Weakest Physics Topic)</option>';
+        topicData.topics
+          .filter(t => t.subject === 'Physical Sciences')
+          .forEach(t => {
+            select.innerHTML += '<option value="' + t.id + '">' + t.name + '</option>';
+          });
+        select.style.display = 'block';
+      } else {
+        select.style.display = 'none';
+      }
+
       document.getElementById('loginCard').style.display = 'none';
       document.getElementById('practiceCard').style.display = 'block';
+      loadQuestion();
+    }
+
+    function changeTopic() {
+      currentQ = null;
       loadQuestion();
     }
 
@@ -81,11 +108,13 @@
       document.getElementById('resultBox').innerHTML = '';
       document.getElementById('answerInput').value = '';
 
-      const url = currentQ
-        ? '/practice/student/' + studentId + '?exclude_id=' + currentQ.question_id
-        : '/practice/student/' + studentId;
+      const selectedTopicId = document.getElementById('topicSelect').value;
+      const params = new URLSearchParams();
+      if (currentQ) params.append('exclude_id', currentQ.question_id);
+      if (selectedTopicId) params.append('topic_id', selectedTopicId);
 
-      const res = await fetch(url);
+      const queryStr = params.toString() ? '?' + params.toString() : '';
+      const res = await fetch('/practice/student/' + studentId + queryStr);
       const data = await res.json();
       currentQ = data;
 
