@@ -146,7 +146,19 @@ TRANSFORMATIONS = standard_transformations + (implicit_multiplication_applicatio
 def clean_math_input(raw: str) -> str:
     if "=" in raw:
         raw = raw.split("=")[-1]
-    return raw.strip().replace("^", "**")
+    replacements = {
+        "^": "**",
+        "²": "**2",
+        "³": "**3",
+        "×": "*",
+        "÷": "/",
+        "−": "-",
+        "√": "sqrt",
+    }
+    for old, new in replacements.items():
+        raw = raw.replace(old, new)
+    return raw.strip()
+
 
 
 def grade_answer(student_ans: str, correct_ans: str, answer_type: str) -> bool:
