@@ -150,10 +150,14 @@ def clean_math_input(raw: str) -> str:
         "^": "**",
         "²": "**2",
         "³": "**3",
+        "⁻¹": "**(-1)",
+        "⁻²": "**(-2)",
         "×": "*",
         "÷": "/",
         "−": "-",
         "√": "sqrt",
+        "π": "pi",
+        "·": "*",
     }
     for old, new in replacements.items():
         raw = raw.replace(old, new)
