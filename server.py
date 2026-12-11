@@ -9,6 +9,8 @@ from sqlalchemy.orm import declarative_base, sessionmaker, Session
 from sympy import simplify
 from sympy.parsing.sympy_parser import parse_expr, standard_transformations, implicit_multiplication_application
 
+from past_papers_g11 import PAST_PAPERS_G11
+
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./math_science_dealings.db")
 if DATABASE_URL.startswith("postgres://"):
     DATABASE_URL = DATABASE_URL.replace("postgres://", "postgresql://", 1)
@@ -21,6 +23,7 @@ Base = declarative_base()
 app = FastAPI(title="Math and Science Dealings API")
 TUTOR_ADMIN_PIN = os.getenv("TUTOR_ADMIN_PIN", "1234")
 
+
 class Student(Base):
     __tablename__ = "students"
     id = Column(Integer, primary_key=True)
@@ -29,6 +32,7 @@ class Student(Base):
     grade = Column(Integer, nullable=False)
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
 
+
 class Topic(Base):
     __tablename__ = "topics"
     id = Column(Integer, primary_key=True)
@@ -36,6 +40,7 @@ class Topic(Base):
     subject = Column(String, nullable=False)
     name = Column(String, nullable=False)
     notes = Column(String, default="")
+
 
 class Question(Base):
     __tablename__ = "questions"
@@ -48,6 +53,7 @@ class Question(Base):
     hints = Column(JSON, default=list)
     full_solution = Column(String, nullable=False)
 
+
 class StudentMastery(Base):
     __tablename__ = "student_mastery"
     id = Column(Integer, primary_key=True)
@@ -57,9 +63,11 @@ class StudentMastery(Base):
     attempts = Column(Integer, default=0)
     updated_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
 
+
 Base.metadata.create_all(bind=engine)
 with engine.begin() as conn:
     conn.execute(text("ALTER TABLE topics ADD COLUMN IF NOT EXISTS notes VARCHAR DEFAULT '';"))
+
 
 def get_db():
     db = SessionLocal()
@@ -67,7 +75,6 @@ def get_db():
         yield db
     finally:
         db.close()
-
 def seed_sample_questions():
     db = SessionLocal()
     try:
@@ -209,8 +216,8 @@ def seed_sample_questions():
                   ["This metal acts as a reducing agent to replace gold in solution.", "Its chemical symbol is Zn."],
                   "Zinc (Zn)"),
              ]),
-
         ]
+
         for grade, subj, tname, notes, questions in topics_data:
             topic = db.query(Topic).filter(Topic.grade == grade, Topic.subject == subj, Topic.name == tname).first()
             if not topic:
@@ -219,19 +226,27 @@ def seed_sample_questions():
                 db.flush()
             else:
                 topic.notes = notes
-            for marks, prompt, atype, ans, hints, sol in questions:
+
+            all_questions = questions + PAST_PAPERS_G11.get(tname, [])
+            for marks, prompt, atype, ans, hints, sol in all_questions:
                 exists = db.query(Question).filter(Question.topic_id == topic.id, Question.prompt == prompt).first()
                 if not exists:
                     db.add(
-                        Question(topic_id=topic.id, marks=marks, prompt=prompt, answer_type=atype, correct_answer=ans,
-                                 hints=hints, full_solution=sol))
+                        Question(
+                            topic_id=topic.id,
+                            marks=marks,
+                            prompt=prompt,
+                            answer_type=atype,
+                            correct_answer=ans,
+                            hints=hints,
+                            full_solution=sol,
+                        )
+                    )
         db.commit()
     finally:
         db.close()
 
-
 seed_sample_questions()
-
 TRANSFORMATIONS = standard_transformations + (implicit_multiplication_application,)
 
 
@@ -282,7 +297,6 @@ def grade_answer(student_ans: str, correct_ans: str, answer_type: str) -> bool:
         except ValueError:
             return False
     return normalize_chem_text(student_ans) == normalize_chem_text(correct_ans)
-
 
 
 class StudentLogin(BaseModel):
@@ -341,8 +355,10 @@ def list_topics(grade: int, db: Session = Depends(get_db)):
     topics = db.query(Topic).filter(Topic.grade == grade).order_by(Topic.id).all()
     return {"topics": [{"id": t.id, "subject": t.subject, "name": t.name} for t in topics]}
 
+
 @app.get("/practice/student/{student_id}")
-def get_student_question(student_id: int, exclude_id: int | None = None, topic_id: int | None = None, db: Session = Depends(get_db)):
+def get_student_question(student_id: int, exclude_id: int | None = None, topic_id: int | None = None,
+                         db: Session = Depends(get_db)):
     student = db.query(Student).filter(Student.id == student_id).first()
     if not student:
         raise HTTPException(status_code=404, detail="Student not found")
@@ -350,7 +366,8 @@ def get_student_question(student_id: int, exclude_id: int | None = None, topic_i
         chosen_topic = db.query(Topic).filter(Topic.id == topic_id).first()
         if not chosen_topic:
             raise HTTPException(status_code=404, detail="Topic not found")
-        m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id, StudentMastery.topic_id == chosen_topic.id).first()
+        m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id,
+                                            StudentMastery.topic_id == chosen_topic.id).first()
         lowest = m.mastery_score if m else 0.5
     else:
         topics = db.query(Topic).filter(Topic.grade == student.grade).all()
@@ -358,7 +375,8 @@ def get_student_question(student_id: int, exclude_id: int | None = None, topic_i
             raise HTTPException(status_code=404, detail="No topics yet for this grade")
         scored = list()
         for t in topics:
-            m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id, StudentMastery.topic_id == t.id).first()
+            m = db.query(StudentMastery).filter(StudentMastery.student_id == student.id,
+                                                StudentMastery.topic_id == t.id).first()
             scored.append((m.mastery_score if m else 0.5, t))
         scored.sort(key=lambda x: x[0])
         lowest = scored[0][0]
@@ -409,8 +427,12 @@ def submit_answer(payload: SubmitAttempt, db: Session = Depends(get_db)):
         rec = "Check the step-by-step memo below and try another one."
     m.updated_at = datetime.now(timezone.utc)
     db.commit()
-    return {"is_correct": is_correct, "new_mastery_score": m.mastery_score, "recommendation": rec,
-            "full_solution": q.full_solution}
+    return {
+        "is_correct": is_correct,
+        "new_mastery_score": m.mastery_score,
+        "recommendation": rec,
+        "full_solution": q.full_solution,
+    }
 
 
 @app.post("/admin/questions")
@@ -423,9 +445,15 @@ def admin_add_question(payload: AdminQuestionCreate, db: Session = Depends(get_d
         topic = Topic(grade=payload.grade, subject=payload.subject, name=payload.topic_name.strip())
         db.add(topic)
         db.flush()
-    q = Question(topic_id=topic.id, marks=payload.marks, prompt=payload.prompt.strip(), answer_type=payload.answer_type,
-                 correct_answer=payload.correct_answer.strip(), hints=payload.hints,
-                 full_solution=payload.full_solution.strip())
+    q = Question(
+        topic_id=topic.id,
+        marks=payload.marks,
+        prompt=payload.prompt.strip(),
+        answer_type=payload.answer_type,
+        correct_answer=payload.correct_answer.strip(),
+        hints=payload.hints,
+        full_solution=payload.full_solution.strip(),
+    )
     db.add(q)
     db.commit()
     db.refresh(q)
@@ -443,7 +471,16 @@ def admin_student_progress(pin: str, db: Session = Depends(get_db)):
         topic = db.query(Topic).filter(Topic.id == r.topic_id).first()
         if student and topic:
             results.append(
-                {"student_name": student.name, "phone": student.phone, "grade": student.grade, "subject": topic.subject,
-                 "topic_name": topic.name, "mastery_percent": round(r.mastery_score * 100), "attempts": r.attempts,
-                 "updated_at": r.updated_at.isoformat() if r.updated_at else None})
+                {
+                    "student_name": student.name,
+                    "phone": student.phone,
+                    "grade": student.grade,
+                    "subject": topic.subject,
+                    "topic_name": topic.name,
+                    "mastery_percent": round(r.mastery_score * 100),
+                    "attempts": r.attempts,
+                    "updated_at": r.updated_at.isoformat() if r.updated_at else None,
+                }
+            )
     return {"progress": results}
+
