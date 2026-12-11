@@ -3,13 +3,15 @@ import random
 from datetime import datetime, timezone
 from fastapi import FastAPI, Depends, HTTPException
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from sqlalchemy import Column, Integer, String, Float, DateTime, JSON, ForeignKey, create_engine, text
 from sqlalchemy.orm import declarative_base, sessionmaker, Session
 from sympy import simplify
 from sympy.parsing.sympy_parser import parse_expr, standard_transformations, implicit_multiplication_application
 
-from past_papers_g11 import PAST_PAPERS_G11
+from past_papers_g11 import PAST_PAPERS_G11, EXAM_PAPERS_P1
+
 
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./math_science_dealings.db")
 if DATABASE_URL.startswith("postgres://"):
@@ -21,6 +23,9 @@ SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
 Base = declarative_base()
 
 app = FastAPI(title="Math and Science Dealings API")
+os.makedirs("static/papers", exist_ok=True)
+app.mount("/static", StaticFiles(directory="static"), name="static")
+
 TUTOR_ADMIN_PIN = os.getenv("TUTOR_ADMIN_PIN", "1234")
 
 
@@ -350,6 +355,35 @@ def login_or_register(payload: StudentLogin, db: Session = Depends(get_db)):
     return {"student_id": student.id, "name": student.name, "grade": student.grade}
 
 
+
+@app.get("/exam-papers/p1")
+def get_p1_exam_papers(db: Session = Depends(get_db)):
+    structured = {}
+    for topic_name, papers in EXAM_PAPERS_P1.items():
+        topic = db.query(Topic).filter(Topic.grade == 11, Topic.name == topic_name).first()
+        if not topic:
+            continue
+        paper_list = list()
+        for p in papers:
+            q_items = list()
+            for marks, prompt, atype, ans, hints, sol in p["questions"]:
+                db_q = db.query(Question).filter(Question.topic_id == topic.id, Question.prompt == prompt).first()
+                if db_q:
+                    q_items.append({
+                        "question_id": db_q.id,
+                        "marks": db_q.marks,
+                        "prompt": db_q.prompt,
+                        "total_hints": len(db_q.hints),
+                    })
+            paper_list.append({
+                "paper_id": p["paper_id"],
+                "title": p["title"],
+                "image_url": p["image_url"],
+                "youtube_url": p["youtube_url"],
+                "questions": q_items,
+            })
+        structured[topic_name] = paper_list
+    return {"papers_by_topic": structured}
 @app.get("/topics/{grade}")
 def list_topics(grade: int, db: Session = Depends(get_db)):
     topics = db.query(Topic).filter(Topic.grade == grade).order_by(Topic.id).all()
@@ -483,4 +517,3 @@ def admin_student_progress(pin: str, db: Session = Depends(get_db)):
                 }
             )
     return {"progress": results}
-
