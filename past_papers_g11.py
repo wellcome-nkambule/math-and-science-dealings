@@ -4,44 +4,87 @@ EXAM_PAPERS_P1 = {
     "1. Vectors in Two Dimensions": [
         {
             "paper_id": "vec_p1",
-            "title": "DBE Nov 2023 Paper 1 (Q2)",
-            "image_url": "/static/papers/vec_nov2023_q2.png",
+            "title": "Grade 11 Exemplar Paper 1 (Q2 - Three Forces)",
+            "image_url": "/static/papers/vec_p1_three_forces.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2023 P1 Q2.1] Two perpendicular forces of 60 N East and 80 N North act simultaneously on a block. Calculate the magnitude of the resultant force in N.", "numeric", "100",
-                 ["Forces are perpendicular (90°).", "R = √(60² + 80²)."],
-                 "R = √(60² + 80²) = √(3600 + 6400) = √10000 = 100 N"),
-                (4, "[DBE Nov 2023 P1 Q2.2] Calculate the direction (angle θ in degrees North of East) of the resultant force (round to 2 decimal places).", "numeric", "53.13",
-                 ["Use tan(θ) = Fy / Fx = 80 / 60.", "θ = tan⁻¹(80 / 60)."],
-                 "tan(θ) = 80 / 60 = 1,333 -> θ = 53,13° North of East")
+                (2, "[Q2.1] Define the term 'resultant of a vector'.", "text", "single vector",
+                 ["Think about replacing two or more vectors with one vector.",
+                  "It has the same effect as all the original vectors acting together."],
+                 "The resultant of a vector is the single vector that has the same effect as two or more vectors acting together. (2)"),
+                (4,
+                 "[Q2.2] Calculate the magnitude of the resultant VERTICAL force (Ry) in N (round to 2 decimal places).",
+                 "numeric", "128.08",
+                 ["Take upwards as positive (+).",
+                  "Ry = T·sin(45°) + F·sin(20°) - w = 250·sin(45°) + 150·sin(20°) - 100."],
+                 "Rx = 250·cos(45°) - 150·cos(20°) = 176,78 - 140,95 = 35,82 N right.\nRy = 250·sin(45°) + 150·sin(20°) - 100 = 176,78 + 51,30 - 100 = 128,08 N upwards. (4)"),
+                (5,
+                 "[Q2.3] Determine the magnitude of the resultant force acting on the object in N (round to 2 decimal places).",
+                 "numeric", "133.00",
+                 ["Use Pythagoras: R = √(Rx² + Ry²).", "R = √(35,82² + 128,08²)."],
+                 "R = √(35,82² + 128,08²) = √(1283,07 + 16404,49) = 133,00 N.\nDirection: tan(θ) = 128,08 / 35,82 -> θ = 74,37° above the +x-axis (bearing 015,63°). (5)"),
+                (2, "[Q2.4] Give the magnitude (in N) of the force that can balance the system (equilibrant).",
+                 "numeric", "133.00",
+                 ["The balancing force (equilibrant) has the exact same magnitude as the resultant force.",
+                  "Its direction is opposite (bearing 195,63°)."],
+                 "Magnitude = 133,00 N at a bearing of 195,63° (74,37° below the negative x-axis). (2)")
             ]
         },
         {
             "paper_id": "vec_p2",
-            "title": "DBE Nov 2022 Paper 1 (Q2)",
-            "image_url": "/static/papers/vec_nov2022_q2.png",
+            "title": "Grade 11 Draft Paper 1 (Q2 - Bald Eagle)",
+            "image_url": "/static/papers/vec_p2_eagle.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2022 P1 Q2.1] A force of 120 N acts at an angle of 35° above the positive x-axis. Calculate the magnitude of the horizontal component (Fx) in N (round to 2 decimal places).", "numeric", "98.30",
-                 ["Use Fx = F·cos(θ).", "Fx = 120 × cos(35°)."],
-                 "Fx = F·cos(θ) = 120 × cos(35°) = 98,30 N"),
-                (4, "[DBE Nov 2022 P1 Q2.2] Calculate the magnitude of the vertical component (Fy) of the 120 N force in N (round to 2 decimal places).", "numeric", "68.83",
-                 ["Use Fy = F·sin(θ).", "Fy = 120 × sin(35°)."],
-                 "Fy = F·sin(θ) = 120 × sin(35°) = 68,83 N")
+                (2, "[Q2.1] What is the magnitude of the resultant force (in N) of the system?", "numeric", "0",
+                 ["The eagle is stationary on the rope.", "An object at rest is in translational equilibrium."],
+                 "0 N (the eagle is stationary / in equilibrium). (2)"),
+                (3, "[Q2.3] Calculate the weight of the 5 kg eagle in N (use g = 9,8 m·s⁻²).", "numeric", "49",
+                 ["Use w = m·g.", "w = 5 × 9,8."],
+                 "w = m·g = 5 × 9,8 = 49 N downwards. (3)"),
+                (4,
+                 "[Q2.4a] Calculate the magnitude of tension F1 (the rope at 30° to the right vertical pole) in N (round to 2 decimal places).",
+                 "numeric", "42.44",
+                 ["Angles 60° and 30° are measured from the vertical poles, so F1·sin(30°) = F2·sin(60°) and F1·cos(30°) + F2·cos(60°) = 49.",
+                  "Because 30° + 60° = 90°, F1 = w·cos(30°) = 49 × cos(30°)."],
+                 "Horizontal: F1·sin(30°) = F2·sin(60°) -> F1 = √3·F2\nVertical: F1·cos(30°) + F2·cos(60°) = 49\nF1 = 49·cos(30°) = 42,44 N. (4)"),
+                (2,
+                 "[Q2.4b] Calculate the magnitude of tension F2 (the rope at 60° to the left vertical pole) in N (round to 2 decimal places).",
+                 "numeric", "24.50",
+                 ["Use F2 = F1·sin(30°) / sin(60°) or F2 = w·cos(60°).", "F2 = 49 × cos(60°)."],
+                 "F2 = 49·cos(60°) = 24,50 N.")
             ]
         },
         {
             "paper_id": "vec_p3",
-            "title": "DBE Nov 2021 Paper 1 (Q2)",
-            "image_url": "/static/papers/vec_nov2021_q2.png",
+            "title": "Grade 11 Paper 1 (Q2 - Boy Pulling Sled)",
+            "image_url": "/static/papers/vec_p3_sled.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (5, "[DBE Nov 2021 P1 Q2.1] A 200 N block hangs in equilibrium from two ropes making angles of 30° and 60° with the horizontal ceiling. Calculate the tension in the 30° rope in N.", "numeric", "100",
-                 ["In equilibrium, T1 = W·sin(30°) for perpendicular ropes.", "T1 = 200 × sin(30°)."],
-                 "T1 = 200 × sin(30°) = 100 N")
+                (2, "[Q2.1] Define the term 'resultant force'.", "text", "single force",
+                 ["Replace all forces acting on the sled with one force.",
+                  "It produces the same effect as all the original forces acting together."],
+                 "The resultant force is the single force that has the same effect as two or more forces acting together. (2)"),
+                (2,
+                 "[Q2.3.1] Calculate the horizontal component of the 120 N tension in the rope (at 60° to the horizontal) in N.",
+                 "numeric", "60",
+                 ["Use Tx = T·cos(θ).", "Tx = 120 × cos(60°)."],
+                 "Tx = T·cos(60°) = 120 × cos(60°) = 60 N (to the left). (2)"),
+                (1,
+                 "[Q2.3.2] Calculate the vertical component of the 120 N tension in the rope in N (round to 2 decimal places).",
+                 "numeric", "103.92",
+                 ["Use Ty = T·sin(θ).", "Ty = 120 × sin(60°)."],
+                 "Ty = T·sin(60°) = 120 × sin(60°) = 103,92 N (upwards). (1)"),
+                (6,
+                 "[Q2.4] While moving at 2,5 m·s⁻¹ to the left, the boy lets go of the rope. Calculate the magnitude of the acceleration (in m·s⁻²) of the 70 kg sled while stopped by kinetic friction (μk = 0,23).",
+                 "numeric", "2.25",
+                 ["Once the rope is released, Ty = 0, so Normal force N = m·g = 70 × 9,8 = 686 N.",
+                  "Calculate fk = μk·N = 0,23 × 686, then use F_net = m·a."],
+                 "N = m·g = 70 × 9,8 = 686 N\nfk = μk·N = 0,23 × 686 = 157,78 N\nF_net = m·a -> 157,78 = 70·a -> a = 2,25 m·s⁻² (opposite to motion / to the right). (6)")
             ]
         }
     ],
+
     "2. Newton's Laws & Gravitation": [
         {
             "paper_id": "newt_p1",
