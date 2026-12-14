@@ -233,6 +233,13 @@ def seed_sample_questions():
                 topic.notes = notes
 
             all_questions = questions + PAST_PAPERS_G11.get(tname, [])
+            valid_prompts = {prompt for _, prompt, _, _, _, _ in all_questions}
+
+            db.query(Question).filter(
+                Question.topic_id == topic.id,
+                ~Question.prompt.in_(valid_prompts)
+            ).delete(synchronize_session=False)
+
             for marks, prompt, atype, ans, hints, sol in all_questions:
                 exists = db.query(Question).filter(Question.topic_id == topic.id, Question.prompt == prompt).first()
                 if not exists:
@@ -247,6 +254,7 @@ def seed_sample_questions():
                             full_solution=sol,
                         )
                     )
+
         db.commit()
     finally:
         db.close()
