@@ -254,6 +254,12 @@ def seed_sample_questions():
                             full_solution=sol,
                         )
                     )
+                else:
+                    exists.marks = marks
+                    exists.answer_type = atype
+                    exists.correct_answer = ans
+                    exists.hints = hints
+                    exists.full_solution = sol
 
         db.commit()
     finally:
