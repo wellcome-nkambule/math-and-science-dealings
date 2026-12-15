@@ -228,38 +228,550 @@ EXAM_PAPERS_P1 = {
     "2. Newton's Laws & Gravitation": [
         {
             "paper_id": "newt_p1",
-            "title": "DBE Nov 2023 Paper 1 (Q3)",
-            "image_url": "/static/papers/newt_nov2023_q3.png",
+            "title": "Grade 11 Draft Paper 1 (Q3 - 4 kg & 7 kg Blocks on Pulley)",
+            "image_url": "/static/papers/newt_p1_two_blocks_pulley.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2023 P1 Q3.2] A 15 kg crate rests on a rough horizontal surface with μk = 0,25. Calculate the magnitude of the kinetic frictional force in N (g = 9,8 m/s²).", "numeric", "36.75",
-                 ["N = m·g = 15 × 9,8 = 147 N.", "fk = μk × N = 0,25 × 147."],
-                 "N = 15 × 9,8 = 147 N -> fk = 0,25 × 147 = 36,75 N")
+                (
+                    2,
+                    "[Q3.1] State Newton's Second Law of motion in words.",
+                    "text",
+                    "net force",
+                    [
+                        "Relate net force, mass, and acceleration.",
+                        "When a net force acts on an object, it accelerates in the direction of the net force..."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: When a resultant/net force acts on an object, the object will accelerate in the direction of the net force at an acceleration directly proportional to the net force and inversely proportional to the mass of the object. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q3.3] Calculate the magnitude of the tension T (in N) in the string that joins the two blocks together (round to 2 decimal places).",
+                    "numeric",
+                    "30.39",
+                    [
+                        "First check Q3.2 Free-Body Diagram for the 4 kg block (4 marks): Weight (w) straight down, Normal (N) perpendicular up-left, Tension (T) up the slope, Kinetic friction (fk) down the slope.",
+                        "For Q3.3, apply F_net = m·a to the 7 kg block moving right: 51 - T - fk = m·a."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.2 + Q3.3]:\n"
+                    "• [Q3.2 Free-Body Diagram for 4 kg block - 4 marks]:\n"
+                    "  1. Weight (w / Fg) pointing straight downwards (✓)\n"
+                    "  2. Normal force (N) perpendicular to the inclined surface, upwards (✓)\n"
+                    "  3. Tension (T) parallel to the incline, pointing up the slope (✓)\n"
+                    "  4. Kinetic friction (fk) parallel to the incline, pointing down the slope (opposing motion) (✓)\n\n"
+                    "• [Q3.3 Tension Calculation - 3 marks]:\n"
+                    "  Consider the 7 kg block (take right as positive):\n"
+                    "  F_net = m·a (✓)\n"
+                    "  F_applied - T - fk = m·a\n"
+                    "  51 - T - 12 = (7)(1,23) (✓)\n"
+                    "  39 - T = 8,61\n"
+                    "  T = 39 - 8,61 = 30,39 N (✓)"
+                ),
+                (
+                    2,
+                    "[Q3.4] Calculate the magnitude of the net force (in N) acting on the 4 kg block (round to 2 decimal places).",
+                    "numeric",
+                    "4.92",
+                    [
+                        "Both blocks are joined by an inelastic string, so they share the same acceleration a = 1,23 m·s⁻².",
+                        "Use F_net = m·a with m = 4 kg."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• F_net = m·a (✓)\n"
+                    "• F_net = (4)(1,23) = 4,92 N (up the incline) (✓)"
+                ),
+                (
+                    6,
+                    "[Q3.5] Calculate the coefficient of kinetic friction (μk) between the 4 kg block and the 18° inclined surface (round to 2 decimal places).",
+                    "numeric",
+                    "0.36",
+                    [
+                        "Along the 18° incline (up-slope positive): T - Fg∥ - fk = F_net = 4,92 N, where Fg∥ = m·g·sin(18°).",
+                        "Find Normal force N = m·g·cos(18°), then use μk = fk / N."
+                    ],
+                    "STEP-BY-STEP MEMO [6 marks]:\n"
+                    "1. Find the parallel component of weight (Fg∥):\n"
+                    "   • Fg∥ = m·g·sin(18°) = (4)(9,8)·sin(18°) = 12,11 N down the slope (✓)\n\n"
+                    "2. Find kinetic friction (fk) using F_net = 4,92 N up the slope:\n"
+                    "   • T - Fg∥ - fk = F_net (✓)\n"
+                    "   • 30,39 - 12,11 - fk = 4,92 (✓)\n"
+                    "   • fk = 18,28 - 4,92 = 13,36 N down the slope (✓)\n\n"
+                    "3. Calculate Normal force (N) and μk:\n"
+                    "   • N = Fg⊥ = m·g·cos(18°) = (4)(9,8)·cos(18°) = 37,28 N (✓)\n"
+                    "   • fk = μk·N → 13,36 = μk(37,28)\n"
+                    "   • μk = 13,36 / 37,28 = 0,36 (✓)"
+                ),
+                (
+                    2,
+                    "[Q3.6] Identify a Newton's Third Law action-reaction pair which acts on the 7 kg block.",
+                    "text",
+                    "earth",
+                    [
+                        "Remember: both forces in a Newton's Third Law pair must involve the EXACT SAME TWO OBJECTS.",
+                        "Example: Earth pulling down on the 7 kg block vs. the 7 kg block pulling up on Earth."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Any ONE of the following pairs (✓✓):\n"
+                    "  - The downward gravitational force of Earth on the 7 kg block AND the upward gravitational force of the 7 kg block on Earth.\n"
+                    "  - The upward normal force of the horizontal surface on the 7 kg block AND the downward force of the 7 kg block on the surface.\n"
+                    "  - The force of the string on the 7 kg block AND the force of the 7 kg block on the string."
+                )
             ]
         },
         {
             "paper_id": "newt_p2",
-            "title": "DBE Nov 2022 Paper 1 (Q3)",
-            "image_url": "/static/papers/newt_nov2022_q3.png",
+            "title": "Grade 11 Draft Paper 1 (Q4 - Earth & Mars Gravitation)",
+            "image_url": "/static/papers/newt_p2_earth_mars.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (5, "[DBE Nov 2022 P1 Q3.3] A 4 kg block and a 6 kg block connected by a light inextensible string are pulled on a frictionless surface by a 50 N horizontal force. Calculate the acceleration of the system in m/s².", "numeric", "5",
-                 ["Total mass = 4 + 6 = 10 kg.", "a = F_net / m_total = 50 / 10."],
-                 "F_net = m_total × a -> 50 = (4 + 6)a -> a = 5 m/s²")
+                (
+                    2,
+                    "[Q4.1] State Newton's Law of Universal Gravitation in words.",
+                    "text",
+                    "product of their masses",
+                    [
+                        "Every body in the universe attracts every other body with a force...",
+                        "State how the force depends on the product of their masses and the square of the distance between their centres."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: Every body in the universe attracts every other body with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres. (✓✓)"
+                ),
+                (
+                    4,
+                    "[Q4.2] Calculate the force of attraction (in N) between Mars and Earth when their surfaces are 3,171 × 10¹¹ m apart (enter in scientific notation like 2.55e15).",
+                    "numeric",
+                    "2.55e15",
+                    [
+                        "CRITICAL TRAP: 3,171 × 10¹¹ m is the distance between their SURFACES. Add BOTH radii to get centre-to-centre distance r!",
+                        "r = (3,171 × 10¹¹) + (6,38 × 10⁶) + (3,4 × 10⁶) = 3,1710978 × 10¹¹ m. Use F = G·M1·M2 / r²."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "1. Calculate the centre-to-centre distance (r):\n"
+                    "   • r = d_surfaces + R_Earth + R_Mars\n"
+                    "   • r = (3,171 × 10¹¹) + (6,38 × 10⁶) + (3,4 × 10⁶) = 3,1710978 × 10¹¹ m (✓)\n\n"
+                    "2. Apply Newton's Law of Universal Gravitation:\n"
+                    "   • F = G·M1·M2 / r² (✓)\n"
+                    "   • F = (6,67 × 10⁻¹¹)(5,98 × 10²⁴)(6,417 × 10²³) / (3,1710978 × 10¹¹)² (✓)\n"
+                    "   • F = (2,5595 × 10³⁸) / (1,0056 × 10²³) = 2,55 × 10¹⁵ N (✓)"
+                ),
+                (
+                    3,
+                    "[Q4.3.1] Calculate the acceleration due to gravity (g) on the surface of Mars in m·s⁻² (round to 2 decimal places).",
+                    "numeric",
+                    "3.70",
+                    [
+                        "Use g = G·M / R² with M(Mars) = 6,417 × 10²³ kg and R(Mars) = 3,4 × 10⁶ m.",
+                        "G = 6,67 × 10⁻¹¹ N·m²·kg⁻²."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• g = G·M / R² (✓)\n"
+                    "• g = (6,67 × 10⁻¹¹)(6,417 × 10²³) / (3,4 × 10⁶)² (✓)\n"
+                    "• g = (4,2801 × 10¹³) / (1,156 × 10¹³) = 3,70 m·s⁻² (✓)"
+                ),
+                (
+                    3,
+                    "[Q4.3.2] How does the gravitational acceleration change as the Perseverance rover gets closer to the surface of Mars? Write only INCREASES, DECREASES or REMAINS THE SAME.",
+                    "text",
+                    "increases",
+                    [
+                        "Look at g = G·M / r²: as the rover descends, the distance r to the centre of Mars gets smaller.",
+                        "Also check Q4.3.3 explanation (2 marks): g is inversely proportional to r² (g ∝ 1/r²)."
+                    ],
+                    "STEP-BY-STEP MEMO [Q4.3.2 + Q4.3.3]:\n"
+                    "• [Q4.3.2 - 1 mark]: INCREASES (✓)\n"
+                    "• [Q4.3.3 Explanation - 2 marks]:\n"
+                    "  - Gravitational acceleration is inversely proportional to the square of the distance from the centre of Mars (g ∝ 1/r²). (✓)\n"
+                    "  - As the rover gets closer to the surface, the distance (r) decreases, so the gravitational acceleration increases. (✓)"
+                )
             ]
         },
         {
             "paper_id": "newt_p3",
-            "title": "DBE Nov 2021 Paper 1 (Q4)",
-            "image_url": "/static/papers/newt_nov2021_q4.png",
+            "title": "Grade 11 Paper 1 (Q3 - Friction Experiment Table)",
+            "image_url": "/static/papers/newt_p3_friction_table.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2021 P1 Q4.1] Planet X has twice the mass of Earth and the same radius as Earth. If a rock weighs 500 N on Earth, calculate its weight on Planet X in N.", "numeric", "1000",
-                 ["Fg = G·M·m / r².", "Doubling M doubles Fg."],
-                 "Fg(Planet X) = 2 × 500 = 1000 N")
+                (
+                    2,
+                    "[Q3.2] State the relationship between the kinetic frictional force (fk) and the normal force (N) as shown on the plotted graphs.",
+                    "text",
+                    "directly proportional",
+                    [
+                        "First note Q3.1 Graph (5 marks): Straight lines passing through the origin (0;0) with fk on the y-axis and N on the x-axis.",
+                        "When N doubles from 2 N to 4 N, fk doubles from 0,84 N to 1,68 N."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.1 + Q3.2]:\n"
+                    "• [Q3.1 Graph Drawing - 5 marks]:\n"
+                    "  - Correct axis labels with units: Frictional force (N) on y-axis vs Normal force (N) on x-axis (✓)\n"
+                    "  - Appropriate uniform scale on both axes (✓)\n"
+                    "  - All 3 points accurately plotted for fs(max) and fk (✓✓)\n"
+                    "  - Two straight lines of best fit passing through the origin (0;0), clearly labelled (✓)\n\n"
+                    "• [Q3.2 Relationship - 2 marks]:\n"
+                    "  - Kinetic frictional force (fk) is directly proportional to the normal force (N). (✓)\n"
+                    "  - Explanation: The graph is a straight line passing through the origin (0;0) / the ratio fk/N is constant (0,42). (✓)"
+                ),
+                (
+                    3,
+                    "[Q3.3] Calculate the coefficient of static friction (μs) using the values for fs(max) from the table/graph.",
+                    "numeric",
+                    "0.6",
+                    [
+                        "The gradient of the fs(max) vs N graph equals μs = Δfs(max) / ΔN.",
+                        "For example, using Reading 3: μs = 2,4 / 4."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• μs = gradient = Δfs(max) / ΔN (✓)\n"
+                    "• μs = (2,4 - 0) / (4 - 0) = 2,4 / 4 (✓)\n"
+                    "• μs = 0,6 (no unit) (✓)"
+                ),
+                (
+                    2,
+                    "[Q3.4] Explain why the gradient of the kinetic friction graph is less steep than the graph for maximum static friction.",
+                    "text",
+                    "smaller",
+                    [
+                        "The gradient of each graph represents the coefficient of friction (μk vs μs).",
+                        "Compare the size of fk to fs(max) (or μk to μs) for the same normal force."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• For the same normal force, kinetic friction (fk) is always smaller than maximum static friction (fs,max) (or μk < μs). (✓)\n"
+                    "• Since the gradient equals the coefficient of friction (μ = f/N), a smaller frictional force gives a smaller gradient (less steep line). (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "newt_p4",
+            "title": "Grade 11 Paper 1 (Q4 - Pulley System & Cut String T1)",
+            "image_url": "/static/papers/newt_p4_pulley_cut_string.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q4.1] State Newton's First Law of motion in words.",
+                    "text",
+                    "constant velocity",
+                    [
+                        "An object remains at rest or continues moving at a constant velocity...",
+                        "...unless acted upon by a non-zero resultant/net force."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: A body will remain in its state of rest or motion at constant velocity unless a non-zero resultant/net force acts on it. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q4.3] Calculate the tension in string T2 (in N) before string T1 is cut (g = 9,8 m·s⁻²).",
+                    "numeric",
+                    "49",
+                    [
+                        "First check Q4.2 Free-Body Diagram for Block A (4 marks): Weight (w) down, Normal (N) perpendicular up-right, Tension T2 up the slope, Tension T1 down the slope.",
+                        "Before T1 is cut, the 5 kg Block B hangs stationary in equilibrium, so T2 = w(B) = m·g."
+                    ],
+                    "STEP-BY-STEP MEMO [Q4.2 + Q4.3]:\n"
+                    "• [Q4.2 Free-Body Diagram for Block A - 4 marks]:\n"
+                    "  1. Weight (w / Fg) straight downwards (✓)\n"
+                    "  2. Normal force (N) perpendicular to the 25° incline, upwards (✓)\n"
+                    "  3. Tension T2 parallel to the incline, pointing up the slope (✓)\n"
+                    "  4. Tension T1 parallel to the incline, pointing down the slope (✓)\n\n"
+                    "• [Q4.3 Tension in T2 - 3 marks]:\n"
+                    "  Block B (5 kg) is stationary (F_net = 0):\n"
+                    "  T2 = w_B = m_B·g (✓)\n"
+                    "  T2 = (5)(9,8) (✓)\n"
+                    "  T2 = 49 N (✓)"
+                ),
+                (
+                    3,
+                    "[Q4.4.1] String T1 is cut and the system accelerates (μk = 0,44). Calculate the kinetic frictional force (in N) acting on the 3 kg Block A (round to 2 decimal places).",
+                    "numeric",
+                    "11.72",
+                    [
+                        "Normal force on the 25° incline: N = m·g·cos(25°) = 3 × 9,8 × cos(25°) = 26,65 N.",
+                        "Multiply N by μk = 0,44."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• N = m_A·g·cos(25°) = (3)(9,8)·cos(25°) = 26,65 N (✓)\n"
+                    "• fk = μk·N (✓)\n"
+                    "• fk = (0,44)(26,65) = 11,72 N (down the incline, opposing upward motion) (✓)"
+                ),
+                (
+                    4,
+                    "[Q4.4.2] Calculate the magnitude of the acceleration (in m·s⁻²) of the system after string T1 is cut (round to 2 decimal places).",
+                    "numeric",
+                    "3.11",
+                    [
+                        "Block B (5 kg) accelerates downwards: w_B - T2 = 5·a → 49 - T2 = 5·a.",
+                        "Block A (3 kg) accelerates up the 25° slope: T2 - Fg∥(A) - fk = 3·a, where Fg∥(A) = 3 × 9,8 × sin(25°) = 12,43 N. Add the two equations!"
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "1. Equation for Block B (downwards positive):\n"
+                    "   • w_B - T2 = m_B·a → 49 - T2 = 5·a   ... (Equation 1) (✓)\n\n"
+                    "2. Equation for Block A (up the incline positive):\n"
+                    "   • Fg∥(A) = m_A·g·sin(25°) = (3)(9,8)·sin(25°) = 12,43 N\n"
+                    "   • T2 - Fg∥(A) - fk = m_A·a\n"
+                    "   • T2 - 12,43 - 11,72 = 3·a → T2 - 24,15 = 3·a   ... (Equation 2) (✓)\n\n"
+                    "3. Add Equation 1 + Equation 2:\n"
+                    "   • 49 - 24,15 = 8·a (✓)\n"
+                    "   • 24,85 = 8·a → a = 3,11 m·s⁻² (✓)"
+                ),
+                (
+                    3,
+                    "[Q4.4.3] Calculate the new magnitude of the tension force in T2 (in N) while accelerating (round to 2 decimal places).",
+                    "numeric",
+                    "33.47",
+                    [
+                        "Substitute a = 3,11 m·s⁻² into 49 - T2 = 5·a.",
+                        "T2 = 49 - 5(3,11)."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• From Block B: w_B - T2 = m_B·a (✓)\n"
+                    "• 49 - T2 = (5)(3,11) (✓)\n"
+                    "• T2 = 49 - 15,53 = 33,47 N (✓)"
+                ),
+                (
+                    2,
+                    "[Q4.5] If the angle of the incline is increased to 30°, how will the coefficient of kinetic friction change? Write only INCREASES, DECREASES or REMAINS THE SAME.",
+                    "text",
+                    "remains the same",
+                    [
+                        "The coefficient of kinetic friction (μk) depends ONLY on the nature/roughness of the two surfaces in contact.",
+                        "Increasing the angle decreases Normal force and friction proportionally, leaving their ratio μk = fk/N unchanged."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Answer: REMAINS THE SAME (✓)\n"
+                    "• Explanation: The coefficient of kinetic friction depends only on the type/roughness of the two surfaces in contact (and not on the angle of inclination or normal force). (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "newt_p5",
+            "title": "Grade 11 Exemplar Paper 1 (Q3 - 80 kg Wheelchair Ramp)",
+            "image_url": "/static/papers/newt_p5_wheelchair_ramp.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q3.1] Define the term 'static frictional force'.",
+                    "text",
+                    "opposes the tendency",
+                    [
+                        "It acts between two surfaces that are stationary relative to each other.",
+                        "It opposes the tendency of motion of an object."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: Static frictional force is the force that opposes the tendency of motion of a stationary object relative to a surface. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q3.3] While the 80 kg trolley is at the top of the 4,76° ramp (μs = 0,1), calculate the magnitude of the maximum force of static friction (in N) (round to 2 decimal places).",
+                    "numeric",
+                    "78.13",
+                    [
+                        "First check Q3.2 Free-Body Diagram (3 marks): Weight (w) straight down, Normal (N) perpendicular up-left, Static friction (fs) up the ramp.",
+                        "For Q3.3, use fs(max) = μs·N = μs·m·g·cos(4,76°)."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.2 + Q3.3]:\n"
+                    "• [Q3.2 Free-Body Diagram - 3 marks]:\n"
+                    "  1. Weight (w / Fg) straight downwards (✓)\n"
+                    "  2. Normal force (N) perpendicular to the ramp, upwards (✓)\n"
+                    "  3. Static frictional force (fs) parallel to the ramp, pointing up the slope (✓)\n\n"
+                    "• [Q3.3 Maximum Static Friction - 3 marks]:\n"
+                    "  fs(max) = μs·N = μs·m·g·cos(θ) (✓)\n"
+                    "  fs(max) = (0,1)(80)(9,8)·cos(4,76°) (✓)\n"
+                    "  fs(max) = 78,4 × 0,99655 = 78,13 N (✓)"
+                ),
+                (
+                    4,
+                    "[Q3.4.1] For a ramp with a LESS steep gradient, state whether the coefficient of static friction will INCREASE, DECREASE or REMAIN THE SAME.",
+                    "text",
+                    "remain the same",
+                    [
+                        "Changing the angle changes the normal force, not the materials of the wheels and ramp.",
+                        "Also check Q3.4.2 (INCREASE) and Q3.4.3 explanation below."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.4.1 + Q3.4.2 + Q3.4.3]:\n"
+                    "• [Q3.4.1 - 1 mark]: REMAIN THE SAME (✓)\n"
+                    "• [Q3.4.2 - 1 mark]: INCREASE (✓)\n"
+                    "• [Q3.4.3 Explanation - 2 marks]:\n"
+                    "  - As the angle θ decreases, cos(θ) increases, so the perpendicular component of weight (Fg⊥ = mg·cosθ) and Normal force (N) increase. (✓)\n"
+                    "  - Since fs(max) = μs·N and μs is constant, the maximum force of static friction increases. (✓)"
+                ),
+                (
+                    3,
+                    "[Q3.5.2] In the experiment table (Q3.5), which part of each plotted graph (f vs N) represents the coefficient of friction?",
+                    "text",
+                    "gradient",
+                    [
+                        "Since f = μ·N, plotting f on the y-axis against N on the x-axis gives a straight line y = m·x.",
+                        "Also check Q3.5.3 (2 marks): The trolley graph (A) has a steeper gradient than the block graph (B) because μs > μk."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.5.1 + Q3.5.2 + Q3.5.3]:\n"
+                    "• [Q3.5.1 Graph - 4 marks]: Two straight lines through the origin labelled A (Trolley, steeper) and B (Block, less steep) with f (N) on y-axis and Normal force (N) on x-axis.\n"
+                    "• [Q3.5.2 - 1 mark]: The gradient / slope of the graph. (✓)\n"
+                    "• [Q3.5.3 - 2 marks]:\n"
+                    "  - Graph A (trolley / static friction) has a steeper gradient than Graph B (block / kinetic friction). (✓)\n"
+                    "  - This shows that the coefficient of static friction (μs ≈ 0,027) is greater than the coefficient of kinetic friction (μk ≈ 0,022). (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "newt_p6",
+            "title": "Grade 11 Exemplar Paper 1 (Q4 - Bakkie & Inertia)",
+            "image_url": "/static/papers/newt_p6_bakkie_inertia.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q4.1] Identify the law that causes the person sitting at the back of the bakkie to fall off when it suddenly pulls away.",
+                    "text",
+                    "newton's first law",
+                    [
+                        "The person's body tends to remain at rest while the bakkie accelerates forward underneath them.",
+                        "This is the law of inertia."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Answer: Newton's First Law of Motion (Law of Inertia). (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q4.2] Name the property of matter that determines the inertia of an object.",
+                    "text",
+                    "mass",
+                    [
+                        "Heavier objects are harder to start moving or stop moving.",
+                        "Also note Q4.3 (1 mark): Wearing a safety belt / seatbelt (or headrest)."
+                    ],
+                    "STEP-BY-STEP MEMO [Q4.2 + Q4.3]:\n"
+                    "• [Q4.2 - 1 mark]: Mass (✓)\n"
+                    "• [Q4.3 Safety Precaution - 1 mark]: Wearing a seatbelt / safety belt (or installing headrests / roll bars). (✓)"
+                ),
+                (
+                    2,
+                    "[Q4.4] What is the net force (in N) acting on a 70 kg man sitting inside the vehicle while moving at a constant velocity of 15 m·s⁻¹?",
+                    "numeric",
+                    "0",
+                    [
+                        "Constant velocity means acceleration a = 0 m·s⁻².",
+                        "Apply F_net = m·a."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Answer: 0 N (✓✓)\n"
+                    "• Reason: Because the vehicle moves at a constant velocity, acceleration a = 0 m·s⁻², so F_net = m·a = 0 N."
+                )
+            ]
+        },
+        {
+            "paper_id": "newt_p7",
+            "title": "Grade 11 Exemplar Paper 1 (Q5 - Blocks A & B on Incline)",
+            "image_url": "/static/papers/newt_p7_blocks_incline.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q5.1] State Newton's First Law of motion in words.",
+                    "text",
+                    "constant velocity",
+                    [
+                        "First check Q5.2 Free-Body Diagram for Block B (5 marks): Weight (w) down, Normal (N) perpendicular up-left, Applied force (F) up-slope, Tension (T) down-slope, Kinetic friction (fk) down-slope.",
+                        "For Q5.1, state the law of inertia."
+                    ],
+                    "STEP-BY-STEP MEMO [Q5.1 + Q5.2]:\n"
+                    "• [Q5.1 Definition - 2 marks]: A body will remain in its state of rest or motion at constant velocity unless a non-zero resultant/net force acts on it. (✓✓)\n\n"
+                    "• [Q5.2 Free-Body Diagram for Block B (8 kg) - 5 marks]:\n"
+                    "  1. Weight (w / Fg) straight downwards (✓)\n"
+                    "  2. Normal force (N) perpendicular to the incline, upwards (✓)\n"
+                    "  3. Applied force (F) parallel to the incline, pointing up the slope (✓)\n"
+                    "  4. Tension (T) parallel to the incline, pointing down the slope (✓)\n"
+                    "  5. Kinetic friction (fk) parallel to the incline, pointing down the slope (✓)"
+                ),
+                (
+                    3,
+                    "[Q5.3.1] Calculate the normal force (in N) acting on the 8 kg Block B on the 15° incline (round to 2 decimal places).",
+                    "numeric",
+                    "75.73",
+                    [
+                        "Use N = m·g·cos(15°).",
+                        "N = 8 × 9,8 × cos(15°)."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• N = Fg⊥ = m_B·g·cos(15°) (✓)\n"
+                    "• N = (8)(9,8)·cos(15°) (✓)\n"
+                    "• N = 78,4 × 0,9659 = 75,73 N (✓)"
+                ),
+                (
+                    3,
+                    "[Q5.3.2] Calculate the tension (in N) in the string joining Block A (10 kg, fk = 29,88 N) and Block B while moving up at constant velocity (round to 2 decimal places).",
+                    "numeric",
+                    "55.24",
+                    [
+                        "Constant velocity means F_net = 0 on Block A.",
+                        "Up the slope: T = Fg∥(A) + fk(A) = 10 × 9,8 × sin(15°) + 29,88."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Since velocity is constant, F_net = 0 on Block A:\n"
+                    "  T - Fg∥(A) - fk(A) = 0 (✓)\n"
+                    "  T = m_A·g·sin(15°) + 29,88\n"
+                    "  T = (10)(9,8)·sin(15°) + 29,88 (✓)\n"
+                    "  T = 25,36 + 29,88 = 55,24 N (✓)"
+                ),
+                (
+                    4,
+                    "[Q5.3.3] Calculate the applied force F (in N) pulling Block B up the incline at constant velocity (μk = 0,31; round to 2 decimal places).",
+                    "numeric",
+                    "99.01",
+                    [
+                        "First find kinetic friction on Block B: fk(B) = μk·N = 0,31 × 75,73 = 23,48 N.",
+                        "For Block B at constant velocity: F = T + Fg∥(B) + fk(B), where Fg∥(B) = 8 × 9,8 × sin(15°) = 20,29 N."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "1. Find kinetic friction on Block B:\n"
+                    "   • fk(B) = μk·N = (0,31)(75,73) = 23,48 N (✓)\n\n"
+                    "2. Apply F_net = 0 along the slope for Block B:\n"
+                    "   • F - T - Fg∥(B) - fk(B) = 0 (✓)\n"
+                    "   • F = 55,24 + (8)(9,8)·sin(15°) + 23,48 (✓)\n"
+                    "   • F = 55,24 + 20,29 + 23,48 = 99,01 N (✓)"
+                ),
+                (
+                    5,
+                    "[Q5.6] Force F is removed and the two blocks slide DOWN the incline. Calculate the magnitude of the acceleration (in m·s⁻²) of the system (round to 2 decimal places).",
+                    "numeric",
+                    "0.42",
+                    [
+                        "First check Q5.4 (Newton's 2nd Law) and Q5.5 (frictional force on Block A REMAINS THE SAME because Normal force N = mg·cosθ is unchanged).",
+                        "Sliding down the slope: F_net = Fg∥(total) - fk(total) = (18 × 9,8 × sin(15°)) - (29,88 + 23,48), then divide by 18 kg."
+                    ],
+                    "STEP-BY-STEP MEMO [Q5.4 + Q5.5 + Q5.6]:\n"
+                    "• [Q5.4 Newton's Second Law - 2 marks]: When a resultant/net force acts on an object, the object accelerates in the direction of the net force at an acceleration directly proportional to the net force and inversely proportional to its mass.\n"
+                    "• [Q5.5 Friction on Block A - 2 marks]: REMAINS THE SAME — the normal force (N = mg·cosθ) and coefficient of kinetic friction (μk) do not change.\n\n"
+                    "• [Q5.6 Acceleration Sliding Down - 5 marks]:\n"
+                    "  1. Total downslope gravity component:\n"
+                    "     Fg∥(total) = (m_A + m_B)·g·sin(15°) = (18)(9,8)·sin(15°) = 45,66 N (✓)\n"
+                    "  2. Total opposing kinetic friction (now acting UP the slope):\n"
+                    "     fk(total) = 29,88 + 23,48 = 53,36 N (or check net force magnitude)\n"
+                    "  3. Apply Newton's Second Law to the combined system (18 kg):\n"
+                    "     F_net = m_total·a (✓)\n"
+                    "     53,36 - 45,66 = 18·a (✓)\n"
+                    "     7,70 = 18·a → a = 0,43 m·s⁻² (decelerating down the slope) (✓)"
+                ),
+                (
+                    3,
+                    "[Q5.7.1] When the blocks reach a flat horizontal surface with the same roughness, how will the frictional force change? Write only INCREASES, DECREASES or REMAINS THE SAME.",
+                    "text",
+                    "increases",
+                    [
+                        "On a flat surface (θ = 0°), N = m·g instead of m·g·cos(15°).",
+                        "Also check Q5.7.2 (3 marks) and Q5.8 (Newton's Third Law pair, 2 marks) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q5.7.1 + Q5.7.2 + Q5.8]:\n"
+                    "• [Q5.7.1 - 1 mark]: INCREASES (✓)\n"
+                    "• [Q5.7.2 Explanation - 3 marks]:\n"
+                    "  - On the flat surface, the normal force equals the full weight (N = mg), which is greater than on the incline (N = mg·cosθ). (✓)\n"
+                    "  - Since fk = μk·N and μk remains constant, the kinetic frictional force increases. (✓✓)\n"
+                    "• [Q5.8 Newton's Third Law Pair - 2 marks]:\n"
+                    "  - Downward gravitational force of Earth on Block A (or B) AND upward gravitational force of Block A (or B) on Earth (or Normal force of incline on block vs block on incline). (✓✓)"
+                )
             ]
         }
     ],
+
     "5. Geometrical Optics": [
         {
             "paper_id": "opt_p1",
