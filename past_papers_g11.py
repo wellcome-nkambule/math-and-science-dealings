@@ -8,26 +8,72 @@ EXAM_PAPERS_P1 = {
             "image_url": "/static/papers/vec_p1_three_forces.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[Q2.1] Define the term 'resultant of a vector'.", "text", "single vector",
-                 ["Think about replacing two or more vectors with one vector.",
-                  "It has the same effect as all the original vectors acting together."],
-                 "The resultant of a vector is the single vector that has the same effect as two or more vectors acting together. (2)"),
-                (4,
-                 "[Q2.2] Calculate the magnitude of the resultant VERTICAL force (Ry) in N (round to 2 decimal places).",
-                 "numeric", "128.08",
-                 ["Take upwards as positive (+).",
-                  "Ry = T·sin(45°) + F·sin(20°) - w = 250·sin(45°) + 150·sin(20°) - 100."],
-                 "Rx = 250·cos(45°) - 150·cos(20°) = 176,78 - 140,95 = 35,82 N right.\nRy = 250·sin(45°) + 150·sin(20°) - 100 = 176,78 + 51,30 - 100 = 128,08 N upwards. (4)"),
-                (5,
-                 "[Q2.3] Determine the magnitude of the resultant force acting on the object in N (round to 2 decimal places).",
-                 "numeric", "133.00",
-                 ["Use Pythagoras: R = √(Rx² + Ry²).", "R = √(35,82² + 128,08²)."],
-                 "R = √(35,82² + 128,08²) = √(1283,07 + 16404,49) = 133,00 N.\nDirection: tan(θ) = 128,08 / 35,82 -> θ = 74,37° above the +x-axis (bearing 015,63°). (5)"),
-                (2, "[Q2.4] Give the magnitude (in N) of the force that can balance the system (equilibrant).",
-                 "numeric", "133.00",
-                 ["The balancing force (equilibrant) has the exact same magnitude as the resultant force.",
-                  "Its direction is opposite (bearing 195,63°)."],
-                 "Magnitude = 133,00 N at a bearing of 195,63° (74,37° below the negative x-axis). (2)")
+                (
+                    2,
+                    "[Q2.1] Define the term 'resultant of a vector'.",
+                    "text",
+                    "single vector",
+                    [
+                        "Think about replacing two or more vectors with one vector.",
+                        "It produces the exact same effect as all the original vectors acting together."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The resultant of a vector is the single vector that has the same effect as two or more vectors acting together. (✓✓)\n"
+                    "• Exam Tip: Always include the keywords 'single vector' and 'same effect' to earn full marks."
+                ),
+                (
+                    4,
+                    "[Q2.2] Calculate the magnitude of the resultant VERTICAL force (Ry) in N (round to 2 decimal places).",
+                    "numeric",
+                    "128.08",
+                    [
+                        "Choose upwards and to the right as positive (+).",
+                        "Resolve T (250 N at 45°) and F (150 N at 20°) into horizontal (cos) and vertical (sin) components, then subtract w = 100 N."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "Let right (+) and upwards (+) be positive:\n\n"
+                    "1. Horizontal components (Rx):\n"
+                    "   • Tx = +250·cos(45°) = +176,78 N\n"
+                    "   • Fx = -150·cos(20°) = -140,95 N\n"
+                    "   • wx = 0 N\n"
+                    "   • Rx = 176,78 - 140,95 = 35,83 N to the right (✓✓)\n\n"
+                    "2. Vertical components (Ry):\n"
+                    "   • Ty = +250·sin(45°) = +176,78 N\n"
+                    "   • Fy = +150·sin(20°) = +51,30 N\n"
+                    "   • wy = -100 N (acts straight down)\n"
+                    "   • Ry = 176,78 + 51,30 - 100 = 128,08 N upwards (✓✓)"
+                ),
+                (
+                    5,
+                    "[Q2.3] Determine the magnitude of the resultant force acting on the object in N (round to 2 decimal places).",
+                    "numeric",
+                    "133.00",
+                    [
+                        "Use Pythagoras: R = √(Rx² + Ry²).",
+                        "Substitute Rx = 35,83 N and Ry = 128,08 N."
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "1. Magnitude using Pythagoras:\n"
+                    "   • R = √(Rx² + Ry²) (✓)\n"
+                    "   • R = √(35,83² + 128,08²) (✓)\n"
+                    "   • R = √(1283,79 + 16404,49) = √17688,28 = 133,00 N (✓)\n\n"
+                    "2. Direction (angle θ above the positive x-axis):\n"
+                    "   • tan(θ) = |Ry| / |Rx| = 128,08 / 35,83 = 3,5747 (✓)\n"
+                    "   • θ = tan⁻¹(3,5747) = 74,37° above the positive x-axis (or bearing 015,63°) (✓)"
+                ),
+                (
+                    2,
+                    "[Q2.4] Give the magnitude (in N) of the force that can balance the system (equilibrant).",
+                    "numeric",
+                    "133.00",
+                    [
+                        "The balancing force (equilibrant) has the exact same magnitude as the resultant force.",
+                        "Its direction is 180° opposite to the resultant."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Magnitude: 133,00 N (equal in size to the resultant force R) (✓)\n"
+                    "• Direction / Bearing: Opposite to R → 015,63° + 180° = 195,63° (or 74,37° below the negative x-axis) (✓)"
+                )
             ]
         },
         {
@@ -36,23 +82,74 @@ EXAM_PAPERS_P1 = {
             "image_url": "/static/papers/vec_p2_eagle.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[Q2.1] What is the magnitude of the resultant force (in N) of the system?", "numeric", "0",
-                 ["The eagle is stationary on the rope.", "An object at rest is in translational equilibrium."],
-                 "0 N (the eagle is stationary / in equilibrium). (2)"),
-                (3, "[Q2.3] Calculate the weight of the 5 kg eagle in N (use g = 9,8 m·s⁻²).", "numeric", "49",
-                 ["Use w = m·g.", "w = 5 × 9,8."],
-                 "w = m·g = 5 × 9,8 = 49 N downwards. (3)"),
-                (4,
-                 "[Q2.4a] Calculate the magnitude of tension F1 (the rope at 30° to the right vertical pole) in N (round to 2 decimal places).",
-                 "numeric", "42.44",
-                 ["Angles 60° and 30° are measured from the vertical poles, so F1·sin(30°) = F2·sin(60°) and F1·cos(30°) + F2·cos(60°) = 49.",
-                  "Because 30° + 60° = 90°, F1 = w·cos(30°) = 49 × cos(30°)."],
-                 "Horizontal: F1·sin(30°) = F2·sin(60°) -> F1 = √3·F2\nVertical: F1·cos(30°) + F2·cos(60°) = 49\nF1 = 49·cos(30°) = 42,44 N. (4)"),
-                (2,
-                 "[Q2.4b] Calculate the magnitude of tension F2 (the rope at 60° to the left vertical pole) in N (round to 2 decimal places).",
-                 "numeric", "24.50",
-                 ["Use F2 = F1·sin(30°) / sin(60°) or F2 = w·cos(60°).", "F2 = 49 × cos(60°)."],
-                 "F2 = 49·cos(60°) = 24,50 N.")
+                (
+                    2,
+                    "[Q2.1] What is the magnitude of the resultant force (in N) of the system?",
+                    "numeric",
+                    "0",
+                    [
+                        "Read the question carefully: 'The eagle is stationary on the rope.'",
+                        "Any stationary object is in translational equilibrium (F_net = 0)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Answer: 0 N (✓✓)\n"
+                    "• Explanation: Because the eagle is stationary (at rest), all forces acting on it are balanced and the net/resultant force is zero."
+                ),
+                (
+                    3,
+                    "[Q2.3] Calculate the weight of the 5 kg eagle in N (use g = 9,8 m·s⁻²).",
+                    "numeric",
+                    "49",
+                    [
+                        "First check Q2.2 Free-Body Diagram: 3 forces act from a central dot (w downwards, F1 up-right, F2 up-left).",
+                        "For Q2.3, use w = m·g with m = 5 kg and g = 9,8 m·s⁻²."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.2 + Q2.3]:\n"
+                    "• [Q2.2 Free-Body Diagram - 3 marks]: Draw a dot representing the eagle with 3 arrows pointing away from the dot:\n"
+                    "  1. Weight (w / Fg) pointing straight downwards (✓)\n"
+                    "  2. Tension F1 pointing diagonally up and right (✓)\n"
+                    "  3. Tension F2 pointing diagonally up and left (✓)\n\n"
+                    "• [Q2.3 Weight Calculation - 3 marks]:\n"
+                    "  w = m·g (✓)\n"
+                    "  w = (5)(9,8) (✓)\n"
+                    "  w = 49 N downwards (✓)"
+                ),
+                (
+                    4,
+                    "[Q2.4a] Calculate the magnitude of tension F1 (the rope at 30° to the right vertical pole) in N (round to 2 decimal places).",
+                    "numeric",
+                    "42.44",
+                    [
+                        "Notice the angles 60° and 30° are measured from the VERTICAL poles.",
+                        "Horizontal equilibrium: F1·sin(30°) = F2·sin(60°). Vertical equilibrium: F1·cos(30°) + F2·cos(60°) = 49 N."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.4 - 4 marks total]:\n"
+                    "1. Horizontal components balance (F_net,x = 0):\n"
+                    "   • F1·sin(30°) = F2·sin(60°) (✓)\n"
+                    "   • 0,5·F1 = 0,8660·F2 → F1 = 1,7321·F2\n\n"
+                    "2. Vertical components balance (F_net,y = 0):\n"
+                    "   • F1·cos(30°) + F2·cos(60°) = w = 49 N (✓)\n"
+                    "   • Substitute F1 = 1,7321·F2:\n"
+                    "     (1,7321·F2)(0,8660) + F2(0,5) = 49\n"
+                    "     1,5·F2 + 0,5·F2 = 49 → 2·F2 = 49 → F2 = 24,50 N (✓)\n\n"
+                    "3. Substitute back for F1:\n"
+                    "   • F1 = 1,7321 × 24,50 = 42,44 N (✓)"
+                ),
+                (
+                    2,
+                    "[Q2.4b] Calculate the magnitude of tension F2 (the rope at 60° to the left vertical pole) in N (round to 2 decimal places).",
+                    "numeric",
+                    "24.50",
+                    [
+                        "Use F2 = F1·sin(30°) / sin(60°) or F2 = 49 × cos(60°).",
+                        "Remember cos(60°) = 0,5."
+                    ],
+                    "STEP-BY-STEP MEMO:\n"
+                    "• From F1·sin(30°) = F2·sin(60°):\n"
+                    "  F2 = (42,44 × sin(30°)) / sin(60°) = 21,22 / 0,8660 = 24,50 N.\n"
+                    "• Shortcut (because 30° + 60° = 90° right-angled triangle of forces):\n"
+                    "  F2 = w·cos(60°) = 49 × 0,5 = 24,50 N."
+                )
             ]
         },
         {
@@ -61,26 +158,69 @@ EXAM_PAPERS_P1 = {
             "image_url": "/static/papers/vec_p3_sled.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[Q2.1] Define the term 'resultant force'.", "text", "single force",
-                 ["Replace all forces acting on the sled with one force.",
-                  "It produces the same effect as all the original forces acting together."],
-                 "The resultant force is the single force that has the same effect as two or more forces acting together. (2)"),
-                (2,
-                 "[Q2.3.1] Calculate the horizontal component of the 120 N tension in the rope (at 60° to the horizontal) in N.",
-                 "numeric", "60",
-                 ["Use Tx = T·cos(θ).", "Tx = 120 × cos(60°)."],
-                 "Tx = T·cos(60°) = 120 × cos(60°) = 60 N (to the left). (2)"),
-                (1,
-                 "[Q2.3.2] Calculate the vertical component of the 120 N tension in the rope in N (round to 2 decimal places).",
-                 "numeric", "103.92",
-                 ["Use Ty = T·sin(θ).", "Ty = 120 × sin(60°)."],
-                 "Ty = T·sin(60°) = 120 × sin(60°) = 103,92 N (upwards). (1)"),
-                (6,
-                 "[Q2.4] While moving at 2,5 m·s⁻¹ to the left, the boy lets go of the rope. Calculate the magnitude of the acceleration (in m·s⁻²) of the 70 kg sled while stopped by kinetic friction (μk = 0,23).",
-                 "numeric", "2.25",
-                 ["Once the rope is released, Ty = 0, so Normal force N = m·g = 70 × 9,8 = 686 N.",
-                  "Calculate fk = μk·N = 0,23 × 686, then use F_net = m·a."],
-                 "N = m·g = 70 × 9,8 = 686 N\nfk = μk·N = 0,23 × 686 = 157,78 N\nF_net = m·a -> 157,78 = 70·a -> a = 2,25 m·s⁻² (opposite to motion / to the right). (6)")
+                (
+                    2,
+                    "[Q2.1] Define the term 'resultant force'.",
+                    "text",
+                    "single force",
+                    [
+                        "Replace all forces acting on the sled with one single force.",
+                        "It produces the same effect as all the original forces acting together."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The resultant force is the single force that has the same effect as two or more forces acting together. (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q2.3.1] Calculate the horizontal component of the 120 N tension in the rope (at 60° to the horizontal) in N.",
+                    "numeric",
+                    "60",
+                    [
+                        "First note Q2.2 Free-Body Diagram (4 marks): Weight (w) down, Normal (N) up, Friction (fk) right, Tension (T) up-left at 60°.",
+                        "For Q2.3.1, use Tx = T·cos(60°)."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.2 + Q2.3.1]:\n"
+                    "• [Q2.2 Free-Body Diagram - 4 marks]: Draw a dot with 4 arrows pointing away:\n"
+                    "  1. Weight (w / Fg) straight down (✓)\n"
+                    "  2. Normal force (N / FN) straight up (✓)\n"
+                    "  3. Kinetic friction (fk) to the right (opposing motion) (✓)\n"
+                    "  4. Tension (T / FA) diagonally up and to the left at 60° (✓)\n\n"
+                    "• [Q2.3.1 Horizontal Component - 2 marks]:\n"
+                    "  Tx = T·cos(θ) = 120 × cos(60°) (✓)\n"
+                    "  Tx = 60 N (to the left) (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.3.2] Calculate the vertical component of the 120 N tension in the rope in N (round to 2 decimal places).",
+                    "numeric",
+                    "103.92",
+                    [
+                        "Use Ty = T·sin(60°).",
+                        "Ty = 120 × sin(60°)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Ty = T·sin(θ) = 120 × sin(60°) = 103,92 N (upwards) (✓)"
+                ),
+                (
+                    6,
+                    "[Q2.4] While moving at 2,5 m·s⁻¹ to the left, the boy lets go of the rope. Calculate the magnitude of the acceleration (in m·s⁻²) of the 70 kg sled while stopped by kinetic friction (μk = 0,23).",
+                    "numeric",
+                    "2.25",
+                    [
+                        "Once the rope is released, Ty = 0, so Normal force N = m·g = 70 × 9,8 = 686 N.",
+                        "Calculate fk = μk·N = 0,23 × 686, then apply F_net = m·a."
+                    ],
+                    "STEP-BY-STEP MEMO [6 marks]:\n"
+                    "1. Find the new Normal force (since the boy let go, Ty = 0):\n"
+                    "   • N = w = m·g = (70)(9,8) = 686 N (✓)\n\n"
+                    "2. Calculate kinetic friction (fk):\n"
+                    "   • fk = μk·N (✓)\n"
+                    "   • fk = (0,23)(686) = 157,78 N to the right (✓)\n\n"
+                    "3. Apply Newton's Second Law (take left as positive):\n"
+                    "   • F_net = m·a (✓)\n"
+                    "   • -157,78 = 70·a (✓)\n"
+                    "   • a = -2,25 m·s⁻² → Magnitude = 2,25 m·s⁻² (to the right / opposite to motion) (✓)"
+                )
             ]
         }
     ],
