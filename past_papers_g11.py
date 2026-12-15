@@ -1117,41 +1117,181 @@ EXAM_PAPERS_P1 = {
         }
     ],
 
-    "10. Electromagnetism": [
+        "10. Electromagnetism": [
         {
             "paper_id": "mag_p1",
-            "title": "DBE Nov 2023 Paper 1 (Q8)",
-            "image_url": "/static/papers/mag_nov2023_q8.png",
+            "title": "Grade 11 Draft Paper 1 (Q6 - Magnet & Solenoid AB)",
+            "image_url": "/static/papers/mag_p1_solenoid_galvanometer.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2023 P1 Q8.2] A 100-turn solenoid experiences a magnetic flux change from 0,015 Wb to 0,005 Wb in 0,5 s. Calculate the magnitude of the induced emf in V.", "numeric", "2",
-                 ["ΔΦ = 0,005 - 0,015 = -0,010 Wb.", "|ε| = 100 × (0,010 / 0,5)."],
-                 "|ε| = 100 × 0,02 = 2 V")
+                (
+                    2,
+                    "[Q6.1] State Faraday's law of electromagnetic induction in words.",
+                    "text",
+                    "rate of change of magnetic flux",
+                    [
+                        "Relate the induced emf in a conductor to the rate of change of magnetic flux through it.",
+                        "Use the exact DBE definition keywords: 'directly proportional to the rate of change of magnetic flux'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The magnitude of the induced emf across the ends of a conductor is directly proportional to the rate of change of magnetic flux linkage with the conductor. (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q6.2.1] State what will happen to the reading on the galvanometer when the magnet is pushed into the solenoid.",
+                    "text",
+                    "deflects",
+                    [
+                        "Pushing the magnet in changes the magnetic flux inside the solenoid, inducing an emf and current.",
+                        "Also note Q6.2.2 (1 mark): When held still inside the solenoid, the reading drops to ZERO (no deflection) because ΔΦ = 0."
+                    ],
+                    "STEP-BY-STEP MEMO [Q6.2.1 + Q6.2.2]:\n"
+                    "• [Q6.2.1 Magnet pushed in - 1 mark]: The galvanometer needle deflects (shows a momentary reading) because the changing magnetic flux induces a current. (✓)\n"
+                    "• [Q6.2.2 Magnet held still - 1 mark]: The galvanometer reading is zero / needle returns to zero (no deflection) because there is no change in magnetic flux (ΔΦ = 0). (✓)"
+                ),
+                (
+                    1,
+                    "[Q6.3.1] When the North pole of the magnet is pushed into end A of the solenoid, identify the polarity of point A (write NORTH or SOUTH).",
+                    "text",
+                    "north",
+                    [
+                        "By Lenz's Law, the solenoid creates a magnetic pole at A that OPPOSES the approaching North pole.",
+                        "Like poles repel."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Polarity of A: NORTH pole (by Lenz's Law, end A becomes a North pole to oppose/repel the incoming North pole of the bar magnet). (✓)"
+                ),
+                (
+                    2,
+                    "[Q6.3.2] Indicate the direction a current will flow through the solenoid: write 'A to B' or 'B to A'.",
+                    "text",
+                    "b to a",
+                    [
+                        "Look at how the wire wraps around the coil in the diagram: at end A, the wire goes UP behind the core and comes DOWN in front.",
+                        "Point your right thumb to the LEFT (towards North pole A) — your fingers curl UP in front and DOWN behind, meaning conventional current enters at B and exits towards the galvanometer at A (B to A inside the solenoid)."
+                    ],
+                    "STEP-BY-STEP MEMO [Q6.3.2 + Q6.3.3]:\n"
+                    "• [Q6.3.2 Current Direction - 2 marks]: B to A (through the solenoid, and A → G → B through the external galvanometer circuit). (✓✓)\n\n"
+                    "• [Q6.3.3 Rule & Explanation - 2 marks]:\n"
+                    "  - Rule: Lenz's Law and the Right-Hand Solenoid Rule (Right-Hand Grip Rule). (✓)\n"
+                    "  - Explanation: Point the thumb of your right hand towards the North pole at end A (to the left); your fingers curl around the coils in the direction of conventional current, showing current flows from B to A through the solenoid. (✓)"
+                )
             ]
         },
         {
             "paper_id": "mag_p2",
-            "title": "DBE Nov 2022 Paper 1 (Q8)",
-            "image_url": "/static/papers/mag_nov2022_q8.png",
+            "title": "Grade 11 Paper 1 (Q6 - Electromagnet & Suspended Bar Magnet)",
+            "image_url": "/static/papers/mag_p2_electromagnet_suspended_magnet.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2022 P1 Q8.2] A circular coil of 50 turns experiences a change in magnetic flux of 0,04 Wb in 0,2 s. Calculate the magnitude of the induced emf in V.", "numeric", "10",
-                 ["|ε| = N · (ΔΦ / Δt).", "|ε| = 50 × (0,04 / 0,2)."],
-                 "|ε| = 50 × 0,2 = 10 V")
+                (
+                    2,
+                    "[Q6.1] State Faraday's law of electromagnetic induction in words.",
+                    "text",
+                    "rate of change of magnetic flux",
+                    [
+                        "Relate the induced emf to the rate of change of magnetic flux.",
+                        "Include the keywords 'directly proportional' and 'rate of change of magnetic flux'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The magnitude of the induced emf across the ends of a conductor is directly proportional to the rate of change of magnetic flux linkage with the conductor. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q6.2] In which direction will the suspended magnet move when switch S is closed? Write only TOWARDS, AWAY FROM, or REMAINS AT THE SAME PLACE.",
+                    "text",
+                    "away from",
+                    [
+                        "Trace conventional current from the long positive (+) terminal on the left: current goes UP at A, across the front downwards, and out at B.",
+                        "Using the Right-Hand Solenoid Rule (fingers curling down in front), your right thumb points to the RIGHT — so end B is a NORTH pole, which repels the North pole of the suspended magnet!"
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Direction: AWAY FROM (the solenoid / to the right) (✓)\n"
+                    "• Explanation:\n"
+                    "  - Conventional current flows from the positive terminal (+) up at A and downwards across the front of the coils. (✓)\n"
+                    "  - By the Right-Hand Solenoid Rule, end B becomes a NORTH pole, which repels the facing North pole of the suspended magnet (like poles repel). (✓)"
+                ),
+                (
+                    3,
+                    "[Q6.3] Name ONE of the three changes that can be made to the solenoid circuit on the left to increase the effect on the magnet (e.g., 'increase current', 'more turns', or 'soft iron core').",
+                    "text",
+                    "increase current",
+                    [
+                        "Think about the 3 ways to make an electromagnet stronger.",
+                        "Review all three accepted answers in the memo after submitting."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Any THREE of the following changes (✓✓✓):\n"
+                    "  1. Increase the current in the solenoid (by adding more cells / increasing the emf of the battery or decreasing circuit resistance).\n"
+                    "  2. Increase the number of turns (windings) on the solenoid.\n"
+                    "  3. Insert a soft iron core inside the solenoid."
+                )
             ]
         },
         {
             "paper_id": "mag_p3",
-            "title": "DBE Nov 2021 Paper 1 (Q8)",
-            "image_url": "/static/papers/mag_nov2021_q8.png",
+            "title": "Grade 11 Exemplar Paper 1 (Q8 - Coil Induction & 200-Turn Calculation)",
+            "image_url": "/static/papers/mag_p3_faraday_coil.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2021 P1 Q8.1] A flat rectangular loop of area 0,05 m² is placed perpendicular (θ = 0°) to a uniform magnetic field of 0,4 T. Calculate the magnetic flux through the loop in Wb.", "numeric", "0.02",
-                 ["Φ = B·A·cos(0°).", "0,4 × 0,05 × 1."],
-                 "Φ = 0,4 × 0,05 = 0,02 Wb")
+                (
+                    2,
+                    "[Q8.1] State Faraday's law of electromagnetic induction.",
+                    "text",
+                    "rate of change of magnetic flux",
+                    [
+                        "State the relationship between induced emf and rate of change of magnetic flux.",
+                        "Include 'directly proportional to the rate of change of magnetic flux'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The magnitude of the induced emf across the ends of a conductor is directly proportional to the rate of change of magnetic flux linkage with the conductor. (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q8.2] Why does the galvanometer deflect as the magnet is brought close to the coil?",
+                    "text",
+                    "change in magnetic flux",
+                    [
+                        "Moving the magnet changes the magnetic field strength passing through the coil.",
+                        "A change in magnetic flux induces an emf and current."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Reason: There is a change in magnetic flux linkage with the coil, which induces an emf and causes an induced current to flow. (✓)"
+                ),
+                (
+                    1,
+                    "[Q8.3] What rule can be used to predict the direction of the induced current?",
+                    "text",
+                    "lenz's law",
+                    [
+                        "This law states that the induced current creates a magnetic field that opposes the change producing it.",
+                        "Also note Q8.4 (3 marks): Increase speed of magnet, use a stronger magnet, or increase the number of turns on the coil."
+                    ],
+                    "STEP-BY-STEP MEMO [Q8.3 + Q8.4]:\n"
+                    "• [Q8.3 Rule - 1 mark]: Lenz's Law (together with the Right-Hand Solenoid Rule). (✓)\n\n"
+                    "• [Q8.4 Three ways to increase induced current - 3 marks]:\n"
+                    "  1. Move the magnet faster (increase rate of change of flux). (✓)\n"
+                    "  2. Use a stronger magnet. (✓)\n"
+                    "  3. Increase the number of turns (windings) on the coil. (✓)"
+                ),
+                (
+                    3,
+                    "[Q8.5] A coil with 200 windings (turns) is rotated so that the magnetic flux linkage with each winding changes from 5 × 10⁻⁴ Wb to 1 × 10⁻⁴ Wb in 0,2 s. Calculate the induced emf in the coil (in V).",
+                    "numeric",
+                    "0.4",
+                    [
+                        "Use Faraday's Law: ε = -N·(ΔΦ / Δt) where ΔΦ = Φf - Φi = (1 × 10⁻⁴) - (5 × 10⁻⁴) = -4 × 10⁻⁴ Wb.",
+                        "ε = -200 × (-4 × 10⁻⁴) / 0,2."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• ε = -N · (ΔΦ / Δt) (✓)\n"
+                    "• ε = -200 × [(1 × 10⁻⁴ - 5 × 10⁻⁴) / 0,2] (✓)\n"
+                    "• ε = -200 × (-4 × 10⁻⁴ / 0,2) = 0,4 V (✓)"
+                )
             ]
         }
     ],
+
     "11. Electric Circuits": [
         {
             "paper_id": "circ_p1",
