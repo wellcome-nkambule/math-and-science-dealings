@@ -842,41 +842,281 @@ EXAM_PAPERS_P1 = {
             ]
         }
     ],
-    "9. Electrostatics": [
+        "9. Electrostatics": [
         {
             "paper_id": "elec_p1",
-            "title": "DBE Nov 2023 Paper 1 (Q7)",
-            "image_url": "/static/papers/elec_nov2023_q7.png",
+            "title": "Grade 11 Draft Paper 1 (Q5 - Electrostatic Force vs Distance)",
+            "image_url": "/static/papers/elec_p1_coulomb_experiment.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2023 P1 Q7.2] Two point charges, Q1 = +4 μC and Q2 = -6 μC, are 0,3 m apart in a vacuum. Calculate the magnitude of the electrostatic force between them in N (k = 9,0 × 10⁹).", "numeric", "2.4",
-                 ["F = k·|Q1·Q2| / r².", "F = (9,0 × 10⁹ × 4 × 10⁻⁶ × 6 × 10⁻⁶) / (0,3)²."],
-                 "F = 0,216 / 0,09 = 2,4 N")
+                (
+                    2,
+                    "[Q5.1] Write a suitable investigative question for this investigation.",
+                    "text",
+                    "relationship between electrostatic force and distance",
+                    [
+                        "Include BOTH variables being investigated (electrostatic force and distance between the point charges).",
+                        "Make sure it is phrased as a question ending with '?' and cannot be answered with just yes or no."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Investigative Question: What is the relationship between the electrostatic force between two point charges and the distance (or square of the distance) between them? (✓✓)\n"
+                    "• Marking Criteria:\n"
+                    "  - Both independent variable (distance) and dependent variable (electrostatic force) stated (✓)\n"
+                    "  - Phrased as a proper question ending with '?' (not a yes/no question) (✓)"
+                ),
+                (
+                    1,
+                    "[Q5.2.1] State the INDEPENDENT variable in this investigation.",
+                    "text",
+                    "distance",
+                    [
+                        "The independent variable is the quantity the physicists deliberately changed in each test (r = 2, 3, 4, 5, 6 cm).",
+                        "Also check Q5.2.2 (Dependent variable: electrostatic force) and Q5.2.3 (Control variable: magnitude of charges / medium)."
+                    ],
+                    "STEP-BY-STEP MEMO [Q5.2.1 + Q5.2.2 + Q5.2.3]:\n"
+                    "• [Q5.2.1 Independent variable - 1 mark]: Distance between the point charges (r) (or r²) (✓)\n"
+                    "• [Q5.2.2 Dependent variable - 1 mark]: Electrostatic force (F) (✓)\n"
+                    "• [Q5.2.3 Control variable - 1 mark]: Magnitude/product of the charges (Q1 and Q2) / medium (air/vacuum) (✓)"
+                ),
+                (
+                    2,
+                    "[Q5.4] From the graph of r² versus F (Q5.3), what conclusion can you make about the relationship between distance and electrostatic force between the two point charges?",
+                    "text",
+                    "inversely proportional",
+                    [
+                        "First check Q5.3 Graph (4 marks): Plotting F vs r² gives a smooth curve (hyperbola) showing that as r² increases, F decreases.",
+                        "State how F relates to r² (inversely proportional to the square of the distance)."
+                    ],
+                    "STEP-BY-STEP MEMO [Q5.3 Graph + Q5.4 Conclusion]:\n"
+                    "• [Q5.3 Graph of r² vs F - 4 marks]:\n"
+                    "  - Correct axis labels with units: r² (cm²) and F (N) (✓)\n"
+                    "  - Appropriate uniform scale on both axes (✓)\n"
+                    "  - All 5 points accurately plotted: (4; 359,50), (9; 149,64), (16; 89,88), (25; 52,29), (36; 38,65) (✓)\n"
+                    "  - Smooth curve (hyperbola) drawn through the plotted points (✓)\n\n"
+                    "• [Q5.4 Conclusion - 2 marks]:\n"
+                    "  - The electrostatic force (F) between two point charges is inversely proportional to the square of the distance (r²) between them (F ∝ 1/r²). (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q5.5] Name and state the relevant law related to this experiment (enter the name of the law).",
+                    "text",
+                    "coulomb's law",
+                    [
+                        "Named after French physicist Charles-Augustin de Coulomb.",
+                        "Review the full word definition in the memo after submitting."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Name: Coulomb's Law (✓)\n"
+                    "• Statement: The magnitude of the electrostatic force exerted by one point charge on another point charge is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of the distance between them. (✓)"
+                )
             ]
         },
         {
             "paper_id": "elec_p2",
-            "title": "DBE Nov 2022 Paper 1 (Q7)",
-            "image_url": "/static/papers/elec_nov2022_q7.png",
+            "title": "Grade 11 Paper 1 (Q5 - Point Charges A, B & Electric Field at C)",
+            "image_url": "/static/papers/elec_p2_net_electric_field.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2022 P1 Q7.2] Two identical spheres carrying charges of +8 nC and -2 nC touch each other and are then separated. Calculate the new charge on each sphere in nC.", "numeric", "3",
-                 ["Q_new = (Q1 + Q2) / 2.", "(+8 + (-2)) / 2."],
-                 "Q_new = (+8 - 2) / 2 = +3 nC")
+                (
+                    2,
+                    "[Q5.1] Define the term 'electric field at a point'.",
+                    "text",
+                    "electrostatic force experienced per unit positive charge",
+                    [
+                        "First note Q5.2 Field Pattern (3 marks): Two equal positive charges (+ and +) have field lines pointing radially OUTWARDS and curving away from each other (repelling, with a neutral point halfway between them).",
+                        "For Q5.1, define electric field at a point in terms of force per unit positive charge."
+                    ],
+                    "STEP-BY-STEP MEMO [Q5.1 + Q5.2]:\n"
+                    "• [Q5.1 Definition - 2 marks]: The electric field at a point is the electrostatic force experienced per unit positive charge placed at that point (E = F/q). (✓✓)\n\n"
+                    "• [Q5.2 Electric Field Pattern - 3 marks]:\n"
+                    "  - Arrows pointing radially OUTWARDS away from both positive charges A and B (✓)\n"
+                    "  - Field lines curving away from each other in the middle (showing repulsion) with an empty neutral zone halfway between them (✓)\n"
+                    "  - Smooth, symmetrical lines that do not cross each other and touch the surface of the charges (✓)"
+                ),
+                (
+                    3,
+                    "[Q5.3] Calculate the number of electrons that are added or removed to give a charge of +5 nC (enter in scientific notation like 3.13e10).",
+                    "numeric",
+                    "3.13e10",
+                    [
+                        "Convert +5 nC to Coulombs: Q = +5 × 10⁻⁹ C, and use qe = 1,6 × 10⁻¹⁹ C.",
+                        "Use n = Q / qe (since the charge is positive, electrons were REMOVED)."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• n = Q / qe (✓)\n"
+                    "• n = (5 × 10⁻⁹) / (1,6 × 10⁻¹⁹) (✓)\n"
+                    "• n = 3,125 × 10¹⁰ ≈ 3,13 × 10¹⁰ electrons REMOVED (✓)"
+                ),
+                (
+                    6,
+                    "[Q5.4] Calculate the magnitude of the net electric field strength (in N·C⁻¹) at point C, located 20 mm east of A (+4 nC) and 60 mm west of B (+6 nC) (round to 2 decimal places).",
+                    "numeric",
+                    "75000",
+                    [
+                        "Convert distances to metres: r_AC = 20 mm = 0,02 m; r_BC = 80 mm - 20 mm = 60 mm = 0,06 m.",
+                        "Both A and B are positive, so at point C, E_A points EAST (+) while E_B points WEST (-). Subtract E_A - E_B!"
+                    ],
+                    "STEP-BY-STEP MEMO [6 marks]:\n"
+                    "Take EAST as positive (+):\n\n"
+                    "1. Electric field due to A (+4 nC = 4 × 10⁻⁹ C at r = 0,02 m):\n"
+                    "   • E_A = k·Q_A / r² (✓)\n"
+                    "   • E_A = (9,0 × 10⁹)(4 × 10⁻⁹) / (0,02)² = 36 / 0,0004 = 90 000 N·C⁻¹ East (✓)\n\n"
+                    "2. Electric field due to B (+6 nC = 6 × 10⁻⁹ C at r = 80 - 20 = 60 mm = 0,06 m):\n"
+                    "   • E_B = k·Q_B / r²\n"
+                    "   • E_B = (9,0 × 10⁹)(6 × 10⁻⁹) / (0,06)² = 54 / 0,0036 = 15 000 N·C⁻¹ West (✓)\n\n"
+                    "3. Net electric field at C:\n"
+                    "   • E_net = E_A - E_B (✓)\n"
+                    "   • E_net = 90 000 - 15 000 (✓)\n"
+                    "   • E_net = 75 000 N·C⁻¹ (or 7,5 × 10⁴ N·C⁻¹) East (✓)"
+                )
             ]
         },
         {
             "paper_id": "elec_p3",
-            "title": "DBE Nov 2021 Paper 1 (Q7)",
-            "image_url": "/static/papers/elec_nov2021_q7.png",
+            "title": "Grade 11 Exemplar Paper 1 (Q6 - Spheres P & Q Touching)",
+            "image_url": "/static/papers/elec_p3_touching_spheres.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2021 P1 Q7.3] Calculate the magnitude of the electric field (in N/C) at a point 0,2 m away from a +8 nC (8 × 10⁻⁹ C) charge.", "numeric", "1800",
-                 ["E = k·Q / r².", "E = (9,0 × 10⁹ × 8 × 10⁻⁹) / (0,2)²."],
-                 "E = 72 / 0,04 = 1800 N·C⁻¹")
+                (
+                    2,
+                    "[Q6.1] State the principle of conservation of charge.",
+                    "text",
+                    "net charge in an isolated system remains constant",
+                    [
+                        "Charge cannot be created or destroyed.",
+                        "The net charge in an isolated system remains constant during any physical process."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The net charge in an isolated system remains constant during any physical process (or charge cannot be created or destroyed, only transferred from one object to another). (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q6.2] Calculate the number of electrons in excess on sphere P (-4 nC) (enter in scientific notation like 2.5e10).",
+                    "numeric",
+                    "2.5e10",
+                    [
+                        "Convert -4 nC to Coulombs: Q = -4 × 10⁻⁹ C, and qe = -1,6 × 10⁻¹⁹ C.",
+                        "Use n = Q / qe."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• n = Q / qe (✓)\n"
+                    "• n = (-4 × 10⁻⁹) / (-1,6 × 10⁻¹⁹) (✓)\n"
+                    "• n = 2,5 × 10¹⁰ electrons (✓)"
+                ),
+                (
+                    2,
+                    "[Q6.4] Is the force that sphere P (-4 nC) exerts on sphere Q (+3 nC) before touching a force of ATTRACTION or REPULSION?",
+                    "text",
+                    "attraction",
+                    [
+                        "First check Q6.3 (Coulomb's Law, 2 marks) in the memo.",
+                        "Opposite charges (-4 nC and +3 nC) attract each other."
+                    ],
+                    "STEP-BY-STEP MEMO [Q6.3 + Q6.4]:\n"
+                    "• [Q6.3 Coulomb's Law - 2 marks]: The magnitude of the electrostatic force exerted by one point charge on another point charge is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of the distance between them. (✓✓)\n\n"
+                    "• [Q6.4 Force Type - 1 mark]: ATTRACTION (unlike/opposite charges attract) (✓)"
+                ),
+                (
+                    2,
+                    "[Q6.5] The two identical spheres (-4 nC and +3 nC) are brought into contact and separated. Calculate the new charge on each sphere in nC.",
+                    "numeric",
+                    "-0.5",
+                    [
+                        "For identical conducting spheres: Q_new = (Q_P + Q_Q) / 2.",
+                        "(-4 + 3) / 2."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Q_new = (Q_P + Q_Q) / 2 (✓)\n"
+                    "• Q_new = (-4 + 3) / 2 = -0,5 nC (or -5 × 10⁻¹⁰ C) (✓)"
+                ),
+                (
+                    4,
+                    "[Q6.6] Calculate the magnitude of the electrostatic force (in N) now exerted by sphere P on sphere Q at 4 cm apart (enter in scientific notation like 1.41e-6).",
+                    "numeric",
+                    "1.41e-6",
+                    [
+                        "Convert units to SI: Q1 = Q2 = 0,5 nC = 0,5 × 10⁻⁹ C (do not put minus signs into Coulomb's law), and r = 4 cm = 0,04 m.",
+                        "Use F = k·|Q1·Q2| / r²."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• F = k·|Q1·Q2| / r² (✓)\n"
+                    "• F = (9,0 × 10⁹)(0,5 × 10⁻⁹)(0,5 × 10⁻⁹) / (0,04)² (✓✓)\n"
+                    "• F = (2,25 × 10⁻⁹) / 0,0016 = 1,41 × 10⁻⁶ N (repulsion) (✓)"
+                ),
+                (
+                    1,
+                    "[Q6.7] By what factor will the magnitude of the force in QUESTION 6.6 change if the distance between the spheres is halved? (Enter a single number).",
+                    "numeric",
+                    "4",
+                    [
+                        "Since F ∝ 1 / r², replacing r with (1/2)r gives 1 / (1/2)².",
+                        "1 / (1/4) = 4."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Factor = 4 (increases by a factor of 4, because F ∝ 1/r² → 1/(½)² = 4) (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "elec_p4",
+            "title": "Grade 11 Exemplar Paper 1 (Q7 - Sphere Q & Sphere R at Point P)",
+            "image_url": "/static/papers/elec_p4_sphere_q_and_r.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q7.1] Define the term 'electric field at a point'.",
+                    "text",
+                    "electrostatic force experienced per unit positive charge",
+                    [
+                        "First check Q7.2 Field Pattern (2 marks): Since the electric field at P points TOWARDS Q, sphere Q is NEGATIVELY charged, so field lines point radially INWARDS towards Q.",
+                        "For Q7.1, define electric field at a point."
+                    ],
+                    "STEP-BY-STEP MEMO [Q7.1 + Q7.2]:\n"
+                    "• [Q7.1 Definition - 2 marks]: The electric field at a point is the electrostatic force experienced per unit positive charge placed at that point. (✓✓)\n\n"
+                    "• [Q7.2 Electric Field Pattern around Q - 2 marks]:\n"
+                    "  - Radial straight lines pointing INWARDS towards sphere Q (since E at P is directed towards Q, Q is negative) (✓)\n"
+                    "  - Symmetrical lines touching the sphere and not crossing each other (✓)"
+                ),
+                (
+                    4,
+                    "[Q7.3] Calculate the magnitude of the charge on sphere Q (in C) given E = 6 × 10⁷ N·C⁻¹ at r = 1,5 m (enter in scientific notation like 1.5e-2).",
+                    "numeric",
+                    "0.015",
+                    [
+                        "Rearrange E = k·Q / r² to solve for Q: Q = E·r² / k.",
+                        "Q = (6 × 10⁷)(1,5)² / (9,0 × 10⁹)."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• E = k·Q / r² (✓)\n"
+                    "• 6 × 10⁷ = (9,0 × 10⁹)·Q / (1,5)² (✓)\n"
+                    "• Q = (6 × 10⁷ × 2,25) / (9,0 × 10⁹) (✓)\n"
+                    "• Q = 1,35 × 10⁸ / 9,0 × 10⁹ = 0,015 C (or 1,5 × 10⁻² C, negative) (✓)"
+                ),
+                (
+                    5,
+                    "[Q7.4] Sphere R (with an excess of 10⁵ electrons) is placed 0,75 m to the right of Q. Calculate the magnitude of the net electric field strength (in N·C⁻¹) at point P (enter in scientific notation like 6.00e7).",
+                    "numeric",
+                    "60000000",
+                    [
+                        "First find the charge on R: Q_R = n·qe = (10⁵)(-1,6 × 10⁻¹⁹) = -1,6 × 10⁻¹⁴ C (negative, so E_R at P also points RIGHT towards R).",
+                        "Distance from R to P is r_RP = 1,5 + 0,75 = 2,25 m. Calculate E_R = k·|Q_R| / (2,25)² and add E_Q + E_R."
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "1. Find the charge on sphere R (excess electrons → negatively charged):\n"
+                    "   • Q_R = n·qe = (10⁵)(-1,6 × 10⁻¹⁹) = -1,6 × 10⁻¹⁴ C (✓)\n\n"
+                    "2. Calculate electric field at P due to R (distance r_RP = 1,5 + 0,75 = 2,25 m):\n"
+                    "   • E_R = k·|Q_R| / r² (✓)\n"
+                    "   • E_R = (9,0 × 10⁹)(1,6 × 10⁻¹⁴) / (2,25)² (✓)\n"
+                    "   • E_R = (1,44 × 10⁻⁴) / 5,0625 = 2,84 × 10⁻⁵ N·C⁻¹ to the right (towards negative R)\n\n"
+                    "3. Calculate net electric field at P (both E_Q and E_R point to the right):\n"
+                    "   • E_net = E_Q + E_R (✓)\n"
+                    "   • E_net = (6 × 10⁷) + (2,84 × 10⁻⁵) = 6,00 × 10⁷ N·C⁻¹ to the right (✓)"
+                )
             ]
         }
     ],
+
     "10. Electromagnetism": [
         {
             "paper_id": "mag_p1",
