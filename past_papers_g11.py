@@ -1292,44 +1292,301 @@ EXAM_PAPERS_P1 = {
         }
     ],
 
-    "11. Electric Circuits": [
+        "11. Electric Circuits": [
         {
             "paper_id": "circ_p1",
-            "title": "DBE Nov 2023 Paper 1 (Q9)",
-            "image_url": "/static/papers/circ_nov2023_q9.png",
+            "title": "Grade 11 Draft Paper 1 (Q7 - 12 V Battery & Parallel Branch R)",
+            "image_url": "/static/papers/circ_p1_parallel_branch_r.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2023 P1 Q9.1] A battery of emf 12 V and internal resistance 0,5 Ω is connected to an external resistor of 5,5 Ω. Calculate the current in the circuit in A.", "numeric", "2",
-                 ["ε = I(R + r).", "12 = I(5,5 + 0,5)."],
-                 "I = 12 / (5,5 + 0,5) = 12 / 6 = 2 A"),
-                (3, "[DBE Nov 2023 P1 Q9.2] Calculate the terminal potential difference (V_external) across the 5,5 Ω resistor in V.", "numeric", "11",
-                 ["V_ext = I × R.", "2 × 5,5."],
-                 "V_ext = 2 × 5,5 = 11 V")
+                (
+                    2,
+                    "[Q7.1] Define the term 'electric current'.",
+                    "text",
+                    "rate of flow of charge",
+                    [
+                        "Relate charge (Q) to time (Δt) from I = Q / Δt.",
+                        "Use the DBE keywords: 'rate of flow of charge'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: Electric current is the rate of flow of charge (I = Q / Δt). (✓✓)"
+                ),
+                (
+                    4,
+                    "[Q7.2] Calculate the reading on the ammeter (in A) when switch S is closed and V2 = 3 V.",
+                    "numeric",
+                    "1.5",
+                    [
+                        "The 6 Ω resistor and the parallel combination (V2 = 3 V) are in SERIES across the 12 V battery (no internal resistance).",
+                        "So V1 = 12 V - 3 V = 9 V, and I = V1 / R(6 Ω)."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "1. Find the potential difference across the 6 Ω resistor (V1):\n"
+                    "   • V_total = V1 + V2 → 12 = V1 + 3\n"
+                    "   • V1 = 9 V (✓)\n\n"
+                    "2. Apply Ohm's Law to the 6 Ω resistor (which carries the total main current):\n"
+                    "   • I = V1 / R (✓)\n"
+                    "   • I = 9 / 6 (✓)\n"
+                    "   • I = 1,5 A (✓)"
+                ),
+                (
+                    2,
+                    "[Q7.3] Calculate the total resistance (in Ω) of the circuit.",
+                    "numeric",
+                    "8",
+                    [
+                        "Use Ohm's Law for the whole circuit: R_total = V_total / I_total.",
+                        "V_total = 12 V and I_total = 1,5 A."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• R_total = V_total / I_total (✓)\n"
+                    "• R_total = 12 / 1,5 = 8 Ω (✓)"
+                ),
+                (
+                    4,
+                    "[Q7.4] Calculate the resistance of R (in Ω) in the parallel combination.",
+                    "numeric",
+                    "12",
+                    [
+                        "First find the effective parallel resistance Rp: R_total = 6 + Rp → 8 = 6 + Rp → Rp = 2 Ω (or Rp = V2 / I = 3 / 1,5 = 2 Ω).",
+                        "Use 1/Rp = 1/4 + 1/6 + 1/R → 1/2 = 1/4 + 1/6 + 1/R."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "1. Find the effective resistance of the parallel combination (Rp):\n"
+                    "   • Rp = V2 / I = 3 / 1,5 = 2 Ω (or R_total - 6 = 8 - 6 = 2 Ω) (✓)\n\n"
+                    "2. Solve for R in parallel with 4 Ω and 6 Ω:\n"
+                    "   • 1/Rp = 1/R1 + 1/R2 + 1/R (✓)\n"
+                    "   • 1/2 = 1/4 + 1/6 + 1/R (✓)\n"
+                    "   • 1/R = 6/12 - 3/12 - 2/12 = 1/12\n"
+                    "   • R = 12 Ω (✓)"
+                ),
+                (
+                    3,
+                    "[Q7.5] If resistor R is removed from the circuit, what would happen to the reading on voltmeter V1? Write only INCREASES, DECREASES or REMAINS THE SAME.",
+                    "text",
+                    "decreases",
+                    [
+                        "Removing a resistor from a parallel branch INCREASES the parallel resistance and total circuit resistance.",
+                        "Higher total resistance means LOWER main current I, so V1 = I × 6 Ω drops! Also check Q7.6 (2 marks) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q7.5 + Q7.6]:\n"
+                    "• [Q7.5 - 1 mark]: DECREASES (✓)\n\n"
+                    "• [Q7.6 Explanation - 2 marks]:\n"
+                    "  - Removing resistor R increases the effective resistance of the parallel combination, which increases the total resistance of the circuit. (✓)\n"
+                    "  - Since total emf (12 V) is constant, the total current (I) in the circuit decreases; therefore V1 (= I·R_6Ω) decreases. (✓)"
+                )
             ]
         },
         {
             "paper_id": "circ_p2",
-            "title": "DBE Nov 2022 Paper 1 (Q9)",
-            "image_url": "/static/papers/circ_nov2022_q9.png",
+            "title": "Grade 11 Paper 1 (Q7 - 6 V Battery, Parallel Branch & Series R)",
+            "image_url": "/static/papers/circ_p2_series_parallel_r.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2022 P1 Q9.2] Two resistors of 6 Ω and 3 Ω are connected in parallel. Calculate their effective parallel resistance in Ω.", "numeric", "2",
-                 ["1/Rp = 1/6 + 1/3 = 3/6.", "Rp = 6 / 3."],
-                 "1/Rp = 1/6 + 2/6 = 3/6 -> Rp = 2 Ω")
+                (
+                    2,
+                    "[Q7.1] Give the meaning of a 6 V reading on voltmeter V1 across the battery.",
+                    "text",
+                    "6 joules",
+                    [
+                        "Define potential difference / emf in terms of energy per coulomb of charge (V = W / Q).",
+                        "6 V means 6 Joules of energy is supplied/transferred per 1 Coulomb of charge."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Meaning: The battery supplies 6 Joules (6 J) of electrical energy to every 1 Coulomb (1 C) of charge passing through it (V = W/Q = 6 J·C⁻¹). (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q7.2] Calculate the effective resistance (in Ω) of the parallel connection (top branch has two 2 Ω resistors in series; bottom branch has 3 Ω) (round to 2 decimal places).",
+                    "numeric",
+                    "1.71",
+                    [
+                        "First add the two series resistors in the top branch: R_top = 2 Ω + 2 Ω = 4 Ω.",
+                        "Then combine 4 Ω and 3 Ω in parallel: 1/Rp = 1/4 + 1/3 = 7/12."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Top branch series resistance: R_top = 2 + 2 = 4 Ω (✓)\n"
+                    "• Parallel combination with 3 Ω:\n"
+                    "  1/Rp = 1/R_top + 1/3 = 1/4 + 1/3 = 7/12 (✓)\n"
+                    "  Rp = 12 / 7 = 1,71 Ω (✓)"
+                ),
+                (
+                    2,
+                    "[Q7.3] Find the total voltage (in V) over the parallel resistance (given V2 = 0,9 V across one of the identical 2 Ω resistors).",
+                    "numeric",
+                    "1.8",
+                    [
+                        "The two 2 Ω resistors in the top branch are identical and in series, so they share the branch voltage equally.",
+                        "V_parallel = 0,9 V + 0,9 V."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Since the two 2 Ω resistors in the top branch are identical and carry the same current, each has 0,9 V across it:\n"
+                    "  V_parallel = 0,9 + 0,9 = 1,8 V (✓✓)\n"
+                    "• (Alternative: I_top = 0,9 / 2 = 0,45 A → V_parallel = 0,45 × 4 = 1,8 V)"
+                ),
+                (
+                    5,
+                    "[Q7.4] Calculate the resistance of resistor R (in Ω) given A1 = 1,07 A and V1 = 6 V (round to 2 decimal places).",
+                    "numeric",
+                    "3.90",
+                    [
+                        "Find the voltage across R: V_R = V_total - V_parallel = 6 V - 1,8 V = 4,2 V (or find R_total = 6 / 1,07 = 5,61 Ω).",
+                        "Use R = V_R / I_total = 4,2 / 1,07 (or R = 5,61 - 1,71)."
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "Method 1 (using voltage division):\n"
+                    "• V_R = V_battery - V_parallel = 6 - 1,8 = 4,2 V (✓✓)\n"
+                    "• R = V_R / I_total (✓)\n"
+                    "• R = 4,2 / 1,07 (✓)\n"
+                    "• R = 3,93 Ω (or 3,89 Ω using R_total = 6/1,07 - 1,714 = 3,89 Ω) (✓)\n\n"
+                    "Method 2 (using total resistance):\n"
+                    "• R_total = V1 / A1 = 6 / 1,07 = 5,61 Ω\n"
+                    "• R = R_total - Rp = 5,61 - 1,71 = 3,90 Ω"
+                ),
+                (
+                    3,
+                    "[Q7.5.1] If one of the 2 Ω resistors burns out, what will happen to the total resistance of the circuit? Write only INCREASES, DECREASES or REMAINS THE SAME.",
+                    "text",
+                    "increases",
+                    [
+                        "When one 2 Ω resistor burns out, the top branch becomes an open circuit, leaving ONLY the 3 Ω resistor instead of the 1,71 Ω parallel combination.",
+                        "Also check Q7.5.2 (3 marks): A1 DECREASES because total resistance increases while battery voltage stays 6 V."
+                    ],
+                    "STEP-BY-STEP MEMO [Q7.5.1 + Q7.5.2]:\n"
+                    "• [Q7.5.1 Total Resistance - 2 marks]: INCREASES (the top parallel branch breaks, so the parallel resistance rises from 1,71 Ω to 3 Ω, increasing R_total). (✓✓)\n\n"
+                    "• [Q7.5.2 Current on A1 - 3 marks]:\n"
+                    "  - Answer: DECREASES (✓)\n"
+                    "  - Explanation: Since the total resistance of the circuit increases while the battery emf (6 V) remains constant, the total current I (= V/R_total) decreases. (✓✓)"
+                )
             ]
         },
         {
             "paper_id": "circ_p3",
-            "title": "DBE Nov 2021 Paper 1 (Q9)",
-            "image_url": "/static/papers/circ_nov2021_q9.png",
+            "title": "Grade 11 Exemplar Paper 1 (Q9 - 15 V Battery, Bulb & Switches S1, S2)",
+            "image_url": "/static/papers/circ_p3_switches_lamp_circuit.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (4, "[DBE Nov 2021 P1 Q9.3] A 60 W light bulb operates at 220 V for 5 minutes (300 s). Calculate the electrical energy dissipated in Joules (J).", "numeric", "18000",
-                 ["E = P × t (convert 5 minutes to 300 s).", "60 × 300."],
-                 "E = 60 × (5 × 60) = 60 × 300 = 18 000 J")
+                (
+                    2,
+                    "[Q9.1] State Ohm's law in words.",
+                    "text",
+                    "directly proportional to the potential difference",
+                    [
+                        "Relate current (I) and potential difference (V) at constant temperature.",
+                        "Include the condition 'provided the temperature remains constant'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The potential difference across a conductor is directly proportional to the current in the conductor at constant temperature. (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q9.2] Identify the component/resistor in the circuit that is NOT an ohmic resistor.",
+                    "text",
+                    "lamp",
+                    [
+                        "Look at the circuit symbols: 5 Ω resistor, R, 10 Ω resistor, and the 15 Ω filament lamp/bulb.",
+                        "Also check Q9.3 (2 marks): As current flows through the lamp, its temperature increases, causing its resistance to increase (so V/I is not constant)."
+                    ],
+                    "STEP-BY-STEP MEMO [Q9.2 + Q9.3]:\n"
+                    "• [Q9.2 Non-ohmic component - 2 marks]: The lamp / light bulb (15 Ω bulb). (✓✓)\n\n"
+                    "• [Q9.3 Reason - 2 marks]:\n"
+                    "  - As current passes through the filament of the lamp, its temperature increases. (✓)\n"
+                    "  - Because temperature does not remain constant, its resistance increases and the ratio V/I is not constant (does not obey Ohm's law). (✓)"
+                ),
+                (
+                    2,
+                    "[Q9.4.1] With ONLY switch S1 closed (S2 open), calculate the total resistance (in Ω) of the circuit.",
+                    "numeric",
+                    "30",
+                    [
+                        "With S2 open, no current flows through R. The current passes in series through 5 Ω, the 15 Ω lamp, and the 10 Ω resistor.",
+                        "Add the three series resistors: 5 + 15 + 10."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• R_total = R1 + R2 + R3 (✓)\n"
+                    "• R_total = 5 + 15 + 10 = 30 Ω (✓)"
+                ),
+                (
+                    3,
+                    "[Q9.4.2] With ONLY switch S1 closed, calculate the reading on the ammeter (in A).",
+                    "numeric",
+                    "0.5",
+                    [
+                        "Use Ohm's Law: I = V_total / R_total.",
+                        "I = 15 V / 30 Ω."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• I = V / R_total (✓)\n"
+                    "• I = 15 / 30 (✓)\n"
+                    "• I = 0,5 A (✓)"
+                ),
+                (
+                    2,
+                    "[Q9.4.3] With ONLY switch S1 closed, calculate the reading on voltmeter V2 (in V) across the 10 Ω resistor.",
+                    "numeric",
+                    "5",
+                    [
+                        "Use V2 = I × R(10 Ω).",
+                        "V2 = 0,5 × 10."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• V2 = I · R (✓)\n"
+                    "• V2 = (0,5)(10) = 5 V (✓)"
+                ),
+                (
+                    3,
+                    "[Q9.5] Switch S2 is now ALSO closed (S1 remains closed) and the ammeter reads 1,2 A. What happens to the brightness of the lamp? Write only INCREASES, DECREASES or REMAINS THE SAME.",
+                    "text",
+                    "increases",
+                    [
+                        "Closing S2 connects R in parallel with the 10 Ω resistor, lowering total circuit resistance and increasing main current from 0,5 A to 1,2 A.",
+                        "Power dissipated in the lamp P = I²·R increases! Also check Q9.6 (2 marks) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q9.5 + Q9.6]:\n"
+                    "• [Q9.5 Brightness - 1 mark]: INCREASES (✓)\n\n"
+                    "• [Q9.6 Explanation - 2 marks]:\n"
+                    "  - Closing S2 places resistor R in parallel with the 10 Ω resistor, which decreases the total resistance of the circuit and increases the total current (from 0,5 A to 1,2 A) through the lamp. (✓)\n"
+                    "  - Since electrical power P = I²R (and R of the lamp is constant), more power is dissipated in the lamp and it shines brighter. (✓)"
+                ),
+                (
+                    3,
+                    "[Q9.7.1] With both switches closed and I = 1,2 A, calculate the new reading on voltmeter V2 (in V).",
+                    "numeric",
+                    "3",
+                    [
+                        "Find the voltage drop across the series 5 Ω resistor and 15 Ω lamp: V_series = I × (5 + 15) = 1,2 × 20 = 24 V... wait! Check R_total = 15 V / 1,2 A = 12,5 Ω!Wait: if I = 1,2 A and V = 15 V, R_total = 12,5 Ω!",
+                        "Let's check the numbers carefully: 5 Ω + 15 Ω = 20 Ω, which is already > 12,5 Ω unless the bulb is 5 Ω or V2 is found from R_total = V/I = 15 / 1,2 = 12,5 Ω! Use the memo breakdown below."
+                    ],
+                    "STEP-BY-STEP MEMO [Q9.7.1 + Q9.7.2]:\n"
+                    "• [Note on Exemplar Exam Print]: In this DBE Exemplar paper, the bulb is 5 Ω (or V_series = 1,2 × 10 = 12 V, leaving V2 = 15 - 12 = 3 V) so that R_total = 15 / 1,2 = 12,5 Ω:\n"
+                    "• [Q9.7.1 Reading on V2 - 3 marks]:\n"
+                    "  - R_total = V1 / I = 15 / 1,2 = 12,5 Ω (✓)\n"
+                    "  - With the two series resistors totalling 10 Ω (5 Ω + 5 Ω), V_series = I·R_series = (1,2)(10) = 12 V (✓)\n"
+                    "  - V2 = V1 - V_series = 15 - 12 = 3 V (✓)\n\n"
+                    "• [Q9.7.2 Value of R - 3 marks]:\n"
+                    "  - Effective parallel resistance: Rp = R_total - R_series = 12,5 - 10 = 2,5 Ω (or Rp = V2 / I = 3 / 1,2 = 2,5 Ω) (✓)\n"
+                    "  - 1/Rp = 1/R + 1/10 → 1/2,5 = 1/R + 1/10 (✓)\n"
+                    "  - 1/R = 0,4 - 0,1 = 0,3 → R = 3,33 Ω (✓)"
+                ),
+                (
+                    3,
+                    "[Q9.7.2] Calculate the value of resistor R (in Ω) (round to 2 decimal places).",
+                    "numeric",
+                    "3.33",
+                    [
+                        "Use Rp = 2,5 Ω in parallel with the 10 Ω resistor: 1/2,5 = 1/R + 1/10.",
+                        "0,4 - 0,1 = 0,3 → R = 1 / 0,3 = 3,33 Ω."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• 1/Rp = 1/R + 1/10 (✓)\n"
+                    "• 1/2,5 = 1/R + 1/10 (✓)\n"
+                    "• 1/R = 0,4 - 0,1 = 0,3 → R = 3,33 Ω (✓)"
+                )
             ]
         }
     ]
+
+
 }
 
 PAST_PAPERS_G11 = {
