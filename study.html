@@ -667,10 +667,12 @@
       <button class="btn-primary" onclick="startSession()">Start Studying ✨</button>
     </div>
 
-    <div id="modeSwitcher" class="mode-tabs" style="display:none;">
+       <div id="modeSwitcher" class="mode-tabs" style="display:none;">
       <button id="tabPractice" class="mode-tab active" onclick="switchMode('practice')">📖 Topic Practice</button>
-      <button id="tabExamP1" class="mode-tab" onclick="switchMode('exam')">📝 Grade 11 Paper 1 Exams</button>
+      <button id="tabExamP1" class="mode-tab" onclick="switchMode('p1')">⚡ Paper 1 (Physics)</button>
+      <button id="tabExamP2" class="mode-tab" onclick="switchMode('p2')">🧪 Paper 2 (Chemistry)</button>
     </div>
+
 
     <div id="practiceCard" class="card" style="display:none;">
       <span class="badge" id="meta">Loading...</span>
@@ -715,8 +717,8 @@
       <div id="resultBox"></div>
     </div>
 
-    <div id="examCard" class="card" style="display:none;">
-      <span class="badge">⚡ Grade 11 Physics • Paper 1 Exam Simulator</span>
+        <div id="examCard" class="card" style="display:none;">
+      <span id="examBadge" class="badge">⚡ Grade 11 Physics • Paper 1 Exam Simulator</span>
       <p style="font-size:13px; color:#cbd5e1; margin-top:8px;">1. Select a topic → 2. Pick a past paper → 3. Submit to unlock the step-by-step memo & video.</p>
 
       <select id="examTopicSelect" onchange="renderPaperChoices()"></select>
@@ -748,143 +750,62 @@
     </div>
   </div>
 
-  <script>
-    let studentId = null;
-    let currentQ = null;
-    let hintStep = 0;
-    let p1PapersData = {};
-
-    function insertSymbol(sym) {
-      const input = document.getElementById('answerInput');
-      const start = input.selectionStart || input.value.length;
-      const end = input.selectionEnd || input.value.length;
-      input.value = input.value.substring(0, start) + sym + input.value.substring(end);
-      input.focus();
-      input.setSelectionRange(start + sym.length, start + sym.length);
-    }
+      let activeExamPaperType = 'p1';
 
     function switchMode(mode) {
       document.getElementById('tabPractice').classList.toggle('active', mode === 'practice');
-      document.getElementById('tabExamP1').classList.toggle('active', mode === 'exam');
+      document.getElementById('tabExamP1').classList.toggle('active', mode === 'p1');
+      document.getElementById('tabExamP2').classList.toggle('active', mode === 'p2');
+
       document.getElementById('practiceCard').style.display = mode === 'practice' ? 'block' : 'none';
-      document.getElementById('examCard').style.display = mode === 'exam' ? 'block' : 'none';
-    }
+      document.getElementById('examCard').style.display = (mode === 'p1' || mode === 'p2') ? 'block' : 'none';
 
-    async function startSession() {
-      const name = document.getElementById('studentName').value;
-      const phone = document.getElementById('studentPhone').value;
-      const grade = Number(document.getElementById('gradeSelect').value);
-      if (!name || !phone) { alert('Please enter your name and WhatsApp number'); return; }
-
-      const res = await fetch('/students/login', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: name, phone: phone, grade: grade })
-      });
-      const data = await res.json();
-      studentId = data.student_id;
-
-      document.getElementById('loginCard').style.display = 'none';
-      document.getElementById('modeSwitcher').style.display = 'flex';
-      document.getElementById('practiceCard').style.display = 'block';
-
-      await loadTopics(grade);
-      await loadNextQuestion();
-      await loadExamPapersP1();
-    }
-
-    async function loadTopics(grade) {
-      const res = await fetch(`/topics/${grade}`);
-      const data = await res.json();
-      const sel = document.getElementById('topicSelect');
-      sel.innerHTML = '<option value="">🎯 Smart Practice (Weakest Topic First)</option>';
-      data.topics.forEach(t => {
-        const opt = document.createElement('option');
-        opt.value = t.id;
-        opt.textContent = `${t.subject}: ${t.name}`;
-        sel.appendChild(opt);
-      });
-      sel.style.display = 'block';
-    }
-
-    function changeTopic() {
-      loadNextQuestion();
-    }
-
-    async function loadNextQuestion() {
-      const topicId = document.getElementById('topicSelect').value;
-      const excludeId = currentQ ? currentQ.question_id : '';
-      let url = `/practice/student/${studentId}?`;
-      if (excludeId) url += `exclude_id=${excludeId}&`;
-      if (topicId) url += `topic_id=${topicId}`;
-
-      const res = await fetch(url);
-      currentQ = await res.json();
-      hintStep = 0;
-
-      document.getElementById('meta').textContent = `Grade ${currentQ.grade} • ${currentQ.subject} • ${currentQ.topic_name} (${currentQ.marks} marks)`;
-      document.getElementById('mastery').textContent = `Current Topic Mastery: ${currentQ.current_mastery}%`;
-      document.getElementById('guideContent').textContent = currentQ.topic_notes || 'Read the question carefully and show all steps on paper.';
-      document.getElementById('prompt').textContent = currentQ.prompt;
-      document.getElementById('hintsBox').innerHTML = '';
-      document.getElementById('resultBox').innerHTML = '';
-      document.getElementById('answerInput').value = '';
-    }
-
-    async function loadHint() {
-      if (!currentQ) return;
-      hintStep += 1;
-      const res = await fetch(`/questions/${currentQ.question_id}/hint/${hintStep}`);
-      if (!res.ok) { alert('No more hints available for this question!'); return; }
-      const data = await res.json();
-      const div = document.createElement('div');
-      div.className = 'box';
-      div.textContent = `💡 Hint ${data.hint_number}/${data.total_hints}: ${data.hint}`;
-      document.getElementById('hintsBox').appendChild(div);
-    }
-
-    async function submitAns() {
-      const ans = document.getElementById('answerInput').value;
-      if (!ans.trim()) { alert('Please enter your answer first.'); return; }
-
-      const res = await fetch('/attempts/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          student_id: studentId,
-          question_id: currentQ.question_id,
-          submitted_answer: ans,
-          hints_used: hintStep
-        })
-      });
-      const data = await res.json();
-      document.getElementById('resultBox').innerHTML = `
-        <div class="box" style="border: 1.5px solid ${data.is_correct ? '#22c55e' : '#ef4444'};">
-          <strong>${data.is_correct ? '✅ Correct!' : '❌ Incorrect'}</strong> — ${data.recommendation}<br/>
-          <div class="memo-text"><strong>📝 Step-by-Step Memo:</strong>\n${data.full_solution}</div>
-          <button class="btn-primary" onclick="loadNextQuestion()">Next Question →</button>
-        </div>
-      `;
+      if (mode === 'p1' || mode === 'p2') {
+        activeExamPaperType = mode;
+        const badge = document.getElementById('examBadge');
+        badge.textContent = mode === 'p1'
+          ? '⚡ Grade 11 Physics • Paper 1 Exam Simulator'
+          : '🧪 Grade 11 Chemistry • Paper 2 Exam Simulator';
+        populateExamTopics();
+      }
     }
 
     async function loadExamPapersP1() {
       const res = await fetch('/exam-papers/p1');
       const data = await res.json();
       p1PapersData = data.papers_by_topic || {};
+      populateExamTopics();
+    }
+
+    function populateExamTopics() {
       const sel = document.getElementById('examTopicSelect');
       sel.innerHTML = '';
+      const targetSubject = activeExamPaperType === 'p1' ? 'Physical Sciences' : 'Chemistry (Paper 2)';
+      const prefix = activeExamPaperType === 'p1' ? 'Physics P1' : 'Chemistry P2';
+
       Object.keys(p1PapersData).forEach(topicName => {
-        const opt = document.createElement('option');
-        opt.value = topicName;
-        opt.textContent = `Physics P1: ${topicName}`;
-        sel.appendChild(opt);
+        const entry = p1PapersData[topicName];
+        if (entry && entry.subject === targetSubject) {
+          const opt = document.createElement('option');
+          opt.value = topicName;
+          opt.textContent = `${prefix}: ${topicName}`;
+          sel.appendChild(opt);
+        }
       });
+
+      if (sel.options.length === 0) {
+        const opt = document.createElement('option');
+        opt.value = '';
+        opt.textContent = `No ${prefix} papers uploaded yet`;
+        sel.appendChild(opt);
+      }
       renderPaperChoices();
     }
 
     function renderPaperChoices() {
       const topicName = document.getElementById('examTopicSelect').value;
-      const papers = p1PapersData[topicName] || [];
+      const entry = p1PapersData[topicName];
+      const papers = entry ? entry.papers : [];
       const container = document.getElementById('paperChoices');
       container.innerHTML = '';
       document.getElementById('activePaperArea').style.display = 'none';
@@ -902,7 +823,7 @@
       document.querySelectorAll('.paper-btn').forEach(b => b.classList.remove('active'));
       clickedBtn.classList.add('active');
 
-      const paper = p1PapersData[topicName][idx];
+      const paper = p1PapersData[topicName].papers[idx];
       document.getElementById('activePaperArea').style.display = 'block';
 
       const imgEl = document.getElementById('paperImg');
@@ -932,29 +853,5 @@
       });
     }
 
-    async function submitExamSubQuestion(questionId, youtubeUrl) {
-      const ans = document.getElementById(`exam_ans_${questionId}`).value;
-      if (!ans.trim()) { alert('Please enter your final answer first to unlock the memo.'); return; }
-
-      const res = await fetch('/attempts/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          student_id: studentId,
-          question_id: questionId,
-          submitted_answer: ans,
-          hints_used: 0
-        })
-      });
-      const data = await res.json();
-      document.getElementById(`exam_res_${questionId}`).innerHTML = `
-        <div class="box" style="border: 1.5px solid ${data.is_correct ? '#22c55e' : '#ef4444'};">
-          <strong>${data.is_correct ? '✅ Correct!' : '❌ Incorrect'}</strong> — New Topic Mastery: ${Math.round(data.new_mastery_score * 100)}%<br/>
-          <div class="memo-text"><strong>🔓 Official DBE Memo:</strong>\n${data.full_solution}</div>
-          <a class="btn-yt" href="${youtubeUrl}" target="_blank" rel="noopener">▶️ Watch Video Walkthrough on YouTube</a>
-        </div>
-      `;
-    }
-  </script>
 </body>
 </html>
