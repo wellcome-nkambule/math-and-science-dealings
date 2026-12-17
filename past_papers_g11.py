@@ -2684,8 +2684,83 @@ EXAM_PAPERS_P1 = {
                     "  - ΔH = D - A (or ΔH = C - E, or ΔH = B, or ΔH = F) (✓✓)"
                 )
             ]
-        }
-    ],
+        },
+            {
+                "paper_id": "chem_energy_p3",
+                "title": "Grade 11 Exemplar Paper 2 (Q8 - NH₄Cl + H₂O Potential Energy Profile)",
+                "image_url": "/static/papers/chem_energy_p3_nh4cl_profile.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        3,
+                        "[Q8.1] Is NH₄Cl + H₂O → NH₄⁺ + Cl⁻ + H₂O an EXOTHERMIC or ENDOTHERMIC reaction?",
+                        "text",
+                        "endothermic",
+                        [
+                            "Look at the energy values on the y-axis: reactants start at 0 kJ·mol⁻¹ and products end higher at 14,8 kJ·mol⁻¹.",
+                            "Also check Q8.2 (Explanation: energy of products is higher than energy of reactants / ΔH > 0, 2 marks) in the memo."
+                        ],
+                        "STEP-BY-STEP MEMO [Q8.1 + Q8.2]:\n"
+                        "• [Q8.1 Type of Reaction - 1 mark]: Endothermic (✓)\n"
+                        "• [Q8.2 Explanation - 2 marks]:\n"
+                        "  - The potential energy of the products (14,8 kJ·mol⁻¹) is greater than the potential energy of the reactants (0 kJ·mol⁻¹), so ΔH > 0 (net heat energy is absorbed). (✓✓)"
+                    ),
+                    (
+                        2,
+                        "[Q8.3] State the enthalpy change (ΔH, in kJ·mol⁻¹) of this reaction.",
+                        "numeric",
+                        "14.8",
+                        [
+                            "ΔH = E(products) - E(reactants) = 14,8 - 0.",
+                            "Positive because it is endothermic (+14,8 kJ·mol⁻¹)."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• ΔH = H(products) - H(reactants) = 14,8 - 0 = +14,8 kJ·mol⁻¹ (interval 1 or 6) (✓✓)"
+                    ),
+                    (
+                        1,
+                        "[Q8.4] Which number on the graph (1, 2, 3, 4, 5 or 6) represents the enthalpy for the REVERSE reaction?",
+                        "numeric",
+                        "6",
+                        [
+                            "The enthalpy difference between products (14,8) and reactants (0) is shown by interval 1 (upwards) and interval 6 (downwards, reverse).",
+                            "Enter 6 (or 1)."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• Answer: 6 (or 1 — represents ΔH_reverse = -14,8 kJ·mol⁻¹) (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q8.6] Give the number on the graph (1, 2, 3, 4, 5 or 6) that represents the activated complex.",
+                        "numeric",
+                        "3",
+                        [
+                            "First check Q8.5 (Activation energy definition: minimum energy needed for a reaction to take place, 2 marks) in the memo.",
+                            "The activated complex is the unstable transition state at the very peak (20 kJ·mol⁻¹), labelled 3."
+                        ],
+                        "STEP-BY-STEP MEMO [Q8.5 (2 marks) + Q8.6 (1 mark)]:\n"
+                        "• [Q8.5 Definition of Activation Energy - 2 marks]: Activation energy is the minimum energy needed for a reaction to take place. (✓✓)\n"
+                        "• [Q8.6 Activated Complex Label - 1 mark]: 3 (at 20 kJ·mol⁻¹) (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q8.7] How would a catalyst affect the activation energy in this reaction? Write only INCREASES, DECREASES or REMAINS THE SAME.",
+                        "text",
+                        "decreases",
+                        [
+                            "A catalyst provides an alternative pathway of lower activation energy.",
+                            "Also check Q8.8 (Dotted curve starts at 0 and ends at 14,8 with a lower peak below 20 kJ·mol⁻¹, 2 marks) in the memo."
+                        ],
+                        "STEP-BY-STEP MEMO [Q8.7 (2 marks) + Q8.8 (2 marks)]:\n"
+                        "• [Q8.7 Effect of Catalyst - 2 marks]:\n"
+                        "  - A catalyst DECREASES the activation energy (✓) by providing an alternative reaction pathway of lower activation energy. (✓)\n\n"
+                        "• [Q8.8 Dotted Line Sketch - 2 marks]:\n"
+                        "  - Dotted curve starts at 0 kJ·mol⁻¹ and ends at 14,8 kJ·mol⁻¹ (ΔH unchanged) (✓), with a lower peak below 20 kJ·mol⁻¹ (✓)."
+                    )
+                ]
+            }
+
+        ],
 
     "13. Acids, Bases & Redox Reactions": [
         {
@@ -2913,7 +2988,164 @@ EXAM_PAPERS_P1 = {
                     "  - The equivalence point occurs in an acidic medium (pH < 7), which falls inside the pH colour-change range of methyl orange (3,1 – 4,4). (✓)"
                 )
             ]
+        },
+        {
+            "paper_id": "chem_acid_p4",
+            "title": "Grade 11 Exemplar Paper 2 (Q8 - Acid-Carbonate & Conjugate Pairs)",
+            "image_url": "/static/papers/chem_acid_p4_mgco3_conjugate.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q8.1] Define a Brønsted-Lowry acid.",
+                    "text",
+                    "proton donor",
+                    [
+                        "Brønsted-Lowry defines acids and bases in terms of H⁺ ions (protons).",
+                        "An acid is a proton (H⁺ ion) donor."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: A Brønsted-Lowry acid is a proton (H⁺ ion) donor. (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q8.2] Predict the products of H₂SO₄ + MgCO₃ → (enter the three chemical formulas separated by spaces, e.g. MgSO4 CO2 H2O).",
+                    "text",
+                    "mgso4",
+                    [
+                        "Acid + Metal Carbonate → Salt + Carbon Dioxide + Water.",
+                        "Products: MgSO₄ + CO₂ + H₂O."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Balanced Equation: H₂SO₄ + MgCO₃ → MgSO₄ + CO₂ + H₂O (✓✓)"
+                ),
+                (
+                    4,
+                    "[Q8.3] In the reaction NaCN(aq) + HBr(aq) → NaBr(aq) + HCN(aq), identify the Brønsted-Lowry ACID (enter formula).",
+                    "text",
+                    "hbr",
+                    [
+                        "Look at which reactant donates a proton (H⁺): HBr donates H⁺ to become Br⁻ (in NaBr).",
+                        "Review both conjugate acid-base pairs in the memo after submitting."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• Pair 1: HBr (Brønsted-Lowry ACID — proton donor) and Br⁻ / NaBr (conjugate BASE) (✓✓)\n"
+                    "• Pair 2: CN⁻ / NaCN (Brønsted-Lowry BASE — proton acceptor) and HCN (conjugate ACID) (✓✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "chem_acid_p5",
+            "title": "Grade 11 Exemplar Paper 2 (Q8 - Zinc Sulphate & Aluminium Redox)",
+            "image_url": "/static/papers/chem_acid_p5_znso4_al_redox.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q8.1] Define a redox reaction.",
+                    "text",
+                    "transfer of electrons",
+                    [
+                        "A redox reaction involves both oxidation and reduction occurring simultaneously.",
+                        "Include 'a reaction involving the transfer of electrons' (or a change in oxidation numbers)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: A redox reaction is a reaction in which electrons are transferred from one substance to another (oxidation and reduction occur simultaneously). (✓✓)"
+                ),
+                (
+                    6,
+                    "[Q8.2.1 – Q8.2.3] For ZnSO₄ + Al → Al₂(SO₄)₃ + Zn, what is the coefficient of Zn²⁺ (or ZnSO₄) in the balanced net redox equation?",
+                    "numeric",
+                    "3",
+                    [
+                        "Oxidation half-reaction: Al → Al³⁺ + 3e⁻ (multiply by 2). Reduction half-reaction: Zn²⁺ + 2e⁻ → Zn (multiply by 3) to balance 6 electrons!",
+                        "Balanced net ionic equation: 2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn."
+                    ],
+                    "STEP-BY-STEP MEMO [Q8.2.1 (2 marks) + Q8.2.2 (2 marks) + Q8.2.3 (2 marks)]:\n"
+                    "• [Q8.2.1 Oxidation Half-Reaction - 2 marks]: Al → Al³⁺ + 3e⁻ (✓✓)\n"
+                    "• [Q8.2.2 Reduction Half-Reaction - 2 marks]: Zn²⁺ + 2e⁻ → Zn (✓✓)\n"
+                    "• [Q8.2.3 Balanced Net Reaction - 2 marks]:\n"
+                    "  2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn (or 2Al + 3ZnSO₄ → Al₂(SO₄)₃ + 3Zn) (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q8.3] Identify the reducing agent in this reaction (enter symbol or name).",
+                    "text",
+                    "al",
+                    [
+                        "The reducing agent is the substance that gets OXIDISED (loses electrons).",
+                        "Al loses 3 electrons to become Al³⁺."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Answer: Al / Aluminium (Al is oxidised from 0 to +3 and donates electrons to Zn²⁺). (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "chem_acid_p6",
+            "title": "Grade 11 Exemplar Paper 2 (Q9 - Dichromate & Fe²⁺ + Cl₂ Redox)",
+            "image_url": "/static/papers/chem_acid_p6_fe_cl2_redox.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q9.1.1] Define 'oxidation' in terms of oxidation numbers.",
+                    "text",
+                    "increase in oxidation number",
+                    [
+                        "When an atom loses negatively charged electrons, its oxidation number goes UP.",
+                        "Oxidation is an increase in oxidation number."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: Oxidation is an increase in oxidation number. (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q9.1.2] Calculate the oxidation number of chromium in Cr₂O₇²⁻ (enter a number like +6 or 6).",
+                    "numeric",
+                    "6",
+                    [
+                        "In a polyatomic ion, the sum of oxidation numbers equals the ion charge (-2): 2x + 7(-2) = -2.",
+                        "2x - 14 = -2 → 2x = +12 → x = +6."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Sum of oxidation numbers in Cr₂O₇²⁻ = -2:\n"
+                    "  2x + 7(-2) = -2 (✓)\n"
+                    "  2x = +12 → x = +6 (✓)"
+                ),
+                (
+                    3,
+                    "[Q9.2.2] In Fe²⁺(aq) + Cl₂(g) → Fe³⁺(aq) + Cl⁻, identify the FORMULA of the reducing agent.",
+                    "text",
+                    "fe2+",
+                    [
+                        "First check Q9.2.1 (1 mark: it is a redox reaction because electrons are transferred / oxidation numbers of Fe and Cl change) in the memo.",
+                        "Fe²⁺ increases in oxidation number from +2 to +3, so Fe²⁺ is oxidised and acts as the reducing agent!"
+                    ],
+                    "STEP-BY-STEP MEMO [Q9.2.1 (1 mark) + Q9.2.2 (2 marks)]:\n"
+                    "• [Q9.2.1 Why Redox - 1 mark]: There is a transfer of electrons / the oxidation numbers of Fe (+2 to +3) and Cl (0 to -1) change. (✓)\n\n"
+                    "• [Q9.2.2 Reducing Agent & Explanation - 2 marks]:\n"
+                    "  - Formula: Fe²⁺ (✓)\n"
+                    "  - Explanation: Fe²⁺ is oxidised because its oxidation number increases from +2 to +3. (✓)"
+                ),
+                (
+                    6,
+                    "[Q9.2.3 & Q9.2.4] Write down the coefficient of Fe²⁺ in the balanced net redox reaction for Fe²⁺(aq) + Cl₂(g) → Fe³⁺(aq) + Cl⁻.",
+                    "numeric",
+                    "2",
+                    [
+                        "Reduction half-reaction (Q9.2.3): Cl₂ + 2e⁻ → 2Cl⁻. Oxidation half-reaction: Fe²⁺ → Fe³⁺ + e⁻ (multiply by 2 to balance 2 electrons).",
+                        "Balanced net equation (Q9.2.4): 2Fe²⁺(aq) + Cl₂(g) → 2Fe³⁺(aq) + 2Cl⁻(aq)."
+                    ],
+                    "STEP-BY-STEP MEMO [Q9.2.3 (2 marks) + Q9.2.4 (4 marks)]:\n"
+                    "• [Q9.2.3 Reduction Half-Reaction - 2 marks]:\n"
+                    "  Cl₂(g) + 2e⁻ → 2Cl⁻(aq) (✓✓)\n\n"
+                    "• [Q9.2.4 Balanced Net Redox Equation - 4 marks]:\n"
+                    "  2Fe²⁺(aq) + Cl₂(g) → 2Fe³⁺(aq) + 2Cl⁻(aq) (✓✓✓✓)"
+                )
+            ]
         }
+
     ],
 
     "14. The Lithosphere": [
