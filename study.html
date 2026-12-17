@@ -750,7 +750,21 @@
     </div>
   </div>
 
-      let activeExamPaperType = 'p1';
+       <script>
+    let studentId = null;
+    let currentQ = null;
+    let hintStep = 0;
+    let p1PapersData = {};
+    let activeExamPaperType = 'p1';
+
+    function insertSymbol(sym) {
+      const input = document.getElementById('answerInput');
+      const start = input.selectionStart || input.value.length;
+      const end = input.selectionEnd || input.value.length;
+      input.value = input.value.substring(0, start) + sym + input.value.substring(end);
+      input.focus();
+      input.setSelectionRange(start + sym.length, start + sym.length);
+    }
 
     function switchMode(mode) {
       document.getElementById('tabPractice').classList.toggle('active', mode === 'practice');
@@ -768,6 +782,120 @@
           : '🧪 Grade 11 Chemistry • Paper 2 Exam Simulator';
         populateExamTopics();
       }
+    }
+
+    async function startSession() {
+      const name = document.getElementById('studentName').value;
+      const phone = document.getElementById('studentPhone').value;
+      const grade = Number(document.getElementById('gradeSelect').value);
+      if (!name || !phone) { alert('Please enter your name and WhatsApp number'); return; }
+
+      const res = await fetch('/students/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: name, phone: phone, grade: grade })
+      });
+      const data = await res.json();
+      studentId = data.student_id;
+
+      document.getElementById('loginCard').style.display = 'none';
+      document.getElementById('modeSwitcher').style.display = 'flex';
+      document.getElementById('practiceCard').style.display = 'block';
+
+      await loadTopics(grade);
+      await loadNextQuestion();
+      await loadExamPapersP1();
+    }
+
+    async function loadTopics(grade) {
+      const res = await fetch(`/topics/${grade}`);
+      const data = await res.json();
+      const sel = document.getElementById('topicSelect');
+      sel.innerHTML = '<option value="">🎯 Smart Practice (Weakest Topic First)</option>';
+      data.topics.forEach(t => {
+        const opt = document.createElement('option');
+        opt.value = t.id;
+        opt.textContent = `${t.subject}: ${t.name}`;
+        sel.appendChild(opt);
+      });
+      sel.style.display = 'block';
+    }
+
+    function changeTopic() {
+      loadNextQuestion();
+    }
+
+    async function loadNextQuestion() {
+      const topicId = document.getElementById('topicSelect').value;
+      const excludeId = currentQ ? currentQ.question_id : '';
+      let url = `/practice/student/${studentId}?`;
+      if (excludeId) url += `exclude_id=${excludeId}&`;
+      if (topicId) url += `topic_id=${topicId}`;
+
+      const res = await fetch(url);
+      currentQ = await res.json();
+      hintStep = 0;
+
+      document.getElementById('meta').textContent = `Grade ${currentQ.grade} • ${currentQ.subject} • ${currentQ.topic_name} (${currentQ.marks} marks)`;
+      document.getElementById('mastery').textContent = `Current Topic Mastery: ${currentQ.current_mastery}%`;
+      document.getElementById('guideContent').textContent = currentQ.topic_notes || 'Read the question carefully and show all steps on paper.';
+      document.getElementById('prompt').textContent = currentQ.prompt;
+      document.getElementById('hintsBox').innerHTML = '';
+      document.getElementById('resultBox').innerHTML = '';
+      document.getElementById('answerInput').value = '';
+    }
+
+    async function loadHint() {
+      if (!currentQ) return;
+      hintStep += 1;
+      const res = await fetch(`/questions/${currentQ.question_id}/hint/${hintStep}`);
+      if (!res.ok) { alert('No more hints available for this question!'); return; }
+      const data = await res.json();
+      const div = document.createElement('div');
+      div.className = 'box';
+      div.textContent = `💡 Hint ${data.hint_number}/${data.total_hints}: ${data.hint}`;
+      document.getElementById('hintsBox').appendChild(div);
+    }
+    async function submitAns() {
+      const ans = document.getElementById('answerInput').value;
+      if (!ans.trim()) { alert('Please enter your answer first.'); return; }
+
+      const res = await fetch('/attempts/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          student_id: studentId,
+          question_id: currentQ.question_id,
+          submitted_answer: ans,
+          hints_used: hintStep
+        })
+      });
+      const data = await res.json();
+      const resBox = document.getElementById('resultBox');
+      resBox.innerHTML = '';
+
+      const box = document.createElement('div');
+      box.className = 'box';
+      box.style.border = `1.5px solid ${data.is_correct ? '#22c55e' : '#ef4444'}`;
+
+      const header = document.createElement('strong');
+      header.textContent = data.is_correct ? '✅ Correct!' : '❌ Incorrect';
+      box.appendChild(header);
+      box.appendChild(document.createTextNode(` — ${data.recommendation}`));
+
+      const memoDiv = document.createElement('div');
+      memoDiv.className = 'memo-text';
+      memoDiv.innerHTML = '<strong>📝 Step-by-Step Memo:</strong>\n';
+      memoDiv.appendChild(document.createTextNode(data.full_solution));
+      box.appendChild(memoDiv);
+
+      const nextBtn = document.createElement('button');
+      nextBtn.className = 'btn-primary';
+      nextBtn.textContent = 'Next Question →';
+      nextBtn.onclick = loadNextQuestion;
+      box.appendChild(nextBtn);
+
+      resBox.appendChild(box);
     }
 
     async function loadExamPapersP1() {
@@ -853,5 +981,49 @@
       });
     }
 
+    async function submitExamSubQuestion(questionId, youtubeUrl) {
+      const ans = document.getElementById(`exam_ans_${questionId}`).value;
+      if (!ans.trim()) { alert('Please enter your final answer first to unlock the memo.'); return; }
+
+      const res = await fetch('/attempts/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          student_id: studentId,
+          question_id: questionId,
+          submitted_answer: ans,
+          hints_used: 0
+        })
+      });
+      const data = await res.json();
+      const resBox = document.getElementById(`exam_res_${questionId}`);
+      resBox.innerHTML = '';
+
+      const box = document.createElement('div');
+      box.className = 'box';
+      box.style.border = `1.5px solid ${data.is_correct ? '#22c55e' : '#ef4444'}`;
+
+      const header = document.createElement('strong');
+      header.textContent = data.is_correct ? '✅ Correct!' : '❌ Incorrect';
+      box.appendChild(header);
+      box.appendChild(document.createTextNode(` — New Topic Mastery: ${Math.round(data.new_mastery_score * 100)}%`));
+
+      const memoDiv = document.createElement('div');
+      memoDiv.className = 'memo-text';
+      memoDiv.innerHTML = '<strong>🔓 Official DBE Memo:</strong>\n';
+      memoDiv.appendChild(document.createTextNode(data.full_solution));
+      box.appendChild(memoDiv);
+
+      const ytLink = document.createElement('a');
+      ytLink.className = 'btn-yt';
+      ytLink.href = youtubeUrl;
+      ytLink.target = '_blank';
+      ytLink.rel = 'noopener';
+      ytLink.textContent = '▶️ Watch Video Walkthrough on YouTube';
+      box.appendChild(ytLink);
+
+      resBox.appendChild(box);
+    }
+  </script>
 </body>
 </html>
