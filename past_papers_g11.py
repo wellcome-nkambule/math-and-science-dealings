@@ -1707,7 +1707,76 @@ EXAM_PAPERS_P1 = {
                     "  - Shape & Symmetry: Because CO₂ has a LINEAR molecular shape, the molecule is completely symmetrical and the two equal bond dipoles cancel each other out, making CO₂ non-polar overall. (✓)"
                 )
             ]
+        },
+
+        {
+            "paper_id": "chem_atom_p3",
+            "title": "Grade 11 Exemplar Paper 2 (Q3 - Hydrogen Fluoride & Calcium Fluoride)",
+            "image_url": "/static/papers/chem_atom_p3_hf_caf2.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    6,
+                    "[Q3.2] Define a polar covalent bond.",
+                    "text",
+                    "unequal sharing of electrons",
+                    [
+                        "First check Q3.1.1 Lewis diagram for HF (2 marks: H sharing 1 pair with F, plus 3 lone pairs on F) and Q3.1.2 for CaF₂ (2 marks: [Ca]²⁺ and two [:F:]⁻ ions).",
+                        "For Q3.2, include the key phrase 'unequal sharing of electrons' due to a difference in electronegativity."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.1.1 + Q3.1.2 + Q3.2]:\n"
+                    "• [Q3.1.1 Lewis Diagram of HF - 2 marks]: H and F sharing 1 pair of electrons, with 3 lone pairs (6 non-bonding electrons) around F. (✓✓)\n"
+                    "• [Q3.1.2 Lewis Diagram of CaF₂ - 2 marks]: [Ca]²⁺ and two [:F:]⁻ ions (each F surrounded by 8 valence electrons inside square brackets with a - charge). (✓✓)\n\n"
+                    "• [Q3.2 Definition of Polar Covalent Bond - 2 marks]:\n"
+                    "  A polar covalent bond is an unequal sharing of electrons leading to a dipole forming (as a result of electronegativity difference). (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q3.3.1] Which of the TWO products (CaSO₄ or HF) would most likely be a GAS at room temperature?",
+                    "text",
+                    "hf",
+                    [
+                        "Simple covalent molecules with intermolecular forces between discrete molecules tend to be gases at room temperature.",
+                        "Also check Q3.3.2 (CaSO₄ is a crystalline ionic solid) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.3.1 + Q3.3.2]:\n"
+                    "• [Q3.3.1 Gas at room temperature - 1 mark]: HF / Hydrogen fluoride (✓)\n"
+                    "• [Q3.3.2 Crystalline solid at room temperature - 1 mark]: CaSO₄ / Calcium sulphate (✓)"
+                ),
+                (
+                    4,
+                    "[Q3.4] Define electronegativity.",
+                    "text",
+                    "measure of the tendency of an atom to attract",
+                    [
+                        "Start with 'A measure of the tendency of an atom in a molecule to attract bonding electrons.'",
+                        "Also check Q3.5 (ΔEN in CaF₂ = 4,0 - 1,0 = 3,0 → Ionic bond) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.4 + Q3.5]:\n"
+                    "• [Q3.4 Definition of Electronegativity - 2 marks]:\n"
+                    "  Electronegativity is a measure of the tendency of an atom in a molecule to attract bonding electrons. (✓✓)\n\n"
+                    "• [Q3.5 Type of Bond in CaF₂ - 2 marks]:\n"
+                    "  - ΔEN = EN(F) - EN(Ca) = 4,0 - 1,0 = 3,0 (✓)\n"
+                    "  - Since ΔEN > 2,1 (metal + non-metal), an IONIC bond will form. (✓)"
+                ),
+                (
+                    3,
+                    "[Q3.6] Will HF be a polar or non-polar molecule?",
+                    "text",
+                    "polar",
+                    [
+                        "HF is a diatomic molecule with two different atoms (H and F) having very different electronegativities.",
+                        "Also check Q3.7 calculation (ΔEN = 4,0 - 2,1 = 1,9) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.6 + Q3.7]:\n"
+                    "• [Q3.6 Polarity of HF - 1 mark]: Polar (✓)\n\n"
+                    "• [Q3.7 Explanation Using Calculation - 2 marks]:\n"
+                    "  - ΔEN = EN(F) - EN(H) = 4,0 - 2,1 = 1,9 (✓)\n"
+                    "  - Because ΔEN = 1,9 (polar covalent bond) and HF is a linear diatomic molecule with an asymmetrical charge distribution (Hδ⁺—Fδ⁻), the molecule has a net dipole and is polar. (✓)"
+                )
+            ]
         }
+
     ],
 
     "4. Intermolecular Forces": [
@@ -1774,6 +1843,145 @@ EXAM_PAPERS_P1 = {
                 )
             ]
         },
+        {
+            "paper_id": "chem_imf_p2",
+            "title": "Grade 11 Paper 2 (Q3 - Hydrogen Halides Boiling Points Table)",
+            "image_url": "/static/papers/chem_imf_p2_hydrogen_halides.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q3.1] Define the term 'boiling point'.",
+                    "text",
+                    "vapour pressure equals atmospheric pressure",
+                    [
+                        "Relate the vapour pressure of the liquid to atmospheric/external pressure.",
+                        "Include 'temperature at which the vapour pressure of a substance equals atmospheric pressure'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The temperature at which the vapour pressure of a substance equals atmospheric (external) pressure. (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q3.2] What is the relationship between the strength of the intermolecular forces and boiling point? (e.g. 'directly proportional' or 'stronger IMFs give higher boiling point')",
+                    "text",
+                    "directly proportional",
+                    [
+                        "When intermolecular forces are stronger, more energy is needed to separate the molecules into a gas.",
+                        "Accepted: directly proportional / as strength of intermolecular forces increases, boiling point increases."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Answer: Boiling point is directly proportional to the strength of the intermolecular forces (the stronger the intermolecular forces, the higher the boiling point). (✓)"
+                ),
+                (
+                    2,
+                    "[Q3.3.1] Which of the hydrogen halides (A, B, C or D) in the table has the highest vapour pressure?",
+                    "text",
+                    "b",
+                    [
+                        "Highest vapour pressure corresponds to the weakest intermolecular forces and the LOWEST boiling point (-85 °C).",
+                        "Look at compound B (HCl) with boiling point -85 °C."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Answer: B (or HCl) (✓)\n"
+                    "• Reason: It has the lowest boiling point (-85 °C), meaning its intermolecular forces are the weakest and molecules escape into the vapour phase most easily. (✓)"
+                ),
+                (
+                    11,
+                    "[Q3.3.2] Which of the hydrogen halides (A, B, C or D) has the strongest intermolecular forces?",
+                    "text",
+                    "a",
+                    [
+                        "Strongest intermolecular forces require the most energy to overcome, giving the HIGHEST boiling point (19,4 °C).",
+                        "Also review Q3.4 line graph guidelines (6 marks) and Q3.5 full 4-mark comparison of A (HF) vs B (HCl) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.3.2 + Q3.4 + Q3.5]:\n"
+                    "• [Q3.3.2 Strongest Intermolecular Forces - 1 mark]: A (or HF) (✓)\n\n"
+                    "• [Q3.4 Line Graph Guidelines - 6 marks]:\n"
+                    "  - Appropriate heading showing both variables: 'Boiling points of hydrogen halides' (✓)\n"
+                    "  - X-axis labelled 'Hydrogen halides' (HF, HCl, HBr, HI) with equal spacing (✓)\n"
+                    "  - Y-axis labelled 'Boiling point (°C)' with an appropriate uniform scale from -100 °C to +30 °C (✓)\n"
+                    "  - All 4 points plotted accurately: (HF; 19,4), (HCl; -85), (HBr; -67), (HI; -35,5) and joined with straight line segments (✓✓✓)\n\n"
+                    "• [Q3.5 Comparison of Compounds A (HF) and B (HCl) - 4 marks]:\n"
+                    "  - Type of IMFs: Compound A (HF) has strong HYDROGEN BONDS between molecules, whereas Compound B (HCl) only has weaker DIPOLE-DIPOLE forces (and London forces). (✓✓)\n"
+                    "  - Strength of IMFs: Hydrogen bonds between HF molecules are much stronger than the dipole-dipole forces between HCl molecules. (✓)\n"
+                    "  - Energy: More energy is required to overcome the stronger intermolecular forces in HF than in HCl, resulting in a higher boiling point for HF. (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "chem_imf_p3",
+            "title": "Grade 11 Exemplar Paper 2 (Q3 - Group 17 Halogens & IMFs)",
+            "image_url": "/static/papers/chem_imf_p3_halogens_imf.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q3.1] Define the term 'boiling point'.",
+                    "text",
+                    "vapour pressure equals atmospheric pressure",
+                    [
+                        "Relate vapour pressure of the substance to atmospheric pressure.",
+                        "Include 'temperature at which the vapour pressure of a substance equals atmospheric pressure'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The temperature at which the vapour pressure of a substance equals atmospheric (external) pressure. (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q3.2.1] What type of intermolecular forces will there be between diatomic halogen molecules (such as F₂ and Cl₂)?",
+                    "text",
+                    "induced dipole",
+                    [
+                        "Diatomic molecules made of two identical atoms (F₂, Cl₂) are completely non-polar.",
+                        "Accepted: induced dipole forces / London forces / dispersion forces."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Answer: Induced dipole forces (London forces / dispersion forces). (✓)"
+                ),
+                (
+                    4,
+                    "[Q3.2.2] Which ONE of the following halogens will have the highest boiling point: Cl₂ or I₂?",
+                    "text",
+                    "i2",
+                    [
+                        "Iodine (I₂) has a much larger molecular mass and larger electron cloud than chlorine (Cl₂).",
+                        "Also check Q3.2.3 full 3-mark explanation in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q3.2.2 + Q3.2.3]:\n"
+                    "• [Q3.2.2 Highest Boiling Point - 1 mark]: I₂ / Iodine (✓)\n\n"
+                    "• [Q3.2.3 Explanation - 3 marks]:\n"
+                    "  - I₂ has a larger molecular mass / larger molecular size (larger electron cloud / surface area) than Cl₂. (✓)\n"
+                    "  - Therefore, I₂ has stronger induced dipole (London) forces between its molecules. (✓)\n"
+                    "  - More energy is required to overcome the stronger intermolecular forces in I₂, resulting in a higher boiling point. (✓)"
+                ),
+                (
+                    1,
+                    "[Q3.3.1] From the list (HCl, Cl₂, NH₃, CO₂, CaCl₂), which substance has hydrogen bonds between its molecules?",
+                    "text",
+                    "nh3",
+                    [
+                        "Hydrogen bonding occurs when H is covalently bonded directly to N, O, or F.",
+                        "Look for Nitrogen bonded to Hydrogen (NH₃)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Answer: NH₃ / Ammonia (✓)"
+                ),
+                (
+                    1,
+                    "[Q3.3.2] From the list (HCl, Cl₂, NH₃, CO₂, CaCl₂), which substance has dipole-dipole forces (without hydrogen bonding)?",
+                    "text",
+                    "hcl",
+                    [
+                        "Cl₂ and CO₂ are non-polar (London forces only); CaCl₂ is ionic; NH₃ has hydrogen bonding.",
+                        "HCl is a polar covalent molecule without N, O, or F."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Answer: HCl / Hydrogen chloride (✓)"
+                )
+            ]
+        },
+
 
         {
             "paper_id": "chem_imf_2023",
