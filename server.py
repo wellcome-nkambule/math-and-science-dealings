@@ -396,8 +396,12 @@ def get_p1_exam_papers(db: Session = Depends(get_db)):
                 "youtube_url": p["youtube_url"],
                 "questions": q_items,
             })
-        structured[topic_name] = paper_list
+        structured[topic_name] = {
+            "subject": topic.subject,
+            "papers": paper_list,
+        }
     return {"papers_by_topic": structured}
+
 @app.get("/topics/{grade}")
 def list_topics(grade: int, db: Session = Depends(get_db)):
     topics = db.query(Topic).filter(Topic.grade == grade).order_by(Topic.id).all()
