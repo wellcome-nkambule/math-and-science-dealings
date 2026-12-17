@@ -2689,41 +2689,229 @@ EXAM_PAPERS_P1 = {
 
     "13. Acids, Bases & Redox Reactions": [
         {
-            "paper_id": "chem_acid_2023",
-            "title": "DBE Nov 2023 Paper 2 (Q7 & Q8 - Acids, Bases & Redox)",
-            "image_url": "/static/papers/chem_acid_nov2023_q7.png",
+            "paper_id": "chem_acid_p1",
+            "title": "Grade 11 Exemplar Paper 2 (Q7 - Haber Process Redox Reactions)",
+            "image_url": "/static/papers/chem_acid_p1_haber_redox.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[DBE Nov 2023 P2 Q7.1] Define an acid according to the Lowry-Brønsted theory.", "text",
-                 "proton donor",
-                 ["Lowry-Brønsted defines acids and bases in terms of H⁺ ions (protons).",
-                  "An acid is a proton (H⁺ ion) donor."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: An acid is a proton (H⁺ ion) donor. (✓✓)")
+                (
+                    2,
+                    "[Q7.1] Define the term 'oxidation' in terms of electron transfer.",
+                    "text",
+                    "loss of electrons",
+                    [
+                        "Remember OIL RIG: Oxidation Is Loss...",
+                        "Oxidation is the loss of electrons."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: Oxidation is the loss of electrons. (✓✓)"
+                ),
+                (
+                    4,
+                    "[Q7.3] In the Haber process (N₂ + 3H₂ → 2NH₃), identify the oxidising agent (enter formula or name).",
+                    "text",
+                    "n2",
+                    [
+                        "First check Q7.2 Reduction half-reaction (2 marks): N₂ + 6H⁺ + 6e⁻ → 2NH₃ (or N₂ + 6e⁻ → 2N³⁻).",
+                        "The oxidising agent is the substance that gets REDUCED (gains electrons) — N₂ goes from oxidation state 0 to -3."
+                    ],
+                    "STEP-BY-STEP MEMO [Q7.2 + Q7.3]:\n"
+                    "• [Q7.2 Reduction Half-Reaction - 2 marks]:\n"
+                    "  N₂ + 6H⁺ + 6e⁻ → 2NH₃ (or N₂ + 6e⁻ → 2N³⁻) (✓✓)\n\n"
+                    "• [Q7.3 Oxidising Agent - 2 marks]:\n"
+                    "  N₂ / Nitrogen (nitrogen is reduced because its oxidation number decreases from 0 in N₂ to -3 in NH₃). (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q7.4] Calculate the oxidation number of nitrogen in HNO₃ (enter a signed or whole number like +5 or 5).",
+                    "numeric",
+                    "5",
+                    [
+                        "In a neutral compound, the sum of oxidation numbers equals 0: (+1 for H) + x + 3(-2 for O) = 0.",
+                        "1 + x - 6 = 0 → x = +5."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Sum of oxidation numbers in HNO₃ = 0:\n"
+                    "  (+1) + x + 3(-2) = 0 (✓)\n"
+                    "  1 + x - 6 = 0 → x = +5 (✓)"
+                )
             ]
         },
         {
-            "paper_id": "chem_acid_2022",
-            "title": "DBE Nov 2022 Paper 2 (Q7 & Q8 - Acids, Bases & Redox)",
-            "image_url": "/static/papers/chem_acid_nov2022_q7.png",
+            "paper_id": "chem_acid_p2",
+            "title": "Grade 11 Paper 2 (Q7 - Sulphuric Acid Ionisation & Titration)",
+            "image_url": "/static/papers/chem_acid_p2_h2so4_titration.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[DBE Nov 2022 P2 Q8.1] Define 'oxidation' in terms of electron transfer.", "text",
-                 "loss of electrons",
-                 ["Remember OIL RIG: Oxidation Is Loss...", "Oxidation is the loss of electrons."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: Oxidation is the loss of electrons. (✓✓)")
+                (
+                    2,
+                    "[Q7.1.1] Give the Lowry-Brønsted definition of an acid.",
+                    "text",
+                    "proton donor",
+                    [
+                        "Lowry-Brønsted defines acids and bases in terms of H⁺ ions (protons).",
+                        "An acid is a proton (H⁺ ion) donor."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: An acid is a proton (H⁺ ion) donor. (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q7.1.2] Write down the FORMULA of the conjugate acid of HSO₄⁻ (first) and the conjugate base of HSO₄⁻ (second).",
+                    "text",
+                    "h2so4",
+                    [
+                        "To form the conjugate ACID of HSO₄⁻, ADD one H⁺: HSO₄⁻ + H⁺ → H₂SO₄.",
+                        "To form the conjugate BASE of HSO₄⁻, REMOVE one H⁺: HSO₄⁻ - H⁺ → SO₄²⁻."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Conjugate acid of HSO₄⁻: H₂SO₄ (✓)\n"
+                    "• Conjugate base of HSO₄⁻: SO₄²⁻ (✓)"
+                ),
+                (
+                    2,
+                    "[Q7.1.3] Which ONE of the compounds/ions in reactions (I) and (II) is an ampholyte?",
+                    "text",
+                    "hso4-",
+                    [
+                        "An ampholyte acts as a base in reaction (I) (accepting H⁺ to form H₂SO₄) and as an acid in reaction (II) (donating H⁺ to form SO₄²⁻).",
+                        "Also note H₂O is an ampholyte in general, though HSO₄⁻ is shown acting as both across (I) and (II)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Answer: HSO₄⁻ (hydrogen sulphate ion) (also accept H₂O / water) (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q7.2.1] Why is H₂SO₄ regarded as a strong acid?",
+                    "text",
+                    "ionises completely",
+                    [
+                        "Strong acids donate protons completely when dissolved in water.",
+                        "Include the keywords 'ionises completely in water to form a high concentration of H₃O⁺ ions'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Reason: H₂SO₄ ionises completely in water to form a high concentration of hydronium (H₃O⁺) ions. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q7.2.2] How many moles of NaHCO₃ are present in 20 cm³ of the 0,2 mol·dm⁻³ NaHCO₃ solution?",
+                    "numeric",
+                    "0.004",
+                    [
+                        "Convert volume to dm³: V = 20 cm³ / 1 000 = 0,02 dm³.",
+                        "Use n = c·V = 0,2 × 0,02."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• V = 20 / 1 000 = 0,02 dm³ (✓)\n"
+                    "• n = c · V = (0,2)(0,02) (✓)\n"
+                    "• n = 0,004 mol (or 4 × 10⁻³ mol) (✓)"
+                ),
+                (
+                    2,
+                    "[Q7.2.3] Determine the number of moles of H₂SO₄ that are neutralised by 20 cm³ of the 0,2 mol·dm⁻³ NaHCO₃ solution.",
+                    "numeric",
+                    "0.002",
+                    [
+                        "Look at the balanced equation: 2NaHCO₃ + H₂SO₄ → Na₂SO₄ + 2CO₂ + 2H₂O.",
+                        "Mole ratio NaHCO₃ : H₂SO₄ = 2 : 1 → n(H₂SO₄) = 0,004 / 2."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Mole ratio NaHCO₃ : H₂SO₄ = 2 : 1 (✓)\n"
+                    "• n(H₂SO₄) = 0,004 / 2 = 0,002 mol (or 2 × 10⁻³ mol) (✓)"
+                ),
+                (
+                    3,
+                    "[Q7.2.4] Calculate the concentration (in mol·dm⁻³) of the 12 cm³ H₂SO₄ solution (round to 2 decimal places).",
+                    "numeric",
+                    "0.17",
+                    [
+                        "Convert 12 cm³ to dm³: V = 12 / 1 000 = 0,012 dm³.",
+                        "Use c = n / V = 0,002 / 0,012."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• c = n / V (✓)\n"
+                    "• c = 0,002 / 0,012 (✓)\n"
+                    "• c = 0,17 mol·dm⁻³ (0,167 mol·dm⁻³) (✓)"
+                )
             ]
         },
         {
-            "paper_id": "chem_acid_2021",
-            "title": "DBE Nov 2021 Paper 2 (Q7 & Q8 - Acids, Bases & Redox)",
-            "image_url": "/static/papers/chem_acid_nov2021_q7.png",
+            "paper_id": "chem_acid_p3",
+            "title": "Grade 11 Exemplar Paper 2 (Q7 - Diprotic Acid, Ampholyte & Indicator)",
+            "image_url": "/static/papers/chem_acid_p3_diprotic_indicator.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[DBE Nov 2021 P2 Q7.1] Define the term 'ampholyte' (amphiprotic substance).", "text",
-                 "act as both an acid and a base",
-                 ["Examples include water (H₂O) and the hydrogen carbonate ion (HCO₃⁻).",
-                  "A substance that can act as either an acid or a base."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: An ampholyte is a substance that can act as either an acid or a base. (✓✓)")
+                (
+                    4,
+                    "[Q7.1.2] Give a reason why sulphuric acid (H₂SO₄) is referred to as a diprotic acid.",
+                    "text",
+                    "two protons",
+                    [
+                        "First check Q7.1.1 (Lowry-Brønsted acid = proton donor, 2 marks) in the memo.",
+                        "'Di-' means two and '-protic' refers to H⁺ ions (protons) donated per molecule."
+                    ],
+                    "STEP-BY-STEP MEMO [Q7.1.1 + Q7.1.2]:\n"
+                    "• [Q7.1.1 Definition of Acid - 2 marks]: An acid is a proton (H⁺ ion) donor. (✓✓)\n\n"
+                    "• [Q7.1.2 Reason for Diprotic Acid - 2 marks]:\n"
+                    "  One molecule of H₂SO₄ can donate TWO protons (H⁺ ions) when it ionises in water. (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q7.1.3] Write down ONE word for 'can behave either as an acid or a base' (describing HSO₄⁻).",
+                    "text",
+                    "ampholyte",
+                    [
+                        "Starts with 'amphi-' or 'ampho-'.",
+                        "Accepted: ampholyte or amphiprotic."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Answer: Ampholyte (or amphiprotic) (✓)"
+                ),
+                (
+                    5,
+                    "[Q7.2.1] What is meant by a 'standard solution'?",
+                    "text",
+                    "concentration is known",
+                    [
+                        "In a titration, one solution has an accurately known concentration so it can be used to find an unknown concentration.",
+                        "Also check Q7.2.2 (Balanced equation: H₂SO₄(aq) + 2H₂O(ℓ) → 2H₃O⁺(aq) + SO₄²⁻(aq), 3 marks) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q7.2.1 + Q7.2.2]:\n"
+                    "• [Q7.2.1 Standard Solution - 2 marks]: A solution of which the exact concentration is known. (✓✓)\n\n"
+                    "• [Q7.2.2 Balanced Equation with Water - 3 marks]:\n"
+                    "  H₂SO₄(aq) + 2H₂O(ℓ) → 2H₃O⁺(aq) + SO₄²⁻(aq) (✓✓✓)\n"
+                    "  (Also accept step 1: H₂SO₄(aq) + H₂O(ℓ) → H₃O⁺(aq) + HSO₄⁻(aq))"
+                ),
+                (
+                    5,
+                    "[Q7.3.1] 20 cm³ of 0,2 mol·dm⁻³ NaHCO₃ neutralises 12 cm³ of H₂SO₄ (2NaHCO₃ + H₂SO₄ → Na₂SO₄ + 2CO₂ + 2H₂O). Calculate the concentration (in mol·dm⁻³) of the H₂SO₄ solution (round to 2 decimal places).",
+                    "numeric",
+                    "0.17",
+                    [
+                        "Use ca·Va / cb·Vb = na / nb → (ca × 12) / (0,2 × 20) = 1 / 2.",
+                        "ca = (0,2 × 20) / (2 × 12) = 4 / 24 = 0,167 mol·dm⁻³."
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "• (ca · Va) / (cb · Vb) = na / nb (✓)\n"
+                    "• (ca × 12) / (0,2 × 20) = 1 / 2 (✓✓)\n"
+                    "• ca = (0,2 × 20) / (2 × 12) = 4 / 24 (✓)\n"
+                    "• ca = 0,17 mol·dm⁻³ (0,167 mol·dm⁻³) (✓)"
+                ),
+                (
+                    3,
+                    "[Q7.3.2] Which ONE of the indicators in the table (Methyl orange, Bromothymol blue, or Phenolphthalein) should be used in this titration?",
+                    "text",
+                    "methyl orange",
+                    [
+                        "Look at the reactants: H₂SO₄ is a STRONG ACID and NaHCO₃ is a WEAK BASE.",
+                        "A strong acid + weak base titration has an ACIDIC equivalence point (pH < 7, around 3–4,5), matching Methyl orange (3,1–4,4)!"
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Indicator: Methyl orange (✓)\n"
+                    "• Explanation:\n"
+                    "  - This is a titration between a STRONG ACID (H₂SO₄) and a WEAK BASE (NaHCO₃). (✓)\n"
+                    "  - The equivalence point occurs in an acidic medium (pH < 7), which falls inside the pH colour-change range of methyl orange (3,1 – 4,4). (✓)"
+                )
             ]
         }
     ],
