@@ -1588,46 +1588,193 @@ EXAM_PAPERS_P1 = {
 
     "3. Atomic Combinations": [
         {
-            "paper_id": "chem_atom_2023",
-            "title": "DBE Nov 2023 Paper 2 (Q2 - Atomic Combinations)",
-            "image_url": "/static/papers/chem_atom_nov2023_q2.png",
+            "paper_id": "chem_atom_p1",
+            "title": "Grade 11 Paper 2 (Q2 - Methane & Magnesium Chloride)",
+            "image_url": "/static/papers/chem_atom_p1_methane_mgcl2.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[DBE Nov 2023 P2 Q2.1] Define the term 'covalent bond'.", "text", "sharing of electrons",
-                 ["Think about what happens to valence electrons between two non-metal atoms.",
-                  "Include the keywords 'sharing of electrons'."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: A covalent bond is a sharing of electrons between two atoms to form a molecule. (✓✓)")
+                (
+                    3,
+                    "[Q2.2] What is the name of the special kind of bond found inside the methane (CH₄) molecule?",
+                    "text",
+                    "covalent bond",
+                    [
+                        "First check Q2.1 Lewis diagram for methane (2 marks): central C atom sharing 1 electron pair with each of the 4 H atoms.",
+                        "Carbon and hydrogen are both non-metals sharing valence electrons."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.1 + Q2.2]:\n"
+                    "• [Q2.1 Lewis Diagram of Methane (CH₄) - 2 marks]:\n"
+                    "  - Central Carbon (C) symbol with 4 shared pairs of dots/crosses (8 valence electrons total) (✓)\n"
+                    "  - Four Hydrogen (H) atoms arranged around C, each sharing 1 electron pair (✓)\n\n"
+                    "• [Q2.2 Type of Bond - 1 mark]: Covalent bond (or single covalent bond) (✓)"
+                ),
+                (
+                    6,
+                    "[Q2.3.2] Magnesium chloride (MgCl₂) is an ionic substance. Calculate the electronegativity difference (ΔEN) between Cl (3,0) and Mg (1,2) to prove this.",
+                    "numeric",
+                    "1.8",
+                    [
+                        "First check Q2.3.1 Lewis electron transfer diagram (4 marks): Mg loses 2 valence electrons to two Cl atoms, forming [Mg]²⁺ and two [:Cl:]⁻ ions.",
+                        "For Q2.3.2, subtract the smaller electronegativity from the larger one: ΔEN = EN(Cl) - EN(Mg) = 3,0 - 1,2."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.3.1 + Q2.3.2]:\n"
+                    "• [Q2.3.1 Lewis Electron Transfer Diagram for MgCl₂ - 4 marks]:\n"
+                    "  - Mg atom with 2 valence dots transferring 1 electron to each of two Cl atoms (each having 7 valence electrons) (✓✓)\n"
+                    "  - Products shown in brackets with charges: [Mg]²⁺ and 2 [:Cl:]⁻ (each Cl surrounded by 8 valence electrons) (✓✓)\n\n"
+                    "• [Q2.3.2 Electronegativity Calculation - 2 marks]:\n"
+                    "  - ΔEN = EN(Cl) - EN(Mg) = 3,0 - 1,2 = 1,8 (✓)\n"
+                    "  - Note: Because Mg is a metal (low EN) and Cl is a non-metal (high EN) with a large ΔEN (1,8), electrons are transferred to form an ionic bond. (✓)"
+                )
             ]
         },
         {
-            "paper_id": "chem_atom_2022",
-            "title": "DBE Nov 2022 Paper 2 (Q2 - Atomic Combinations)",
-            "image_url": "/static/papers/chem_atom_nov2022_q2.png",
+            "paper_id": "chem_atom_p2",
+            "title": "Grade 11 Exemplar Paper 2 (Q2 - Calcium Carbonate & CO₂)",
+            "image_url": "/static/papers/chem_atom_p2_cao_co2.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[DBE Nov 2022 P2 Q2.1] Define the term 'electronegativity'.", "text",
-                 "measure of the tendency of an atom to attract",
-                 ["Relate it to how strongly an atom attracts a shared pair of bonding electrons.",
-                  "Start with 'A measure of the tendency of an atom in a molecule to attract...'"],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: Electronegativity is a measure of the tendency of an atom in a molecule to attract bonding electrons. (✓✓)")
-            ]
-        },
-        {
-            "paper_id": "chem_atom_2021",
-            "title": "DBE Nov 2021 Paper 2 (Q2 - Atomic Combinations)",
-            "image_url": "/static/papers/chem_atom_nov2021_q2.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (2,
-                 "[DBE Nov 2021 P2 Q2.1] State the molecular shape of a water (H₂O) molecule according to VSEPR theory.",
-                 "text", "angular",
-                 ["Oxygen has 2 bonding pairs and 2 lone pairs (AX₂E₂).", "Accepted terms: angular or bent."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Shape: Angular / Bent (general formula AX₂E₂). (✓✓)")
+                (
+                    6,
+                    "[Q2.2] Define a covalent bond.",
+                    "text",
+                    "sharing of electrons",
+                    [
+                        "First check Q2.1.1 Lewis diagram for CO₂ (2 marks: double bonds O=C=O with 2 lone pairs on each O) and Q2.1.2 for Ca²⁺ (2 marks: [Ca]²⁺ with 0 valence dots).",
+                        "For Q2.2, include the keywords 'sharing of electrons between two atoms'."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.1.1 + Q2.1.2 + Q2.2]:\n"
+                    "• [Q2.1.1 Lewis Diagram of CO₂ - 2 marks]: Central C sharing two pairs of electrons (double bond) with each O atom; each O has two lone pairs (8 electrons around every atom). (✓✓)\n"
+                    "• [Q2.1.2 Lewis Diagram of Ca²⁺ - 2 marks]: [Ca]²⁺ (calcium symbol in square brackets with 2+ charge and no valence dots). (✓✓)\n\n"
+                    "• [Q2.2 Definition of Covalent Bond - 2 marks]:\n"
+                    "  A covalent bond is a sharing of electrons between two atoms to form a molecule. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q2.3] Identify the metal in the reaction CaO + CO₂ → CaCO₃ (enter symbol or name).",
+                    "text",
+                    "calcium",
+                    [
+                        "Look at the elements present: Calcium (Ca), Carbon (C), and Oxygen (O).",
+                        "Also review Q2.4 Metallic bond explanation (2 marks) in the memo after submitting."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.3 + Q2.4]:\n"
+                    "• [Q2.3 Metal - 1 mark]: Calcium / Ca (✓)\n\n"
+                    "• [Q2.4 Metallic Bond Explanation - 2 marks]:\n"
+                    "  A metallic bond is the electrostatic force of attraction between positive atomic kernels (metal cations) and a sea of delocalised valence electrons. (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q2.5.1] Which of the two reactants (CaO or CO₂) would most likely be a GAS at room temperature?",
+                    "text",
+                    "co2",
+                    [
+                        "Simple covalent molecules with weak London forces are gases at room temperature.",
+                        "Also note Q2.5.2 (1 mark): CaO is an ionic crystal lattice, so it is a solid at room temperature."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.5.1 + Q2.5.2]:\n"
+                    "• [Q2.5.1 Gas at room temperature - 1 mark]: CO₂ / Carbon dioxide (simple non-polar molecules held by weak induced-dipole forces) (✓)\n"
+                    "• [Q2.5.2 Solid at room temperature - 1 mark]: CaO / Calcium oxide (giant ionic crystal lattice with strong electrostatic forces) (✓)"
+                ),
+                (
+                    4,
+                    "[Q2.6] Define electronegativity.",
+                    "text",
+                    "measure of the tendency of an atom to attract",
+                    [
+                        "Relate it to how strongly an atom attracts shared bonding electrons.",
+                        "Also check Q2.7 (type of bond in CaO: Ionic, ΔEN = 3,5 - 1,0 = 2,5) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.6 + Q2.7]:\n"
+                    "• [Q2.6 Definition of Electronegativity - 2 marks]:\n"
+                    "  Electronegativity is a measure of the tendency of an atom in a molecule to attract bonding electrons. (✓✓)\n\n"
+                    "• [Q2.7 Type of Bond in CaO - 2 marks]:\n"
+                    "  - ΔEN = EN(O) - EN(Ca) = 3,5 - 1,0 = 2,5 (✓)\n"
+                    "  - Since ΔEN > 2,1 (metal + non-metal), an IONIC bond forms. (✓)"
+                ),
+                (
+                    3,
+                    "[Q2.8] Will CO₂ be a polar or non-polar molecule?",
+                    "text",
+                    "non-polar",
+                    [
+                        "Individual C=O bonds are polar (ΔEN = 3,5 - 2,5 = 1,0), but look at the 3D symmetry of O=C=O.",
+                        "Also check Q2.9 full explanation (2 marks) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.8 + Q2.9]:\n"
+                    "• [Q2.8 Polarity of CO₂ - 1 mark]: Non-polar (✓)\n\n"
+                    "• [Q2.9 Explanation - 2 marks]:\n"
+                    "  - Calculation: ΔEN(C=O) = 3,5 - 2,5 = 1,0 → each C=O bond is polar covalent. (✓)\n"
+                    "  - Shape & Symmetry: Because CO₂ has a LINEAR molecular shape, the molecule is completely symmetrical and the two equal bond dipoles cancel each other out, making CO₂ non-polar overall. (✓)"
+                )
             ]
         }
     ],
 
     "4. Intermolecular Forces": [
+        {
+            "paper_id": "chem_imf_p1",
+            "title": "Grade 11 Exemplar Paper 2 (Q2 - Group 16 Hydrides Boiling Points)",
+            "image_url": "/static/papers/chem_imf_p1_group16_hydrides.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q2.1] Define the term 'boiling point'.",
+                    "text",
+                    "vapour pressure equals atmospheric pressure",
+                    [
+                        "Relate the vapour pressure of the liquid to atmospheric/external pressure.",
+                        "Include the keywords 'temperature at which the vapour pressure of a substance equals atmospheric pressure'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The temperature at which the vapour pressure of a substance equals atmospheric (external) pressure. (✓✓)"
+                ),
+                (
+                    5,
+                    "[Q2.2.1] Consider the Group 16 compounds excluding H₂W (H₂X, H₂Y, H₂Z). State the relationship between molecular mass and boiling point (e.g. 'directly proportional' or 'increases with molecular mass').",
+                    "text",
+                    "increases",
+                    [
+                        "Look at the graph from mass 34 → 81 → 130: boiling point rises from -60 °C → -40 °C → 0 °C.",
+                        "Also check Q2.2.2 full 3-mark explanation (larger molecular mass → larger electron cloud → stronger London/induced-dipole forces → more energy needed) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.2.1 + Q2.2.2]:\n"
+                    "• [Q2.2.1 Relationship - 2 marks]: As molecular mass increases, the boiling point increases (boiling point is directly proportional to / increases with molecular mass). (✓✓)\n\n"
+                    "• [Q2.2.2 Explanation - 3 marks]:\n"
+                    "  - From H₂X to H₂Z, molecular mass (and molecular size/surface area) increases. (✓)\n"
+                    "  - The strength of the intermolecular forces (London / induced-dipole forces) increases. (✓)\n"
+                    "  - More energy is required to overcome these stronger intermolecular forces, resulting in a higher boiling point. (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.3.1] Identify the compound H₂W (molecular mass = 18 g·mol⁻¹, boiling point = 100 °C).",
+                    "text",
+                    "water",
+                    [
+                        "Group 16 elements are O, S, Se, Te. The lightest hydride has M = 2(1) + 16 = 18 g·mol⁻¹ and boils at 100 °C.",
+                        "Enter 'water' or 'H2O'."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Answer: Water / H₂O (✓)"
+                ),
+                (
+                    4,
+                    "[Q2.3.2] Name the intermolecular forces present between H₂W (H₂O) molecules.",
+                    "text",
+                    "hydrogen bonding",
+                    [
+                        "Hydrogen is covalently bonded directly to highly electronegative Oxygen (O).",
+                        "Also check Q2.3.3 explanation (2 marks: hydrogen bonds are much stronger than dipole-dipole/London forces in H₂S, requiring far more energy to overcome) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.3.2 + Q2.3.3]:\n"
+                    "• [Q2.3.2 Intermolecular Forces - 2 marks]: Hydrogen bonding (hydrogen bonds) (plus weaker dipole-dipole and London forces). (✓✓)\n\n"
+                    "• [Q2.3.3 Why Boiling Point is Higher Than Expected - 2 marks]:\n"
+                    "  - H₂O molecules form strong hydrogen bonds between molecules, whereas H₂X (H₂S), H₂Y (H₂Se), and H₂Z (H₂Te) only have weaker dipole-dipole and London (induced-dipole) forces. (✓)\n"
+                    "  - Hydrogen bonds are much stronger and require significantly more energy to overcome, giving H₂O a much higher boiling point. (✓)"
+                )
+            ]
+        },
+
         {
             "paper_id": "chem_imf_2023",
             "title": "DBE Nov 2023 Paper 2 (Q3 - Intermolecular Forces)",
