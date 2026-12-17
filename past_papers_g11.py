@@ -1584,8 +1584,290 @@ EXAM_PAPERS_P1 = {
                 )
             ]
         }
-    ]
+    ],
 
+    "3. Atomic Combinations": [
+        {
+            "paper_id": "chem_atom_2023",
+            "title": "DBE Nov 2023 Paper 2 (Q2 - Atomic Combinations)",
+            "image_url": "/static/papers/chem_atom_nov2023_q2.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2023 P2 Q2.1] Define the term 'covalent bond'.", "text", "sharing of electrons",
+                 ["Think about what happens to valence electrons between two non-metal atoms.",
+                  "Include the keywords 'sharing of electrons'."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: A covalent bond is a sharing of electrons between two atoms to form a molecule. (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_atom_2022",
+            "title": "DBE Nov 2022 Paper 2 (Q2 - Atomic Combinations)",
+            "image_url": "/static/papers/chem_atom_nov2022_q2.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2022 P2 Q2.1] Define the term 'electronegativity'.", "text",
+                 "measure of the tendency of an atom to attract",
+                 ["Relate it to how strongly an atom attracts a shared pair of bonding electrons.",
+                  "Start with 'A measure of the tendency of an atom in a molecule to attract...'"],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: Electronegativity is a measure of the tendency of an atom in a molecule to attract bonding electrons. (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_atom_2021",
+            "title": "DBE Nov 2021 Paper 2 (Q2 - Atomic Combinations)",
+            "image_url": "/static/papers/chem_atom_nov2021_q2.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2,
+                 "[DBE Nov 2021 P2 Q2.1] State the molecular shape of a water (H₂O) molecule according to VSEPR theory.",
+                 "text", "angular",
+                 ["Oxygen has 2 bonding pairs and 2 lone pairs (AX₂E₂).", "Accepted terms: angular or bent."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Shape: Angular / Bent (general formula AX₂E₂). (✓✓)")
+            ]
+        }
+    ],
+
+    "4. Intermolecular Forces": [
+        {
+            "paper_id": "chem_imf_2023",
+            "title": "DBE Nov 2023 Paper 2 (Q3 - Intermolecular Forces)",
+            "image_url": "/static/papers/chem_imf_nov2023_q3.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2023 P2 Q3.1] Define the term 'boiling point'.", "text",
+                 "vapour pressure equals atmospheric pressure",
+                 ["Relate vapour pressure of the liquid to atmospheric/external pressure.",
+                  "Include 'temperature at which the vapour pressure of a substance equals atmospheric pressure'."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The temperature at which the vapour pressure of a substance equals atmospheric (external) pressure. (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_imf_2022",
+            "title": "DBE Nov 2022 Paper 2 (Q3 - Intermolecular Forces)",
+            "image_url": "/static/papers/chem_imf_nov2022_q3.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2022 P2 Q3.1] Define the term 'vapour pressure'.", "text", "pressure exerted by a vapour",
+                 ["It occurs in a closed container when the vapour is in equilibrium with its liquid/solid.",
+                  "Start with 'The pressure exerted by a vapour at equilibrium with...'"],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The pressure exerted by a vapour at equilibrium with its liquid in a closed system. (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_imf_2021",
+            "title": "DBE Nov 2021 Paper 2 (Q3 - Intermolecular Forces)",
+            "image_url": "/static/papers/chem_imf_nov2021_q3.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2021 P2 Q3.1] Name the strongest intermolecular force present between HF molecules.",
+                 "text", "hydrogen bonding",
+                 ["H is bonded directly to Fluorine (F), one of N, O, or F.", "Hydrogen bonding."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Answer: Hydrogen bonding (hydrogen bonds). (✓✓)")
+            ]
+        }
+    ],
+
+    "7. Ideal Gases": [
+        {
+            "paper_id": "chem_gas_2023",
+            "title": "DBE Nov 2023 Paper 2 (Q4 - Ideal Gases)",
+            "image_url": "/static/papers/chem_gas_nov2023_q4.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2023 P2 Q4.1] State Boyle's Law in words.", "text", "inversely proportional",
+                 ["Relate the pressure of a fixed mass of gas to its volume at constant temperature.",
+                  "Include 'inversely proportional' and 'at constant temperature'."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The pressure of an enclosed gas is inversely proportional to the volume it occupies at constant temperature. (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_gas_2022",
+            "title": "DBE Nov 2022 Paper 2 (Q4 - Ideal Gases)",
+            "image_url": "/static/papers/chem_gas_nov2022_q4.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2,
+                 "[DBE Nov 2022 P2 Q4.1] State the two conditions under which a real gas deviates most from ideal gas behaviour (enter temperature condition, e.g. 'low temperature').",
+                 "text", "low temperature",
+                 ["Real gases deviate at LOW temperature and HIGH pressure.", "Enter 'low temperature'."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Answer: Low temperature (✓) and high pressure (✓).")
+            ]
+        },
+        {
+            "paper_id": "chem_gas_2021",
+            "title": "DBE Nov 2021 Paper 2 (Q4 - Ideal Gases)",
+            "image_url": "/static/papers/chem_gas_nov2021_q4.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2021 P2 Q4.1] State Charles' Law in words.", "text", "directly proportional",
+                 ["Relate volume to Kelvin temperature at constant pressure.",
+                  "Include 'directly proportional to its Kelvin temperature at constant pressure'."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The volume of an enclosed gas is directly proportional to its Kelvin temperature provided the pressure remains constant. (✓✓)")
+            ]
+        }
+    ],
+    "8. Quantitative Aspects of Chemical Change": [
+        {
+            "paper_id": "chem_stoich_2023",
+            "title": "DBE Nov 2023 Paper 2 (Q5 - Quantitative Aspects)",
+            "image_url": "/static/papers/chem_stoich_nov2023_q5.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2023 P2 Q5.1] Define the term 'mole'.", "text", "amount of substance",
+                 ["Standard SI definition of the mole.",
+                  "Start with 'The amount of substance having the same number of particles as there are atoms in 12 g of carbon-12.'"],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The mole is the amount of substance having the same number of particles as there are atoms in 12 g of carbon-12. (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_stoich_2022",
+            "title": "DBE Nov 2022 Paper 2 (Q5 - Quantitative Aspects)",
+            "image_url": "/static/papers/chem_stoich_nov2022_q5.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2022 P2 Q5.1] Define the term 'limiting reagent'.", "text", "completely consumed",
+                 ["It is the reactant that runs out first and stops the reaction.",
+                  "Include 'reactant that is completely consumed in a chemical reaction'."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The limiting reagent is the reactant that is completely consumed in a chemical reaction (and limits the amount of product formed). (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_stoich_2021",
+            "title": "DBE Nov 2021 Paper 2 (Q5 - Quantitative Aspects)",
+            "image_url": "/static/papers/chem_stoich_nov2021_q5.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2021 P2 Q5.1] Define the term 'concentration' of a solution.", "text",
+                 "number of moles of solute per cubic decimetre",
+                 ["Relate moles of solute (n) to volume of solution (V) from c = n / V.",
+                  "Include 'number of moles of solute per cubic decimetre of solution'."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: Concentration is the number of moles of solute per cubic decimetre (litre) of solution. (✓✓)")
+            ]
+        }
+    ],
+
+    "12. Energy and Chemical Change": [
+        {
+            "paper_id": "chem_energy_2023",
+            "title": "DBE Nov 2023 Paper 2 (Q6 - Energy & Chemical Change)",
+            "image_url": "/static/papers/chem_energy_nov2023_q6.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2023 P2 Q6.1] Define the term 'activation energy'.", "text",
+                 "minimum energy needed for a reaction",
+                 ["It is the energy barrier reactants must overcome to form the activated complex.",
+                  "Include 'minimum energy needed for a reaction to take place'."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: Activation energy is the minimum energy needed for a reaction to take place. (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_energy_2022",
+            "title": "DBE Nov 2022 Paper 2 (Q6 - Energy & Chemical Change)",
+            "image_url": "/static/papers/chem_energy_nov2022_q6.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2022 P2 Q6.1] Define the term 'exothermic reaction'.", "text", "releases energy",
+                 ["Exothermic reactions release heat/energy to the surroundings (ΔH < 0).",
+                  "Include 'reaction that releases energy'."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: An exothermic reaction is a reaction that releases energy (ΔH < 0). (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_energy_2021",
+            "title": "DBE Nov 2021 Paper 2 (Q6 - Energy & Chemical Change)",
+            "image_url": "/static/papers/chem_energy_nov2021_q6.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2021 P2 Q6.1] Define the term 'activated complex'.", "text", "unstable transition state",
+                 ["It is the high-energy, temporary intermediate formed at the peak of the potential energy curve.",
+                  "Include 'unstable transition state from products to reactants / reactants to products'."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The activated complex is the unstable transition state from reactants to products (and products to reactants). (✓✓)")
+            ]
+        }
+    ],
+
+    "13. Acids, Bases & Redox Reactions": [
+        {
+            "paper_id": "chem_acid_2023",
+            "title": "DBE Nov 2023 Paper 2 (Q7 & Q8 - Acids, Bases & Redox)",
+            "image_url": "/static/papers/chem_acid_nov2023_q7.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2023 P2 Q7.1] Define an acid according to the Lowry-Brønsted theory.", "text",
+                 "proton donor",
+                 ["Lowry-Brønsted defines acids and bases in terms of H⁺ ions (protons).",
+                  "An acid is a proton (H⁺ ion) donor."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: An acid is a proton (H⁺ ion) donor. (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_acid_2022",
+            "title": "DBE Nov 2022 Paper 2 (Q7 & Q8 - Acids, Bases & Redox)",
+            "image_url": "/static/papers/chem_acid_nov2022_q7.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2022 P2 Q8.1] Define 'oxidation' in terms of electron transfer.", "text",
+                 "loss of electrons",
+                 ["Remember OIL RIG: Oxidation Is Loss...", "Oxidation is the loss of electrons."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: Oxidation is the loss of electrons. (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_acid_2021",
+            "title": "DBE Nov 2021 Paper 2 (Q7 & Q8 - Acids, Bases & Redox)",
+            "image_url": "/static/papers/chem_acid_nov2021_q7.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2021 P2 Q7.1] Define the term 'ampholyte' (amphiprotic substance).", "text",
+                 "act as both an acid and a base",
+                 ["Examples include water (H₂O) and the hydrogen carbonate ion (HCO₃⁻).",
+                  "A substance that can act as either an acid or a base."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: An ampholyte is a substance that can act as either an acid or a base. (✓✓)")
+            ]
+        }
+    ],
+
+    "14. The Lithosphere": [
+        {
+            "paper_id": "chem_litho_2023",
+            "title": "DBE Nov 2023 Paper 2 (Q9 - The Lithosphere)",
+            "image_url": "/static/papers/chem_litho_nov2023_q9.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2,
+                 "[DBE Nov 2023 P2 Q9.1] Name the process used to extract gold from low-grade gold ore using sodium cyanide.",
+                 "text", "cyanidation",
+                 ["Sodium cyanide dissolves the gold in the presence of oxygen and water.",
+                  "Cyanidation (or cyanidation process)."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Answer: Cyanidation (cyanidation process). (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_litho_2022",
+            "title": "DBE Nov 2022 Paper 2 (Q9 - The Lithosphere)",
+            "image_url": "/static/papers/chem_litho_nov2022_q9.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2, "[DBE Nov 2022 P2 Q9.1] Define the term 'ore'.", "text", "valuable minerals",
+                 ["Not all rock is ore—only rock rich enough in minerals to mine profitably.",
+                  "Rock that contains valuable minerals that can be mined profitably."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: An ore is a volume of rock that contains valuable minerals in high enough concentrations to be mined profitably. (✓✓)")
+            ]
+        },
+        {
+            "paper_id": "chem_litho_2021",
+            "title": "DBE Nov 2021 Paper 2 (Q9 - The Lithosphere)",
+            "image_url": "/static/papers/chem_litho_nov2021_q9.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (2,
+                 "[DBE Nov 2021 P2 Q9.1] Name the reducing agent added to recover solid gold from the gold-cyanide solution.",
+                 "text", "zinc",
+                 ["Fine metal dust is added to displace gold from solution.", "Zinc (Zn)."],
+                 "STEP-BY-STEP MEMO [2 marks]:\n• Answer: Zinc (Zn). (✓✓)")
+            ]
+        }
+    ]
 
 }
 
