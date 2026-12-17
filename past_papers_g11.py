@@ -2580,8 +2580,8 @@ EXAM_PAPERS_P1 = {
                         "• m(CO₂) = 15,4 g (✓)"
                     )
                 ]
-            },
-s
+            }
+
         ],
 
         "12. Energy and Chemical Change": [
