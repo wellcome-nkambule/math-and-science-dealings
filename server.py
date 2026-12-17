@@ -70,8 +70,11 @@ class StudentMastery(Base):
 
 
 Base.metadata.create_all(bind=engine)
-with engine.begin() as conn:
-    conn.execute(text("ALTER TABLE topics ADD COLUMN IF NOT EXISTS notes VARCHAR DEFAULT '';"))
+try:
+    with engine.begin() as conn:
+        conn.execute(text("ALTER TABLE topics ADD COLUMN notes VARCHAR DEFAULT '';"))
+except Exception:
+    pass
 
 
 def get_db():
