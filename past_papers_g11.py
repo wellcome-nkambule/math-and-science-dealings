@@ -2024,43 +2024,229 @@ EXAM_PAPERS_P1 = {
 
     "7. Ideal Gases": [
         {
-            "paper_id": "chem_gas_2023",
-            "title": "DBE Nov 2023 Paper 2 (Q4 - Ideal Gases)",
-            "image_url": "/static/papers/chem_gas_nov2023_q4.png",
+            "paper_id": "chem_gas_p1",
+            "title": "Grade 11 Exemplar Paper 2 (Q4 - Syringe & Boyle's Law Graph)",
+            "image_url": "/static/papers/chem_gas_p1_syringe_boyles.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[DBE Nov 2023 P2 Q4.1] State Boyle's Law in words.", "text", "inversely proportional",
-                 ["Relate the pressure of a fixed mass of gas to its volume at constant temperature.",
-                  "Include 'inversely proportional' and 'at constant temperature'."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The pressure of an enclosed gas is inversely proportional to the volume it occupies at constant temperature. (✓✓)")
+                (
+                    2,
+                    "[Q4.1] Write a suitable investigative question for this investigation.",
+                    "text",
+                    "relationship between pressure and volume",
+                    [
+                        "Mention BOTH variables being tested (pressure and volume of a gas) at constant temperature.",
+                        "Phrase it as a question ending with '?'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Investigative Question: What is the relationship between the pressure and volume of a fixed mass of gas at constant temperature? (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q4.2.1] Write down the INDEPENDENT variable in this investigation.",
+                    "text",
+                    "volume",
+                    [
+                        "Read the text carefully: 'They changed the volume of the gas using the apparatus...'",
+                        "Also check Q4.2.2 (Controlled variable: temperature / mass of gas) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q4.2.1 + Q4.2.2]:\n"
+                    "• [Q4.2.1 Independent variable - 1 mark]: Volume (of the gas) (✓)\n"
+                    "• [Q4.2.2 Controlled variable - 1 mark]: Temperature (or mass/number of moles of gas) (✓)"
+                ),
+                (
+                    2,
+                    "[Q4.3] State, in words, the law that is being investigated.",
+                    "text",
+                    "inversely proportional",
+                    [
+                        "This is Boyle's Law.",
+                        "Include 'inversely proportional to the volume it occupies at constant temperature'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Boyle's Law: The pressure of an enclosed gas is inversely proportional to the volume it occupies at constant temperature. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q4.4] Calculate the value of X (in cm³) using other values given on the graph.",
+                    "numeric",
+                    "131.25",
+                    [
+                        "Use Boyle's Law: p1·V1 = p2·V2.",
+                        "400 × X = 150 × 350 → X = 52 500 / 400."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• p1·V1 = p2·V2 (✓)\n"
+                    "• (400)(X) = (150)(350) (✓)\n"
+                    "• X = 52 500 / 400 = 131,25 cm³ (✓)"
+                ),
+                (
+                    2,
+                    "[Q4.5] Like all real gases, this gas will liquefy under high pressures. Explain why this happens.",
+                    "text",
+                    "intermolecular forces",
+                    [
+                        "At very high pressures, gas particles are forced very close together.",
+                        "Intermolecular forces of attraction become significant and pull the particles into the liquid phase."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• At very high pressures, the gas molecules are forced close together so the spaces between them become very small. (✓)\n"
+                    "• The intermolecular forces of attraction between the molecules become strong enough to hold them together, causing the gas to condense/liquefy. (✓)"
+                )
             ]
         },
         {
-            "paper_id": "chem_gas_2022",
-            "title": "DBE Nov 2022 Paper 2 (Q4 - Ideal Gases)",
-            "image_url": "/static/papers/chem_gas_nov2022_q4.png",
+            "paper_id": "chem_gas_p2",
+            "title": "Grade 11 Paper 2 (Q4 - pV vs p Graph & Ideal Gas Equation)",
+            "image_url": "/static/papers/chem_gas_p2_pv_vs_p.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2,
-                 "[DBE Nov 2022 P2 Q4.1] State the two conditions under which a real gas deviates most from ideal gas behaviour (enter temperature condition, e.g. 'low temperature').",
-                 "text", "low temperature",
-                 ["Real gases deviate at LOW temperature and HIGH pressure.", "Enter 'low temperature'."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Answer: Low temperature (✓) and high pressure (✓).")
+                (
+                    2,
+                    "[Q4.1] What is meant by the term 'ideal gas'?",
+                    "text",
+                    "obeys all the gas laws",
+                    [
+                        "An ideal gas has identical particles with zero volume and no intermolecular forces.",
+                        "It obeys all the gas laws under all conditions of temperature and pressure."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: An ideal gas is a hypothetical gas that obeys all the gas laws under all conditions of temperature and pressure (its particles have zero volume and no intermolecular forces act between them). (✓✓)"
+                ),
+                (
+                    5,
+                    "[Q4.2] Exactly 3 mol of a gaseous compound occupies a volume of 12 dm³ at 15,8 °C. Calculate the pressure of the gas at this temperature in kPa (round to 2 decimal places).",
+                    "numeric",
+                    "600.0",
+                    [
+                        "Convert units to SI for pV = nRT: V = 12 dm³ = 0,012 m³; T = 15,8 + 273 = 288,8 K; R = 8,31 J·K⁻¹·mol⁻¹.",
+                        "Solve for p in Pa: p = (3 × 8,31 × 288,8) / 0,012 = 599 982 Pa, then divide by 1 000 to get kPa!"
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "1. Convert V and T to SI units:\n"
+                    "   • V = 12 dm³ = 12 × 10⁻³ m³ = 0,012 m³ (✓)\n"
+                    "   • T = 15,8 + 273 = 288,8 K (✓)\n\n"
+                    "2. Apply the Ideal Gas Law (pV = nRT):\n"
+                    "   • pV = nRT (✓)\n"
+                    "   • p(0,012) = (3)(8,31)(288,8) (✓)\n"
+                    "   • p = 7 199,784 / 0,012 = 599 982 Pa = 599,98 kPa (≈ 600,0 kPa) (✓)"
+                ),
+                (
+                    2,
+                    "[Q4.3] If the volume of the container in QUESTION 4.2 is doubled (at constant temperature), what will happen to the pressure of the gas? Write only INCREASES, DECREASES or REMAINS THE SAME.",
+                    "text",
+                    "decreases",
+                    [
+                        "At constant temperature and fixed amount of gas, p is inversely proportional to V (Boyle's Law: p ∝ 1/V).",
+                        "Doubling the volume halves the pressure."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Answer: DECREASES (✓)\n"
+                    "• Explanation: At constant temperature and fixed number of moles, pressure is inversely proportional to volume (p ∝ 1/V); doubling the volume halves the pressure. (✓)"
+                )
             ]
         },
         {
-            "paper_id": "chem_gas_2021",
-            "title": "DBE Nov 2021 Paper 2 (Q4 - Ideal Gases)",
-            "image_url": "/static/papers/chem_gas_nov2021_q4.png",
+            "paper_id": "chem_gas_p3",
+            "title": "Grade 11 Exemplar Paper 2 (Q4 - O₂ Boyle's Law & Kinetic Theory)",
+            "image_url": "/static/papers/chem_gas_p3_o2_boyles_graph.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[DBE Nov 2021 P2 Q4.1] State Charles' Law in words.", "text", "directly proportional",
-                 ["Relate volume to Kelvin temperature at constant pressure.",
-                  "Include 'directly proportional to its Kelvin temperature at constant pressure'."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The volume of an enclosed gas is directly proportional to its Kelvin temperature provided the pressure remains constant. (✓✓)")
+                (
+                    2,
+                    "[Q4.1] Write a suitable investigative question for this investigation.",
+                    "text",
+                    "relationship between pressure and volume",
+                    [
+                        "Include both pressure and volume of a fixed mass of O₂ gas at constant temperature.",
+                        "End with a question mark '?'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Investigative Question: What is the relationship between the pressure and volume of a fixed mass of O₂ gas at constant temperature? (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q4.2.1] Write down the INDEPENDENT variable (look at the x-axis of the graph).",
+                    "text",
+                    "pressure",
+                    [
+                        "In this experiment, the foot pump changed the pressure (plotted on the horizontal x-axis).",
+                        "Also check Q4.2.2 (Controlled variable: temperature / mass of O₂ gas) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q4.2.1 + Q4.2.2]:\n"
+                    "• [Q4.2.1 Independent variable - 1 mark]: Pressure (p) (✓)\n"
+                    "• [Q4.2.2 Controlled variable - 1 mark]: Temperature (or mass/number of moles of O₂ gas) (✓)"
+                ),
+                (
+                    3,
+                    "[Q4.3] Name the law that is being investigated here.",
+                    "text",
+                    "boyle's law",
+                    [
+                        "Named after Robert Boyle.",
+                        "Review the full word definition in the memo after submitting."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Name: Boyle's Law (✓)\n"
+                    "• Statement: The pressure of an enclosed gas is inversely proportional to the volume it occupies at constant temperature. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q4.4] Calculate the value of X (in cm³) using other values given on the graph.",
+                    "numeric",
+                    "30",
+                    [
+                        "Use p1·V1 = p2·V2.",
+                        "110 × X = 200 × 16,5 → X = 3 300 / 110."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• p1·V1 = p2·V2 (✓)\n"
+                    "• (110)(X) = (200)(16,5) (✓)\n"
+                    "• X = 3 300 / 110 = 30 cm³ (✓)"
+                ),
+                (
+                    6,
+                    "[Q4.6] If this experiment was conducted at a room temperature of 25 °C, calculate the amount of mole of O₂(g) at a pressure of 200 kPa (enter in scientific notation like 1.33e-3).",
+                    "numeric",
+                    "1.33e-3",
+                    [
+                        "First check Q4.5 (2 marks: at very low temperatures, kinetic energy decreases so particles move slowly and intermolecular forces pull them together into a liquid).",
+                        "For Q4.6, convert to SI: p = 200 kPa = 200 000 Pa; V = 16,5 cm³ = 16,5 × 10⁻⁶ m³; T = 25 + 273 = 298 K. Use n = pV / RT."
+                    ],
+                    "STEP-BY-STEP MEMO [Q4.5 + Q4.6]:\n"
+                    "• [Q4.5 Liquefaction at Low Temperatures - 2 marks]:\n"
+                    "  - At very low temperatures, the average kinetic energy of the gas molecules decreases significantly and they move much slower. (✓)\n"
+                    "  - The intermolecular forces of attraction overcome their kinetic energy and pull the molecules close together into the liquid phase. (✓)\n\n"
+                    "• [Q4.6 Number of Moles of O₂ - 4 marks]:\n"
+                    "  1. Convert to SI units:\n"
+                    "     • p = 200 kPa = 200 × 10³ Pa\n"
+                    "     • V = 16,5 cm³ = 16,5 × 10⁻⁶ m³ (✓)\n"
+                    "     • T = 25 + 273 = 298 K (✓)\n"
+                    "  2. Solve pV = nRT for n:\n"
+                    "     • n = pV / RT = (200 × 10³)(16,5 × 10⁻⁶) / (8,31 × 298) (✓)\n"
+                    "     • n = 3,3 / 2 476,38 = 1,33 × 10⁻³ mol (or 0,00133 mol) (✓)"
+                ),
+                (
+                    5,
+                    "[Q4.7] Define 'temperature'.",
+                    "text",
+                    "average kinetic energy",
+                    [
+                        "Relate temperature to the motion of the particles in a substance.",
+                        "Also check Q4.8 kinetic theory explanation (3 marks: higher T → higher Ek → faster particles → more frequent and harder collisions with container walls → higher pressure) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q4.7 + Q4.8]:\n"
+                    "• [Q4.7 Definition of Temperature - 2 marks]:\n"
+                    "  Temperature is a measure of the average kinetic energy of the particles in a substance. (✓✓)\n\n"
+                    "• [Q4.8 Kinetic Theory Explanation - 3 marks]:\n"
+                    "  - Heating the gas increases the temperature and therefore increases the average kinetic energy (and speed) of the N₂ molecules. (✓)\n"
+                    "  - The molecules collide MORE FREQUENTLY and MORE FORCEFULLY (harder) with the inside walls of the sealed glass tube. (✓)\n"
+                    "  - Since pressure is force per unit area, the pressure exerted by the N₂ gas INCREASES. (✓)"
+                )
             ]
         }
     ],
+
     "8. Quantitative Aspects of Chemical Change": [
         {
             "paper_id": "chem_stoich_2023",
