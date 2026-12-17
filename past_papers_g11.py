@@ -2247,45 +2247,252 @@ EXAM_PAPERS_P1 = {
         }
     ],
 
-    "8. Quantitative Aspects of Chemical Change": [
+        "8. Quantitative Aspects of Chemical Change": [
         {
-            "paper_id": "chem_stoich_2023",
-            "title": "DBE Nov 2023 Paper 2 (Q5 - Quantitative Aspects)",
-            "image_url": "/static/papers/chem_stoich_nov2023_q5.png",
+            "paper_id": "chem_stoich_p1",
+            "title": "Grade 11 Exemplar Paper 2 (Q5 - H₂SO₃ Graph, Percentage Yield & Limiting Reagent)",
+            "image_url": "/static/papers/chem_stoich_p1_h2so3_graph.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[DBE Nov 2023 P2 Q5.1] Define the term 'mole'.", "text", "amount of substance",
-                 ["Standard SI definition of the mole.",
-                  "Start with 'The amount of substance having the same number of particles as there are atoms in 12 g of carbon-12.'"],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The mole is the amount of substance having the same number of particles as there are atoms in 12 g of carbon-12. (✓✓)")
+                (
+                    2,
+                    "[Q5.1] Explain why the mass of the flask with its contents decreases during the decomposition of H₂SO₃(aq) → H₂O(ℓ) + SO₂(g).",
+                    "text",
+                    "gas escapes",
+                    [
+                        "Look at the state symbols in the equation: SO₂(g) is a gas and the flask is OPEN.",
+                        "When SO₂ gas escapes into the air, the mass remaining on the scale drops."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• The reaction produces sulphur dioxide gas (SO₂(g)) in an open container/flask. (✓)\n"
+                    "• The SO₂ gas escapes into the atmosphere, so the mass of the flask and its remaining contents decreases. (✓)"
+                ),
+                (
+                    2,
+                    "[Q5.2] At which time (in s) did the reaction of the pure H₂SO₃ stop?",
+                    "numeric",
+                    "6",
+                    [
+                        "Look at the solid curve (Pure solution): find the time when the curve flattens out and becomes horizontal (parallel to the x-axis).",
+                        "It levels off at 116 g at t = 6 s."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Answer: 6 s (at t = 6 s the solid curve becomes horizontal / parallel to the x-axis, showing no more SO₂ gas is produced) (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q5.3] Calculate the change in the mass (in g) of the pure sample H₂SO₃ (mass of SO₂ gas lost).",
+                    "numeric",
+                    "44",
+                    [
+                        "Initial mass at t = 0 s is 160 g; final constant mass of the pure solution at t = 6 s is 116 g.",
+                        "Δm = 160 - 116."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Δm = m_initial - m_final (✓)\n"
+                    "• Δm = 160 - 116 (✓)\n"
+                    "• Δm = 44 g (mass of SO₂ gas escaped) (✓)"
+                ),
+                (
+                    4,
+                    "[Q5.4] Calculate the percentage yield (or percentage purity, in %) of the impure sample of H₂SO₃ (round to 2 decimal places).",
+                    "numeric",
+                    "56.82",
+                    [
+                        "For the impure sample (dashed curve), mass drops from 160 g to 135 g → actual mass of SO₂ produced = 160 - 135 = 25 g.",
+                        "Theoretical maximum mass of SO₂ from the equal pure sample = 44 g → % yield = (25 / 44) × 100."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "1. Actual mass of SO₂ produced by impure sample:\n"
+                    "   • m(SO₂)_actual = 160 - 135 = 25 g (✓)\n\n"
+                    "2. Percentage yield (relative to 44 g from pure sample):\n"
+                    "   • % yield = (Actual yield / Theoretical yield) × 100 (✓)\n"
+                    "   • % yield = (25 / 44) × 100 (✓)\n"
+                    "   • % yield = 56,82% (✓)"
+                ),
+                (
+                    5,
+                    "[Q5.5 & Q5.6] 100 g of SO₂ reacts with 50 g of O₂ (2SO₂ + O₂ → 2SO₃). Which substance is the limiting reactant? (Enter SO2 or O2).",
+                    "text",
+                    "so2",
+                    [
+                        "First find moles (Q5.5): n(SO₂) = 100 / 64 = 1,5625 mol; n(O₂) = 50 / 32 = 1,5625 mol.",
+                        "From the balanced ratio 2SO₂ : 1O₂, 1,5625 mol SO₂ needs only 0,78125 mol O₂ (so O₂ is in excess and SO₂ runs out first!)."
+                    ],
+                    "STEP-BY-STEP MEMO [Q5.5 (3 marks) + Q5.6 (2 marks)]:\n"
+                    "• [Q5.5 Number of Moles - 3 marks]:\n"
+                    "  - n(SO₂) = m / M = 100 / 64 = 1,56 mol (1,5625 mol) (✓)\n"
+                    "  - n(O₂) = m / M = 50 / 32 = 1,56 mol (1,5625 mol) (✓✓)\n\n"
+                    "• [Q5.6 Limiting Reactant - 2 marks]:\n"
+                    "  - Mole ratio SO₂ : O₂ = 2 : 1.\n"
+                    "  - 1,5625 mol SO₂ requires ½(1,5625) = 0,781 mol O₂. Since 1,5625 mol O₂ is available, O₂ is in excess. (✓)\n"
+                    "  - Limiting reactant: SO₂ (sulphur dioxide) (✓)"
+                ),
+                (
+                    3,
+                    "[Q5.7] Calculate the mass of SO₃ (in g) produced (use M(SO₃) = 80 g·mol⁻¹).",
+                    "numeric",
+                    "125",
+                    [
+                        "Use the limiting reactant SO₂: mole ratio SO₂ : SO₃ = 2 : 2 = 1 : 1, so n(SO₃) = n(SO₂) = 1,5625 mol.",
+                        "m(SO₃) = n × M = 1,5625 × 80."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Mole ratio SO₂ : SO₃ = 2 : 2 (1 : 1) → n(SO₃) = 1,5625 mol (✓)\n"
+                    "• m(SO₃) = n · M = (1,5625)(80) (✓)\n"
+                    "• m(SO₃) = 125 g (or 124,8 g if rounded to 1,56 mol) (✓)"
+                )
             ]
         },
-        {
-            "paper_id": "chem_stoich_2022",
-            "title": "DBE Nov 2022 Paper 2 (Q5 - Quantitative Aspects)",
-            "image_url": "/static/papers/chem_stoich_nov2022_q5.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (2, "[DBE Nov 2022 P2 Q5.1] Define the term 'limiting reagent'.", "text", "completely consumed",
-                 ["It is the reactant that runs out first and stops the reaction.",
-                  "Include 'reactant that is completely consumed in a chemical reaction'."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The limiting reagent is the reactant that is completely consumed in a chemical reaction (and limits the amount of product formed). (✓✓)")
-            ]
-        },
-        {
-            "paper_id": "chem_stoich_2021",
-            "title": "DBE Nov 2021 Paper 2 (Q5 - Quantitative Aspects)",
-            "image_url": "/static/papers/chem_stoich_nov2021_q5.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (2, "[DBE Nov 2021 P2 Q5.1] Define the term 'concentration' of a solution.", "text",
-                 "number of moles of solute per cubic decimetre",
-                 ["Relate moles of solute (n) to volume of solution (V) from c = n / V.",
-                  "Include 'number of moles of solute per cubic decimetre of solution'."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: Concentration is the number of moles of solute per cubic decimetre (litre) of solution. (✓✓)")
-            ]
-        }
-    ],
+            {
+                "paper_id": "chem_stoich_p2",
+                "title": "Grade 11 Paper 2 (Q5 - Na₂CO₃ + HCl & Molecular Formula of NO₂)",
+                "image_url": "/static/papers/chem_stoich_p2_na2co3_hcl.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        1,
+                        "[Q5.1] Write down the FORMULA of the substance that causes the brisk effervescence that is seen.",
+                        "text",
+                        "co2",
+                        [
+                            "Effervescence (fizzing/bubbling) is caused by a gas escaping from the solution.",
+                            "Look at the gaseous product in Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + CO₂(g) + H₂O(ℓ)."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• Answer: CO₂ (carbon dioxide gas) (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q5.2.2] In the reaction of 10,6 g Na₂CO₃ with EXCESS HCl, which substance is the limiting reagent? (Enter Na2CO3 or HCl).",
+                        "text",
+                        "na2co3",
+                        [
+                            "First check Q5.2.1 (Definition of one mole, 2 marks) in the memo.",
+                            "Because HCl is in EXCESS, the other reactant (Na₂CO₃) is completely used up first."
+                        ],
+                        "STEP-BY-STEP MEMO [Q5.2.1 + Q5.2.2]:\n"
+                        "• [Q5.2.1 Definition of One Mole - 2 marks]: One mole is the amount of substance having the same number of particles as there are atoms in 12 g of carbon-12. (✓✓)\n\n"
+                        "• [Q5.2.2 Limiting Reagent - 2 marks]:\n"
+                        "  - Limiting reagent: Na₂CO₃ (sodium carbonate) (✓)\n"
+                        "  - Reason: HCl is in excess, so Na₂CO₃ is completely consumed first and stops the reaction. (✓)"
+                    ),
+                    (
+                        5,
+                        "[Q5.2.3] Calculate the mass of CO₂ (in g) produced when 10,6 g of Na₂CO₃ reacts completely (M(Na₂CO₃) = 106 g·mol⁻¹, M(CO₂) = 44 g·mol⁻¹).",
+                        "numeric",
+                        "4.4",
+                        [
+                            "Find moles of Na₂CO₃: n = m / M = 10,6 / 106 = 0,1 mol.",
+                            "Mole ratio Na₂CO₃ : CO₂ = 1 : 1 → n(CO₂) = 0,1 mol → m(CO₂) = 0,1 × 44."
+                        ],
+                        "STEP-BY-STEP MEMO [5 marks]:\n"
+                        "1. Moles of Na₂CO₃:\n"
+                        "   • M(Na₂CO₃) = 2(23) + 12 + 3(16) = 106 g·mol⁻¹ (✓)\n"
+                        "   • n(Na₂CO₃) = m / M = 10,6 / 106 = 0,1 mol (✓)\n\n"
+                        "2. Moles and mass of CO₂ (ratio 1 : 1):\n"
+                        "   • n(CO₂) = 0,1 mol (✓)\n"
+                        "   • m(CO₂) = n · M = (0,1)(44) (✓)\n"
+                        "   • m(CO₂) = 4,4 g (✓)"
+                    ),
+                    (
+                        5,
+                        "[Q5.2.4] Calculate the mass of sodium chloride (NaCl, in g) produced if 4,87 dm³ of CO₂ is produced at STP (Vm = 22,4 dm³·mol⁻¹, M(NaCl) = 58,5 g·mol⁻¹; round to 2 decimal places).",
+                        "numeric",
+                        "25.44",
+                        [
+                            "At STP, n(CO₂) = V / Vm = 4,87 / 22,4 = 0,2174 mol.",
+                            "From balanced equation, ratio CO₂ : NaCl = 1 : 2 → n(NaCl) = 2 × 0,2174 = 0,4348 mol → m(NaCl) = 0,4348 × 58,5."
+                        ],
+                        "STEP-BY-STEP MEMO [5 marks]:\n"
+                        "1. Moles of CO₂ at STP:\n"
+                        "   • n(CO₂) = V / Vm = 4,87 / 22,4 = 0,2174 mol (0,22 mol) (✓✓)\n\n"
+                        "2. Moles of NaCl (ratio CO₂ : NaCl = 1 : 2):\n"
+                        "   • n(NaCl) = 2 × 0,2174 = 0,4348 mol (✓)\n\n"
+                        "3. Mass of NaCl (M = 23 + 35,5 = 58,5 g·mol⁻¹):\n"
+                        "   • m(NaCl) = n · M = (0,4348)(58,5) (✓)\n"
+                        "   • m(NaCl) = 25,44 g (or 25,74 g if rounded to 0,22 mol) (✓)"
+                    ),
+                    (
+                        5,
+                        "[Q5.3.2] The empirical formula of a gas is NO₂. Exactly 46 g of this gas occupies 11,2 dm³ at STP. Find the molecular formula of this compound.",
+                        "text",
+                        "n2o4",
+                        [
+                            "First check Q5.3.1 (Avogadro's Law: equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules, 2 marks) in the memo.",
+                            "At STP, n = V / Vm = 11,2 / 22,4 = 0,5 mol → Molar mass M = m / n = 46 / 0,5 = 92 g·mol⁻¹. Divide 92 by M(NO₂) = 46 to get n = 2!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q5.3.1 + Q5.3.2]:\n"
+                        "• [Q5.3.1 Avogadro's Law - 2 marks]: Equal volumes of all gases at the same temperature and pressure contain the same number of molecules (or moles). (✓✓)\n\n"
+                        "• [Q5.3.2 Molecular Formula - 3 marks]:\n"
+                        "  1. Calculate moles and true molar mass (M):\n"
+                        "     • n = V / Vm = 11,2 / 22,4 = 0,5 mol (✓)\n"
+                        "     • M = m / n = 46 / 0,5 = 92 g·mol⁻¹ (✓)\n"
+                        "  2. Find multiplier:\n"
+                        "     • M(NO₂) = 14 + 2(16) = 46 g·mol⁻¹\n"
+                        "     • Ratio = 92 / 46 = 2 → Molecular formula = 2 × (NO₂) = N₂O₄ (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "chem_stoich_p3",
+                "title": "Grade 11 Paper 2 (Q5 - Aspirin Empirical Formula & Hydrated Na₂CO₃)",
+                "image_url": "/static/papers/chem_stoich_p3_aspirin_hydrate.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        8,
+                        "[Q5.1.2] Aspirin consists of 60,0% carbon, 4,44% hydrogen, and the rest oxygen. Determine the empirical formula of aspirin.",
+                        "text",
+                        "c9h8o4",
+                        [
+                            "First find % O = 100 - (60,0 + 4,44) = 35,56%. Divide each mass by molar mass: C = 60,0/12 = 5,00; H = 4,44/1 = 4,44; O = 35,56/16 = 2,2225.",
+                            "Divide all three by the smallest (2,2225): C = 2,25; H = 2,00; O = 1,00 → multiply by 4 to get whole numbers!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q5.1.1 (2 marks) + Q5.1.2 (6 marks)]:\n"
+                        "• [Q5.1.1 Definition of Empirical Formula - 2 marks]: The simplest whole-number ratio of atoms of each element in a compound. (✓✓)\n\n"
+                        "• [Q5.1.2 Empirical Formula of Aspirin - 6 marks]:\n"
+                        "  1. Percentage of Oxygen:\n"
+                        "     % O = 100 - (60,0 + 4,44) = 35,56% (✓)\n"
+                        "  2. Moles in 100 g sample:\n"
+                        "     • n(C) = 60,0 / 12 = 5,00 mol (✓)\n"
+                        "     • n(H) = 4,44 / 1 = 4,44 mol (✓)\n"
+                        "     • n(O) = 35,56 / 16 = 2,2225 mol (✓)\n"
+                        "  3. Divide by smallest (2,2225):\n"
+                        "     • C : H : O = 2,25 : 2,00 : 1,00 (✓)\n"
+                        "     • Multiply by 4 for whole numbers → 9 : 8 : 4 → Empirical formula: C₉H₈O₄ (✓)"
+                    ),
+                    (
+                        2,
+                        "[Q5.1.3] If the molecular mass of aspirin is 180 g·mol⁻¹, what is its molecular formula?",
+                        "text",
+                        "c9h8o4",
+                        [
+                            "Calculate the formula mass of C₉H₈O₄: 9(12) + 8(1) + 4(16) = 108 + 8 + 64.",
+                            "Compare M(C₉H₈O₄) = 180 g·mol⁻¹ to the given molecular mass 180 g·mol⁻¹."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• M(C₉H₈O₄) = 9(12) + 8(1) + 4(16) = 180 g·mol⁻¹ (✓)\n"
+                        "• Multiplier = 180 / 180 = 1 → Molecular formula: C₉H₈O₄ (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q5.2] The molar mass of hydrated sodium carbonate (Na₂CO₃·xH₂O) is 268 g·mol⁻¹. Calculate the number of moles of water (x) in the compound.",
+                        "numeric",
+                        "9",
+                        [
+                            "Calculate M(Na₂CO₃) = 2(23) + 12 + 3(16) = 106 g·mol⁻¹, and M(H₂O) = 18 g·mol⁻¹.",
+                            "Set up: 106 + 18x = 268 → 18x = 162 → x = 162 / 18."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• M(Na₂CO₃) = 2(23) + 12 + 3(16) = 106 g·mol⁻¹ (✓)\n"
+                        "• M(Na₂CO₃·xH₂O) = 106 + 18x = 268 (✓)\n"
+                        "• 18x = 268 - 106 = 162 (✓)\n"
+                        "• x = 162 / 18 = 9 (formula: Na₂CO₃·9H₂O) (✓)"
+                    )
+                ]
+            }
+        ],
 
     "12. Energy and Chemical Change": [
         {
