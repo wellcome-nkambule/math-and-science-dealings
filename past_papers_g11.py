@@ -2491,45 +2491,198 @@ EXAM_PAPERS_P1 = {
                         "• x = 162 / 18 = 9 (formula: Na₂CO₃·9H₂O) (✓)"
                     )
                 ]
-            }
+            },
+
+            {
+                "paper_id": "chem_stoich_p4",
+                "title": "Grade 11 Exemplar Paper 2 (Q6 - KCl + AgNO₃ Precipitate & CaCO₃ Purity)",
+                "image_url": "/static/papers/chem_stoich_p4_kcl_agno3_caco3.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        7,
+                        "[Q6.1.2] 55 cm³ of 0,25 mol·dm⁻³ KCl is mixed with 70 cm³ of 0,15 mol·dm⁻³ AgNO₃. Which substance is the limiting reagent? (Enter KCl or AgNO3).",
+                        "text",
+                        "agno3",
+                        [
+                            "First check Q6.1.1 (Limiting reagent definition, 2 marks) in the memo.",
+                            "Calculate moles using n = c·V: n(KCl) = 0,25 × 0,055 = 0,01375 mol; n(AgNO₃) = 0,15 × 0,070 = 0,0105 mol. Ratio is 1 : 1, so the smaller mole amount runs out first!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q6.1.1 (2 marks) + Q6.1.2 (5 marks)]:\n"
+                        "• [Q6.1.1 Definition - 2 marks]: The limiting reagent is the reactant that is completely consumed in a chemical reaction (and limits the amount of product formed). (✓✓)\n\n"
+                        "• [Q6.1.2 Limiting Reagent Calculation - 5 marks]:\n"
+                        "  - n(KCl) = c·V = (0,25)(0,055) = 0,01375 mol (✓)\n"
+                        "  - n(AgNO₃) = c·V = (0,15)(0,070) = 0,0105 mol (✓)\n"
+                        "  - Mole ratio KCl : AgNO₃ = 1 : 1 → 0,0105 mol AgNO₃ requires 0,0105 mol KCl (KCl is in excess). (✓)\n"
+                        "  - Limiting reagent: AgNO₃ (silver nitrate) (✓✓)"
+                    ),
+                    (
+                        4,
+                        "[Q6.1.3] Calculate the mass of AgCl (in g) that precipitated (M(AgCl) = 143,5 g·mol⁻¹; round to 2 decimal places).",
+                        "numeric",
+                        "1.51",
+                        [
+                            "Use the limiting reagent AgNO₃ (0,0105 mol): mole ratio AgNO₃ : AgCl = 1 : 1.",
+                            "m(AgCl) = n × M = 0,0105 × 143,5."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• Mole ratio AgNO₃ : AgCl = 1 : 1 → n(AgCl) = 0,0105 mol (✓)\n"
+                        "• m(AgCl) = n · M = (0,0105)(143,5) (✓✓)\n"
+                        "• m(AgCl) = 1,51 g (1,507 g) (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q6.2.1] Mary heats 50 g of impure CaCO₃ (CaCO₃ → CaO + CO₂). Determine the number of moles in 50 g of CaCO₃ (M(CaCO₃) = 100 g·mol⁻¹).",
+                        "numeric",
+                        "0.5",
+                        [
+                            "Use n = m / M with m = 50 g and M(CaCO₃) = 40 + 12 + 3(16) = 100 g·mol⁻¹.",
+                            "n = 50 / 100."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• n = m / M (✓)\n"
+                        "• n = 50 / 100 (✓)\n"
+                        "• n = 0,5 mol (✓)"
+                    ),
+                    (
+                        5,
+                        "[Q6.2.2] She obtains only 18,2 g of CO₂ gas. Determine the percentage purity (in %) of the CaCO₃ (M(CO₂) = 44 g·mol⁻¹; round to 2 decimal places).",
+                        "numeric",
+                        "82.73",
+                        [
+                            "Find moles of CO₂ collected: n(CO₂) = 18,2 / 44 = 0,4136 mol → n(pure CaCO₃) = 0,4136 mol.",
+                            "m(pure CaCO₃) = 0,4136 × 100 = 41,36 g → % purity = (41,36 / 50) × 100."
+                        ],
+                        "STEP-BY-STEP MEMO [5 marks]:\n"
+                        "1. Moles of CO₂ produced:\n"
+                        "   • n(CO₂) = m / M = 18,2 / 44 = 0,4136 mol (0,41 mol) (✓)\n\n"
+                        "2. Mass of pure CaCO₃ reacted (ratio 1 : 1):\n"
+                        "   • n(CaCO₃)_pure = 0,4136 mol (✓)\n"
+                        "   • m(CaCO₃)_pure = (0,4136)(100) = 41,36 g (✓)\n\n"
+                        "3. Percentage purity:\n"
+                        "   • % purity = (41,36 / 50) × 100 (✓)\n"
+                        "   • % purity = 82,73% (or 82,00% if rounded to 0,41 mol) (✓)"
+                    ),
+                    (
+                        5,
+                        "[Q6.2.3] Calculate the mass of CO₂ gas (in g) that Mary could collect if the 50 g CaCO₃ was only 70% pure.",
+                        "numeric",
+                        "15.4",
+                        [
+                            "70% of 50 g = 35 g of pure CaCO₃ → n(CaCO₃) = 35 / 100 = 0,35 mol.",
+                            "n(CO₂) = 0,35 mol → m(CO₂) = 0,35 × 44."
+                        ],
+                        "STEP-BY-STEP MEMO [5 marks]:\n"
+                        "• m(pure CaCO₃) = 70% × 50 g = 35 g (✓)\n"
+                        "• n(CaCO₃) = 35 / 100 = 0,35 mol (✓)\n"
+                        "• Ratio CaCO₃ : CO₂ = 1 : 1 → n(CO₂) = 0,35 mol (✓)\n"
+                        "• m(CO₂) = n · M = (0,35)(44) (✓)\n"
+                        "• m(CO₂) = 15,4 g (✓)"
+                    )
+                ]
+            },
+s
         ],
 
-    "12. Energy and Chemical Change": [
+        "12. Energy and Chemical Change": [
         {
-            "paper_id": "chem_energy_2023",
-            "title": "DBE Nov 2023 Paper 2 (Q6 - Energy & Chemical Change)",
-            "image_url": "/static/papers/chem_energy_nov2023_q6.png",
+            "paper_id": "chem_energy_p1",
+            "title": "Grade 11 Exemplar Paper 2 (Q6 - Chemical Cold Pack Potential Energy)",
+            "image_url": "/static/papers/chem_energy_p1_cold_pack.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[DBE Nov 2023 P2 Q6.1] Define the term 'activation energy'.", "text",
-                 "minimum energy needed for a reaction",
-                 ["It is the energy barrier reactants must overcome to form the activated complex.",
-                  "Include 'minimum energy needed for a reaction to take place'."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: Activation energy is the minimum energy needed for a reaction to take place. (✓✓)")
+                (
+                    2,
+                    "[Q6.1] Is the activation of the chemical cold pack an EXOTHERMIC or ENDOTHERMIC reaction?",
+                    "text",
+                    "endothermic",
+                    [
+                        "Look at the potential energy diagram: the energy of the products (right) is HIGHER than the energy of the reactants (left).",
+                        "Also check Q6.2 (Reason: ΔH > 0 / energy of products is greater than energy of reactants) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q6.1 + Q6.2]:\n"
+                    "• [Q6.1 Type of Reaction - 1 mark]: Endothermic (✓)\n"
+                    "• [Q6.2 Reason - 1 mark]: The potential energy of the products is higher than the potential energy of the reactants (ΔH > 0 / heat energy is absorbed from the surroundings). (✓)"
+                ),
+                (
+                    1,
+                    "[Q6.3] Which letter on the diagram (A, B, C, D, E or F) represents the activation energy of the forward reaction?",
+                    "text",
+                    "c",
+                    [
+                        "Activation energy of the forward reaction is the energy difference from the REACTANTS level up to the peak (activated complex).",
+                        "Look at arrow C."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Answer: C (energy from reactants to the activated complex) (✓)"
+                ),
+                (
+                    4,
+                    "[Q6.4] Explain how a catalyst would affect the activation energy in the reaction (does it INCREASE, DECREASE or REMAIN THE SAME?).",
+                    "text",
+                    "decrease",
+                    [
+                        "A catalyst provides an alternative reaction pathway with a lower energy barrier.",
+                        "Also check Q6.5 (2 marks: how the cold pack reduces ankle swelling via kinetic molecular theory) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q6.4 + Q6.5]:\n"
+                    "• [Q6.4 Effect of Catalyst - 2 marks]:\n"
+                    "  - A catalyst DECREASES the activation energy (✓) by providing an alternative reaction pathway of lower activation energy (without changing ΔH). (✓)\n\n"
+                    "• [Q6.5 Cold Pack & Kinetic Molecular Theory - 2 marks]:\n"
+                    "  - Because the reaction in the cold pack is endothermic, it absorbs heat energy from the warm skin/ankle, lowering the temperature of the injured tissue. (✓)\n"
+                    "  - The average kinetic energy of the blood/tissue particles decreases (they move slower), causing blood vessels to constrict (vasoconstriction) and reducing blood flow and swelling. (✓)"
+                )
             ]
         },
         {
-            "paper_id": "chem_energy_2022",
-            "title": "DBE Nov 2022 Paper 2 (Q6 - Energy & Chemical Change)",
-            "image_url": "/static/papers/chem_energy_nov2022_q6.png",
+            "paper_id": "chem_energy_p2",
+            "title": "Grade 11 Paper 2 (Q6 - Endothermic Potential Energy Profile A–F)",
+            "image_url": "/static/papers/chem_energy_p2_endothermic_profile.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                (2, "[DBE Nov 2022 P2 Q6.1] Define the term 'exothermic reaction'.", "text", "releases energy",
-                 ["Exothermic reactions release heat/energy to the surroundings (ΔH < 0).",
-                  "Include 'reaction that releases energy'."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: An exothermic reaction is a reaction that releases energy (ΔH < 0). (✓✓)")
-            ]
-        },
-        {
-            "paper_id": "chem_energy_2021",
-            "title": "DBE Nov 2021 Paper 2 (Q6 - Energy & Chemical Change)",
-            "image_url": "/static/papers/chem_energy_nov2021_q6.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (2, "[DBE Nov 2021 P2 Q6.1] Define the term 'activated complex'.", "text", "unstable transition state",
-                 ["It is the high-energy, temporary intermediate formed at the peak of the potential energy curve.",
-                  "Include 'unstable transition state from products to reactants / reactants to products'."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• Definition: The activated complex is the unstable transition state from reactants to products (and products to reactants). (✓✓)")
+                (
+                    2,
+                    "[Q6.1] What will happen to the temperature of the surroundings of the above endothermic reaction? Write only INCREASES, DECREASES or REMAINS THE SAME.",
+                    "text",
+                    "decreases",
+                    [
+                        "An endothermic reaction absorbs heat energy FROM the surroundings.",
+                        "When the surroundings lose thermal energy, their temperature drops."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Answer: DECREASES (✓)\n"
+                    "• Explanation: An endothermic reaction absorbs heat energy from the surroundings, causing the temperature of the surroundings to drop. (✓)"
+                ),
+                (
+                    1,
+                    "[Q6.2] Which lettered interval on the diagram (A, B, C, D, E or F) represents the activation energy of the REVERSE reaction?",
+                    "text",
+                    "e",
+                    [
+                        "For the reverse reaction (Products → Reactants), activation energy is the distance from the PRODUCTS level up to the peak (activated complex).",
+                        "Look at arrow E (or C - B / C - F)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Answer: E (or C - B / C - F) (✓)"
+                ),
+                (
+                    6,
+                    "[Q6.4] Using ONLY the letters from the graph (A, B, C, D, E, F), write a mathematical formula to calculate the change in enthalpy (ΔH) of this reaction (e.g. D - A).",
+                    "text",
+                    "d - a",
+                    [
+                        "ΔH = H(products) - H(reactants). On the graph, D is the potential energy of products and A is the potential energy of reactants (arrow B or F also equals D - A).",
+                        "Also check Q6.3.1 & Q6.3.2 (catalyst lowers peak C and E without changing A, D, or ΔH) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q6.3.1 + Q6.3.2 + Q6.4]:\n"
+                    "• [Q6.3.1 Catalyst Effect on Potential Energy - 2 marks]:\n"
+                    "  - A catalyst lowers the potential energy of the activated complex (peak of the curve), thereby decreasing the activation energy (C and E). (✓)\n"
+                    "  - It has NO effect on the potential energy of the reactants (A), products (D), or ΔH (B / F). (✓)\n\n"
+                    "• [Q6.3.2 Dashed Curve Sketch - 2 marks]:\n"
+                    "  - Dashed curve starts at the exact same reactant energy level (A) and ends at the exact same product energy level (D) (✓), with a lower peak/activated complex (✓).\n\n"
+                    "• [Q6.4 Enthalpy Change Formula - 2 marks]:\n"
+                    "  - ΔH = D - A (or ΔH = C - E, or ΔH = B, or ΔH = F) (✓✓)"
+                )
             ]
         }
     ],
