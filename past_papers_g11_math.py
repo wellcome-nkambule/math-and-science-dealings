@@ -79,65 +79,379 @@ EXAM_PAPERS_MATH_G11 = {
 
     "2. Equations and Inequalities": [
         {
-            "paper_id": "math_eq_2023",
-            "title": "DBE Nov 2023 Paper 1 (Q1 - Quadratics & Nature of Roots)",
-            "image_url": "/static/papers/math_eq_nov2023_q1.png",
+            "paper_id": "math_eq_p1",
+            "title": "Grade 11 Exemplar Paper 1 (Q1 - Algebra, Equations & Nature of Roots)",
+            "image_url": "/static/papers/math_eq_p1_exemplar1.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
-                    4,
-                    "[DBE Nov 2023 P1 Q1.1.2] Solve for x (correct to 2 decimal places): 3x² - 5x - 4 = 0. Enter the POSITIVE root.",
-                    "numeric",
-                    "2.26",
-                    [
-                        "Use the quadratic formula: x = [5 ± √((-5)² - 4(3)(-4))] / 6.",
-                        "x = [5 ± √73] / 6."
-                    ],
-                    "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• x = [-(-5) ± √((-5)² - 4(3)(-4))] / 2(3) (✓)\n"
-                    "• x = (5 ± √73) / 6 (✓)\n"
-                    "• x = 2,26 or x = -0,59 → Positive root = 2,26 (✓✓)"
-                ),
-                (
-                    4,
-                    "[DBE Nov 2023 P1 Q1.3] Given f(x) = x² - 4x + k, determine the maximum integer value of k for which f(x) = 0 has two UNEQUAL real roots.",
+                    3,
+                    "[Q1.1.2] Given P = (x + 2)(2x - 1) / (3 - x), enter the value of x for which P is UNDEFINED.",
                     "numeric",
                     "3",
                     [
-                        "For two unequal real roots, Δ = b² - 4ac > 0.",
-                        "(-4)² - 4(1)(k) > 0 -> 16 - 4k > 0 -> k < 4."
+                        "First check Q1.1.1 (P = 0 when x = -2 or x = 0,5, 2 marks) in the memo.",
+                        "A fraction is undefined when its denominator equals 0: 3 - x = 0."
+                    ],
+                    "STEP-BY-STEP MEMO [Q1.1.1 (2 marks) + Q1.1.2 (1 mark)]:\n"
+                    "• [Q1.1.1 P = 0 - 2 marks]: (x + 2)(2x - 1) = 0 → x = -2 or x = 1/2 (0,5) (✓✓)\n"
+                    "• [Q1.1.2 P undefined - 1 mark]: 3 - x = 0 → x = 3 (✓)"
+                ),
+                (
+                    3,
+                    "[Q1.2.1] Solve for x (correct to TWO decimal places): 2x² - 3x - 4 = 0. Enter the POSITIVE root.",
+                    "numeric",
+                    "2.35",
+                    [
+                        "Use the quadratic formula: x = [3 ± √((-3)² - 4(2)(-4))] / 2(2).",
+                        "x = (3 ± √41) / 4."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• x = [-(-3) ± √((-3)² - 4(2)(-4))] / 2(2) (✓)\n"
+                    "• x = (3 ± √41) / 4 (✓)\n"
+                    "• x = 2,35 or x = -0,85 → Positive root = 2,35 (✓)"
+                ),
+                (
+                    5,
+                    "[Q1.2.2] Solve for x: (2x + 3)(3 - x) > 4. How many INTEGER values of x satisfy this inequality?",
+                    "numeric",
+                    "2",
+                    [
+                        "Expand and bring 4 to LHS: -2x² + 3x + 9 - 4 > 0 -> 2x² - 3x - 5 < 0.",
+                        "Factorise (2x - 5)(x + 1) < 0 -> -1 < x < 2,5 (integers inside: 0, 1, 2 -> 3 integers!)."
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "• 6x - 2x² + 9 - 3x > 4 → -2x² + 3x + 5 > 0 (✓)\n"
+                    "• 2x² - 3x - 5 < 0 → (2x - 5)(x + 1) < 0 (✓✓)\n"
+                    "• Critical values: x = -1 and x = 5/2 (2,5) → -1 < x < 2,5 (✓✓)\n"
+                    "• Note: Integers strictly between -1 and 2,5 are 0, 1, and 2 (3 integers)."
+                ),
+                (
+                    5,
+                    "[Q1.2.3] Solve for x: √(x + 2) + x = 4 (enter ONLY the valid solution).",
+                    "numeric",
+                    "2",
+                    [
+                        "Isolate the surd first: √(x + 2) = 4 - x, then square both sides: x + 2 = 16 - 8x + x².",
+                        "x² - 9x + 14 = 0 -> (x - 2)(x - 7) = 0. Test both in √(x + 2) + x = 4!"
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "• √(x + 2) = 4 - x (✓)\n"
+                    "• x + 2 = (4 - x)² → x + 2 = 16 - 8x + x² (✓)\n"
+                    "• x² - 9x + 14 = 0 → (x - 2)(x - 7) = 0 (✓)\n"
+                    "• x = 2 or x = 7 (✓)\n"
+                    "• Check x = 7: √9 + 7 = 10 ≠ 4 (invalid). Valid answer: x = 2 only (✓)"
+                ),
+                (
+                    4,
+                    "[Q1.2.4] Solve for x: 2^(2x + 1) - 3(2^(2x - 1)) + 4^x = 12.",
+                    "numeric",
+                    "2",
+                    [
+                        "Rewrite 4^x as (2²)^x = 2^(2x), and factor out 2^(2x): 2^(2x)[2¹ - 3(2⁻¹) + 1] = 12.",
+                        "2^(2x)[2 - 1,5 + 1] = 12 -> 1,5 · 2^(2x) = 12 -> 2^(2x) = 8 = 2³ -> 2x = 3 -> x = 1,5!"
                     ],
                     "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• For unequal real roots: Δ > 0 (✓)\n"
-                    "• (-4)² - 4(1)(k) > 0 → 16 - 4k > 0 (✓)\n"
-                    "• k < 4 (✓)\n"
-                    "• Largest integer value: k = 3 (✓)"
+                    "• 2^(2x) · 2 - 3 · 2^(2x) · 2⁻¹ + 2^(2x) = 12 (✓)\n"
+                    "• 2^(2x) (2 - 3/2 + 1) = 12 → (3/2) · 2^(2x) = 12 (✓)\n"
+                    "• 2^(2x) = 8 = 2³ (✓)\n"
+                    "• 2x = 3 → x = 3/2 (1,5) (✓)"
+                ),
+                (
+                    4,
+                    "[Q1.3.1] Given f(x) = x² + 8x + 16, calculate f(2).",
+                    "numeric",
+                    "36",
+                    [
+                        "Substitute x = 2 into f(x): (2)² + 8(2) + 16.",
+                        "Also check Q1.3.2 (f(x) = (x + 4)² > 0 for all x ∈ ℝ, x ≠ -4, 3 marks) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q1.3.1 (1 mark) + Q1.3.2 (3 marks)]:\n"
+                    "• [Q1.3.1 f(2) - 1 mark]: f(2) = (2)² + 8(2) + 16 = 4 + 16 + 16 = 36 (✓)\n\n"
+                    "• [Q1.3.2 f(x) > 0 - 3 marks]:\n"
+                    "  - f(x) = x² + 8x + 16 = (x + 4)² (✓)\n"
+                    "  - Since a square is always ≥ 0, (x + 4)² > 0 for all real x except where x + 4 = 0:\n"
+                    "  - Answer: x ∈ ℝ, x ≠ -4 (or x < -4 or x > -4) (✓✓)"
+                ),
+                (
+                    6,
+                    "[Q1.4] Solve simultaneously for x and y: y - 2x + 1 = 0 and xy = 2y + x² + 3x - 10. Enter the POSITIVE value of x.",
+                    "numeric",
+                    "4",
+                    [
+                        "Isolate y = 2x - 1 and substitute into xy = 2y + x² + 3x - 10.",
+                        "x(2x - 1) = 2(2x - 1) + x² + 3x - 10 -> 2x² - x = x² + 7x - 12 -> x² - 8x + 12 = 0 -> (x - 6)(x - 2) = 0!"
+                    ],
+                    "STEP-BY-STEP MEMO [6 marks]:\n"
+                    "• y = 2x - 1 (✓)\n"
+                    "• Substitute into second equation: x(2x - 1) = 2(2x - 1) + x² + 3x - 10 (✓)\n"
+                    "• 2x² - x = 4x - 2 + x² + 3x - 10 → x² - 8x + 12 = 0 (✓)\n"
+                    "• (x - 6)(x - 2) = 0 → x = 6 or x = 2 (✓)\n"
+                    "• Corresponding y-values: y = 2(6) - 1 = 11 or y = 2(2) - 1 = 3 → (6 ; 11) and (2 ; 3) (✓✓)"
+                ),
+                (
+                    4,
+                    "[Q1.5] For any real value of p, prove that the roots of (xp)² + 3 = 2x(p - x) are non-real. What is the coefficient of x² when written in standard form ax² + bx + c = 0?",
+                    "text",
+                    "p^2 + 2",
+                    [
+                        "Expand: p²x² + 3 = 2px - 2x² -> (p² + 2)x² - 2px + 3 = 0.",
+                        "Review the full discriminant proof Δ = -8p² - 24 < 0 in the memo after submitting."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "1. Write in standard form ax² + bx + c = 0:\n"
+                    "   • p²x² + 3 = 2px - 2x² → (p² + 2)x² - 2px + 3 = 0 (✓)\n"
+                    "2. Calculate the discriminant Δ = b² - 4ac:\n"
+                    "   • Δ = (-2p)² - 4(p² + 2)(3) (✓)\n"
+                    "   • Δ = 4p² - 12p² - 24 = -8p² - 24 = -8(p² + 3) (✓)\n"
+                    "3. Conclusion:\n"
+                    "   • Since p² ≥ 0 for all real p, -8p² - 24 ≤ -24 < 0 (Δ < 0), therefore the roots are always non-real. (✓)"
                 )
             ]
         },
         {
-            "paper_id": "math_eq_2022",
-            "title": "DBE Nov 2022 Paper 1 (Q1 - Quadratic Inequalities)",
-            "image_url": "/static/papers/math_eq_nov2022_q1.png",
+            "paper_id": "math_eq_p2",
+            "title": "Grade 11 Paper 1 (Q1 - Surds, Quadratics & Rational Roots)",
+            "image_url": "/static/papers/math_eq_p2_paper1.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
-                    4,
-                    "[DBE Nov 2022 P1 Q1.3] Solve for x: x² - 2x - 8 ≤ 0. How many INTEGER values of x satisfy this inequality?",
+                    5,
+                    "[Q1.1.1] Given √(3 - x) = 2x - 3. If x ∈ {Natural Numbers}, enter the value of x for which √(3 - x) is a RATIONAL number.",
                     "numeric",
-                    "7",
+                    "2",
                     [
-                        "Factorise: (x - 4)(x + 2) ≤ 0 -> critical values x = -2 and x = 4.",
-                        "The solution interval is -2 ≤ x ≤ 4 (integers: -2, -1, 0, 1, 2, 3, 4)."
+                        "Natural numbers are x = 1, 2, 3, ... and we need 3 - x ≥ 0 (so x = 1, 2, or 3).",
+                        "Test x = 1 (√2, irrational), x = 2 (√1 = 1, rational!), x = 3 (√0 = 0, rational!). Also check Q1.1.2 proof (3 marks) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q1.1.1 (2 marks) + Q1.1.2 (3 marks)]:\n"
+                    "• [Q1.1.1 Rational Surd for x ∈ ℕ - 2 marks]:\n"
+                    "  - For √(3 - x) to be real and x ∈ {1, 2, 3}: x = 2 gives √1 = 1 (rational) and x = 3 gives √0 = 0 (rational).\n"
+                    "  - Answer: x = 2 or x = 3 (✓✓)\n\n"
+                    "• [Q1.1.2 Prove 1,5 ≤ x ≤ 3 for x ∈ ℝ - 3 marks]:\n"
+                    "  - Condition 1 (surd must be real): 3 - x ≥ 0 → x ≤ 3 (✓)\n"
+                    "  - Condition 2 (LHS ≥ 0 so RHS ≥ 0): 2x - 3 ≥ 0 → 2x ≥ 3 → x ≥ 1,5 (✓)\n"
+                    "  - Combining both conditions: 1,5 ≤ x ≤ 3 (✓)"
+                ),
+                (
+                    2,
+                    "[Q1.2] Solve for the values of a and b if (3a - 8)(2b + 7) = 0. Enter the value of b (as a decimal).",
+                    "numeric",
+                    "-3.5",
+                    [
+                        "Set each bracket equal to zero: 3a - 8 = 0 or 2b + 7 = 0.",
+                        "2b = -7 → b = -7/2 = -3,5 (and a = 8/3)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• 3a - 8 = 0 → a = 8/3 (✓)\n"
+                    "• 2b + 7 = 0 → b = -7/2 (-3,5) (✓)"
+                ),
+                (
+                    3,
+                    "[Q1.3.1] Solve for x (correct to TWO decimal places): 4x² - 20x + 1 = 0. Enter the LARGER root.",
+                    "numeric",
+                    "4.95",
+                    [
+                        "Use the quadratic formula: x = [20 ± √((-20)² - 4(4)(1))] / 2(4).",
+                        "x = (20 ± √384) / 8."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• x = [-(-20) ± √((-20)² - 4(4)(1))] / 2(4) (✓)\n"
+                    "• x = (20 ± √384) / 8 (✓)\n"
+                    "• x = 4,95 or x = 0,05 → Larger root = 4,95 (✓)"
+                ),
+                (
+                    4,
+                    "[Q1.3.2] Solve for x: (x + 1)(x - 3) > 12. Enter the POSITIVE critical value.",
+                    "numeric",
+                    "5",
+                    [
+                        "Expand and bring 12 to LHS: x² - 2x - 3 - 12 > 0 → x² - 2x - 15 > 0.",
+                        "Factorise (x - 5)(x + 3) > 0 → x < -3 or x > 5."
                     ],
                     "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• (x - 4)(x + 2) ≤ 0 (✓)\n"
-                    "• Critical values: x = -2 and x = 4 → -2 ≤ x ≤ 4 (✓✓)\n"
-                    "• Integers in [-2 ; 4]: -2, -1, 0, 1, 2, 3, 4 → 7 integers (✓)"
+                    "• x² - 2x - 3 > 12 → x² - 2x - 15 > 0 (✓)\n"
+                    "• (x - 5)(x + 3) > 0 (✓)\n"
+                    "• Critical values: x = -3 and x = 5 → x < -3 or x > 5 (✓✓)"
+                ),
+                (
+                    5,
+                    "[Q1.3.3] Solve for x: x - √(5 + x) = 7 (enter ONLY the valid solution).",
+                    "numeric",
+                    "11",
+                    [
+                        "Isolate the surd: x - 7 = √(5 + x), then square both sides: x² - 14x + 49 = 5 + x.",
+                        "x² - 15x + 44 = 0 → (x - 11)(x - 4) = 0. Check both in x - √(5 + x) = 7!"
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "• x - 7 = √(5 + x) (✓)\n"
+                    "• x² - 14x + 49 = 5 + x → x² - 15x + 44 = 0 (✓)\n"
+                    "• (x - 11)(x - 4) = 0 → x = 11 or x = 4 (✓)\n"
+                    "• Check x = 4: 4 - √9 = 1 ≠ 7 (invalid). Valid answer: x = 11 only (✓✓)"
+                ),
+                (
+                    10,
+                    "[Q1.4.1] If x = 3 and y = a satisfy x - y = 1 and x² - 3xy + by² = -5, calculate the value of b.",
+                    "numeric",
+                    "1",
+                    [
+                        "From x - y = 1 with x = 3: 3 - a = 1 → a = 2.",
+                        "Substitute (3 ; 2) into x² - 3xy + by² = -5: 9 - 3(3)(2) + b(4) = -5 → -9 + 4b = -5 → b = 1! Also check Q1.4.2 (6 marks) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q1.4.1 (4 marks) + Q1.4.2 (6 marks)]:\n"
+                    "• [Q1.4.1 Values of a and b - 4 marks]:\n"
+                    "  - 3 - a = 1 → a = 2 (✓)\n"
+                    "  - (3)² - 3(3)(2) + b(2)² = -5 → 9 - 18 + 4b = -5 → 4b = 4 → b = 1 (✓✓✓)\n\n"
+                    "• [Q1.4.2 Other Solution - 6 marks]:\n"
+                    "  - Substitute x = y + 1 into x² - 3xy + y² = -5:\n"
+                    "  - (y + 1)² - 3(y + 1)y + y² = -5 → y² + 2y + 1 - 3y² - 3y + y² + 5 = 0 (✓✓)\n"
+                    "  - -y² - y + 6 = 0 → y² + y - 6 = 0 → (y - 2)(y + 3) = 0 (✓✓)\n"
+                    "  - y = 2 or y = -3 → For y = -3, x = -3 + 1 = -2 → Other solution is (-2 ; -3) (✓✓)"
+                ),
+                (
+                    6,
+                    "[Q1.5.1] Given (p + 1)x² + 2px + (p + 2) = 0, determine the value of p if the roots of the equation are EQUAL.",
+                    "numeric",
+                    "-2",
+                    [
+                        "Set Δ = b² - 4ac = 0 with a = p + 1, b = 2p, c = p + 2.",
+                        "(2p)² - 4(p + 1)(p + 2) = 0 → 4p² - 4(p² + 3p + 2) = 0 → -12p - 8 = 0 → p = -2/3! Also check Q1.5.2 (2 marks) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q1.5.1 (4 marks) + Q1.5.2 (2 marks)]:\n"
+                    "• [Q1.5.1 Equal Roots - 4 marks]:\n"
+                    "  - Δ = (2p)² - 4(p + 1)(p + 2) = 0 (✓)\n"
+                    "  - 4p² - 4(p² + 3p + 2) = 0 → -12p - 8 = 0 (✓✓)\n"
+                    "  - p = -8/12 = -2/3 (✓)\n\n"
+                    "• [Q1.5.2 Real, Rational & Unequal Roots - 2 marks]:\n"
+                    "  - Need Δ > 0 and a perfect square: -12p - 8 > 0 → p < -2/3 (with p ≠ -1).\n"
+                    "  - Example: p = -2 gives Δ = 16 = 4² (perfect square) → p = -2 (or any p < -2/3, p ≠ -1 making -12p - 8 a square) (✓✓)"
+                )
+            ]
+        },
+
+        {
+            "paper_id": "math_eq_p3",
+            "title": "Grade 11 Exemplar Paper 1 (Q1 - Surds, Exponents & Real Roots)",
+            "image_url": "/static/papers/math_eq_p3_exemplar2.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    3,
+                    "[Q1.1.1] Given K = √(5 / (p + 2)) + p/3. Calculate the value of K when p = 3.",
+                    "numeric",
+                    "2",
+                    [
+                        "Substitute p = 3 into K: √(5 / (3 + 2)) + 3/3.",
+                        "√(5/5) + 1 = √1 + 1 = 2 (a rational number!). Also check Q1.1.2 (p > -2, 1 mark) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q1.1.1 (2 marks) + Q1.1.2 (1 mark)]:\n"
+                    "• [Q1.1.1 Show K is Rational if p = 3 - 2 marks]:\n"
+                    "  - K = √(5 / (3 + 2)) + 3/3 = √(5/5) + 1 = √1 + 1 = 2 (✓)\n"
+                    "  - Since 2 = 2/1 can be written as a ratio of two integers, K is rational. (✓)\n\n"
+                    "• [Q1.1.2 Values of p for K to be Real - 1 mark]:\n"
+                    "  - Denominator cannot be 0 and expression inside square root must be ≥ 0:\n"
+                    "  - p + 2 > 0 → p > -2 (✓)"
+                ),
+                (
+                    2,
+                    "[Q1.2.1] Solve for x (correct to TWO decimal places): 3x² = 4x + 2. Enter the POSITIVE root.",
+                    "numeric",
+                    "1.72",
+                    [
+                        "Write in standard form: 3x² - 4x - 2 = 0.",
+                        "Use quadratic formula: x = [4 ± √((-4)² - 4(3)(-2))] / 6 = (4 ± √40) / 6."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• 3x² - 4x - 2 = 0 → x = [4 ± √((-4)² - 4(3)(-2))] / 2(3) (✓)\n"
+                    "• x = (4 ± √40) / 6 → x = 1,72 or x = -0,39 → Positive root = 1,72 (✓)"
+                ),
+                (
+                    4,
+                    "[Q1.2.2] Solve for x: x² + 10x > -21. Enter the LARGER critical value.",
+                    "numeric",
+                    "-3",
+                    [
+                        "Bring -21 to LHS: x² + 10x + 21 > 0.",
+                        "Factorise (x + 7)(x + 3) > 0 → critical values x = -7 and x = -3 (solution: x < -7 or x > -3)."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• x² + 10x + 21 > 0 (✓)\n"
+                    "• (x + 7)(x + 3) > 0 (✓)\n"
+                    "• Critical values: x = -7 and x = -3 → x < -7 or x > -3 (✓✓)"
+                ),
+                (
+                    5,
+                    "[Q1.2.3] Solve for x: √(x² - 5) = 2√x (enter ONLY the valid solution).",
+                    "numeric",
+                    "5",
+                    [
+                        "Square both sides: x² - 5 = 4x → x² - 4x - 5 = 0.",
+                        "Factorise (x - 5)(x + 1) = 0 → test both in √(x² - 5) = 2√x (remember √(-1) is non-real!)."
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "• (√(x² - 5))² = (2√x)² → x² - 5 = 4x (✓)\n"
+                    "• x² - 4x - 5 = 0 → (x - 5)(x + 1) = 0 (✓✓)\n"
+                    "• x = 5 or x = -1 (✓)\n"
+                    "• Check x = -1: √(-1) is undefined/non-real (invalid). Valid solution: x = 5 only (✓)"
+                ),
+                (
+                    4,
+                    "[Q1.2.4] Solve for x: 3^(x + 1) + 3^(x - 1) = 10/9.",
+                    "numeric",
+                    "-1",
+                    [
+                        "Factor out 3^x: 3^x(3¹ + 3⁻¹) = 10/9.",
+                        "3^x(3 + 1/3) = 10/9 → 3^x(10/3) = 10/9 → 3^x = 1/3 = 3⁻¹."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• 3^x · 3 + 3^x · 3⁻¹ = 10/9 (✓)\n"
+                    "• 3^x (3 + 1/3) = 10/9 → (10/3) · 3^x = 10/9 (✓)\n"
+                    "• 3^x = (10/9) × (3/10) = 1/3 = 3⁻¹ (✓)\n"
+                    "• x = -1 (✓)"
+                ),
+                (
+                    7,
+                    "[Q1.3.1 & Q1.3.2] Given x + y = 2 and y + 1 = -3 / (x - 1), determine the value of (1/x + 1/y).",
+                    "numeric",
+                    "-2",
+                    [
+                        "Substitute y = 2 - x into y + 1 = -3 / (x - 1): (3 - x)(x - 1) = -3 → -x² + 4x - 3 = -3 → x² - 4x = 0.",
+                        "So x = 4 (giving y = -2) or x = 0 (giving y = 2, where 1/x is undefined). For (4 ; -2): 1/4 + 1/(-2) = -1/4 = -0,25! Check Q1.3.1 & Q1.3.2 in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q1.3.1 (5 marks) + Q1.3.2 (2 marks)]:\n"
+                    "• [Q1.3.1 Solve for x and y - 5 marks]:\n"
+                    "  - y = 2 - x (✓)\n"
+                    "  - (2 - x) + 1 = -3 / (x - 1) → (3 - x)(x - 1) = -3 (✓)\n"
+                    "  - 3x - 3 - x² + x = -3 → -x² + 4x = 0 → x(x - 4) = 0 (✓)\n"
+                    "  - x = 0 or x = 4 → y = 2 or y = -2 (✓✓)\n\n"
+                    "• [Q1.3.2 Value of (1/x + 1/y) - 2 marks]:\n"
+                    "  - Note: (1/x + 1/y) = (y + x) / (xy). For (4 ; -2): 2 / (4 × -2) = 2 / -8 = -1/4 (-0,25) (✓✓)\n"
+                    "  - (Note: for x = 0, 1/x is undefined, so only x = 4, y = -2 is valid)."
+                ),
+                (
+                    8,
+                    "[Q1.4.1 & Q1.4.2] Given 2mx² - (m - 2)x + m + 1 = 0 (m ≠ 0), determine the value(s) of m for which the equation has REAL roots. Enter the larger critical value of m (as a decimal).",
+                    "numeric",
+                    "0.29",
+                    [
+                        "For real roots, Δ = b² - 4ac ≥ 0: [-(m - 2)]² - 4(2m)(m + 1) ≥ 0.",
+                        "m² - 4m + 4 - 8m² - 8m ≥ 0 → -7m² - 12m + 4 ≥ 0 → 7m² + 12m - 4 ≤ 0 → (7m - 2)(m + 2) ≤ 0 → -2 ≤ m ≤ 2/7 (≈ 0,29)!"
+                    ],
+                    "STEP-BY-STEP MEMO [Q1.4.1 (6 marks) + Q1.4.2 (2 marks)]:\n"
+                    "• [Q1.4.1 Real Roots (Δ ≥ 0) - 6 marks]:\n"
+                    "  - Δ = [-(m - 2)]² - 4(2m)(m + 1) ≥ 0 (✓)\n"
+                    "  - m² - 4m + 4 - 8m² - 8m ≥ 0 → -7m² - 12m + 4 ≥ 0 (✓)\n"
+                    "  - 7m² + 12m - 4 ≤ 0 → (7m - 2)(m + 2) ≤ 0 (✓✓)\n"
+                    "  - Critical values: m = -2 and m = 2/7 (≈ 0,29) → -2 ≤ m ≤ 2/7 (m ≠ 0) (✓✓)\n\n"
+                    "• [Q1.4.2 Two Real Roots Opposite in Sign if m < 0 - 2 marks]:\n"
+                    "  - Product of roots = c/a = (m + 1) / (2m) < 0.\n"
+                    "  - Since m < 0, denominator 2m < 0, so numerator m + 1 > 0 → m > -1.\n"
+                    "  - Combined with -2 ≤ m ≤ 2/7 and m < 0: -1 < m < 0 (✓✓)"
                 )
             ]
         }
     ],
+
     "3. Number Patterns": [
         {
             "paper_id": "math_pat_2023",
