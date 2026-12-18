@@ -944,151 +944,901 @@ EXAM_PAPERS_MATH_G11 = {
                 }
             ],
 
-    "4. Functions and Graphs": [
+        "4. Functions and Graphs": [
         {
-            "paper_id": "math_func_2023",
-            "title": "DBE Nov 2023 Paper 1 (Q4 & Q5 - Parabola & Hyperbola)",
-            "image_url": "/static/papers/math_func_nov2023_q4.png",
+            "paper_id": "math_func_p1",
+            "title": "Grade 11 Exemplar Paper 1 (Q6 - Exponential Function f(x) = a·b^x)",
+            "image_url": "/static/papers/math_func_p1_exp.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
-                    4,
-                    "[DBE Nov 2023 P1 Q4.2] Given f(x) = -x² + 4x + 5, calculate the maximum value of f(x).",
+                    2,
+                    "[Q6.2] Given f(x) = a·b^x, write down the equation of the horizontal asymptote of f (enter ONLY the number, e.g. 0).",
                     "numeric",
-                    "9",
+                    "0",
                     [
-                        "Axis of symmetry: x = -b / (2a) = -4 / 2(-1) = 2.",
-                        "Substitute x = 2 into f(x): f(2) = -(2)² + 4(2) + 5."
+                        "First note Q6.1 (1 mark): Domain of f is x ∈ ℝ (all real numbers).",
+                        "For an exponential function f(x) = a·b^x + q with q = 0, the horizontal asymptote is y = 0."
                     ],
-                    "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• Axis of symmetry: x = -b / (2a) = -4 / (-2) = 2 (✓✓)\n"
-                    "• Maximum value: f(2) = -(2)² + 4(2) + 5 = -4 + 8 + 5 = 9 (✓✓)"
+                    "STEP-BY-STEP MEMO [Q6.1 (1 mark) + Q6.2 (1 mark)]:\n"
+                    "• [Q6.1 Domain - 1 mark]: x ∈ ℝ (or (-∞ ; ∞)) (✓)\n"
+                    "• [Q6.2 Asymptote - 1 mark]: y = 0 (the x-axis) (✓)"
+                ),
+                (
+                    2,
+                    "[Q6.3] If b = 3/4 and P(2 ; 144) lies on f(x) = a·b^x, calculate the value of a.",
+                    "numeric",
+                    "256",
+                    [
+                        "Substitute x = 2, y = 144, and b = 3/4 into y = a·b^x: 144 = a(3/4)².",
+                        "144 = a(9/16) → a = 144 × (16 / 9) = 16 × 16."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• 144 = a(3/4)² → 144 = (9/16)a (✓)\n"
+                    "• a = 144 × (16/9) = 256 (✓)"
+                ),
+                (
+                    6,
+                    "[Q6.5] The graph of g is obtained by reflecting f in the y-axis. Is g an INCREASING or DECREASING function? (Enter INCREASING or DECREASING).",
+                    "text",
+                    "increasing",
+                    [
+                        "Reflecting in the y-axis replaces x with -x: g(x) = f(-x) = 256(3/4)^(-x) = 256(4/3)^x.",
+                        "Since a = 256 > 0 and the new base 4/3 > 1, g(x) is INCREASING! Also check Q6.4 & Q6.6 proof in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q6.4 (1 mark) + Q6.5 (2 marks) + Q6.6 (3 marks)]:\n"
+                    "• [Q6.4 Equation of g - 1 mark]: g(x) = 256(4/3)^x (or g(x) = 256(3/4)^(-x)) (✓)\n\n"
+                    "• [Q6.5 Increasing or Decreasing - 2 marks]:\n"
+                    "  - INCREASING function (✓)\n"
+                    "  - Reason: The base b = 4/3 > 1 (and a = 256 > 0), so y increases as x increases. (✓)\n\n"
+                    "• [Q6.6 Proof - 3 marks]:\n"
+                    "  - LHS = [f(x)]² - [f(-x)]² = (a·b^x)² - (a·b^(-x))² = a²·b^(2x) - a²·b^(-2x) (✓)\n"
+                    "  - RHS = a·f(2x) - a·f(-2x) = a(a·b^(2x)) - a(a·b^(-2x)) = a²·b^(2x) - a²·b^(-2x) (✓)\n"
+                    "  - Therefore LHS = RHS for all values of x. (✓)"
+                )
+            ]
+        },
+            {
+                "paper_id": "math_func_p2",
+                "title": "Grade 11 Exemplar Paper 1 (Q6 - Hyperbola f(x) = 3/(x + 2) - 1)",
+                "image_url": "/static/papers/math_func_p2_hyp.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q6.1] Given f(x) = 3/(x + 2) - 1, calculate the value of k if (k ; 2) is a point on f.",
+                        "numeric",
+                        "-1",
+                        [
+                            "Substitute x = k and y = 2 into y = 3/(x + 2) - 1: 2 = 3/(k + 2) - 1.",
+                            "Add 1 to both sides: 3 = 3/(k + 2) → k + 2 = 1 → k = -1."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• 2 = 3/(k + 2) - 1 → 3 = 3/(k + 2) (✓)\n"
+                        "• k + 2 = 1 → k = -1 (✓)"
+                    ),
+                    (
+                        5,
+                        "[Q6.3] Calculate the y-intercept of f(x) = 3/(x + 2) - 1 (enter ONLY the y-value, e.g. 0.5).",
+                        "numeric",
+                        "0.5",
+                        [
+                            "Set x = 0: y = 3/(0 + 2) - 1 = 3/2 - 1 = 1/2 = 0,5.",
+                            "Also check Q6.2 (asymptotes x = -2 and y = -1, 2 marks) and Q6.4 (x-intercept (1 ; 0), 2 marks) in the memo."
+                        ],
+                        "STEP-BY-STEP MEMO [Q6.2 (2 marks) + Q6.3 (1 mark) + Q6.4 (2 marks)]:\n"
+                        "• [Q6.2 Asymptotes - 2 marks]: Vertical asymptote: x = -2 (✓); Horizontal asymptote: y = -1 (✓)\n"
+                        "• [Q6.3 y-intercept - 1 mark]: Set x = 0 → y = 3/2 - 1 = 1/2 (0,5) → (0 ; 0,5) (✓)\n"
+                        "• [Q6.4 x-intercept - 2 marks]: Set y = 0 → 3/(x + 2) = 1 → x + 2 = 3 → x = 1 → (1 ; 0) (✓✓)"
+                    ),
+                    (
+                        6,
+                        "[Q6.6] Determine the equation of the axis of symmetry of f(x) = 3/(x + 2) - 1 with a NEGATIVE gradient (enter in the form -x - 3).",
+                        "algebraic",
+                        "-x - 3",
+                        [
+                            "The axis of symmetry with negative gradient is y = -(x - p) + q, passing through (-2 ; -1).",
+                            "y = -(x + 2) - 1 = -x - 2 - 1 = -x - 3. Also check Q6.5 & Q6.7 in the memo!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q6.5 (3 marks) + Q6.6 (2 marks) + Q6.7 (1 mark)]:\n"
+                        "• [Q6.5 Sketch - 3 marks]: Asymptotes at x = -2, y = -1; branches in 1st & 3rd quadrants of asymptotes; intercepts (0 ; 0,5) and (1 ; 0). (✓✓✓)\n"
+                        "• [Q6.6 Axis of Symmetry (negative gradient) - 2 marks]: y = -(x + 2) - 1 → y = -x - 3 (✓✓)\n"
+                        "• [Q6.7 Inequality 3/(x + 2) - 1 > -x - 3 - 1 mark]: Graph of f lies above line y = -x - 3 for x > -2 (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q6.8] The graph of f(x) = 3/(x + 2) - 1 is reflected over the x-axis and shifted 4 units in the positive x-direction. Determine the new equation in simplest form (enter like -3/(x - 2) + 1).",
+                        "algebraic",
+                        "-3/(x - 2) + 1",
+                        [
+                            "Step 1 (reflect over x-axis): multiply f(x) by -1 → y = -3/(x + 2) + 1.",
+                            "Step 2 (shift 4 units right): replace x with (x - 4) → y = -3/((x - 4) + 2) + 1 = -3/(x - 2) + 1."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• Reflect over x-axis: y = -[3/(x + 2) - 1] = -3/(x + 2) + 1 (✓)\n"
+                        "• Translate 4 units right (x → x - 4): y = -3/((x - 4) + 2) + 1 (✓)\n"
+                        "• Simplest form: y = -3/(x - 2) + 1 (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "math_func_p3",
+                "title": "Grade 11 Paper 1 (Q6 - Hyperbola f(x) = 2/(x - 2) + 1 & Exponential g(x) = (1/2)^x - 1)",
+                "image_url": "/static/papers/math_func_p3_hyp_exp.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        3,
+                        "[Q6.1 & Q6.2] Given f(x) = 2/(x - 2) + 1 and g(x) = (1/2)^x - 1, write down the y-value of the horizontal asymptote of g.",
+                        "numeric",
+                        "-1",
+                        [
+                            "First check Q6.1 (asymptotes of f are x = 2 and y = 1, 2 marks) in the memo.",
+                            "For g(x) = (1/2)^x + q with q = -1, the horizontal asymptote is y = -1."
+                        ],
+                        "STEP-BY-STEP MEMO [Q6.1 (2 marks) + Q6.2 (1 mark)]:\n"
+                        "• [Q6.1 Asymptotes of f - 2 marks]: Vertical asymptote: x = 2 (✓); Horizontal asymptote: y = 1 (✓)\n"
+                        "• [Q6.2 Asymptote of g - 1 mark]: y = -1 (✓)"
+                    ),
+                    (
+                        6,
+                        "[Q6.6] Determine the equation of h, the axis of symmetry of f(x) = 2/(x - 2) + 1 with a NEGATIVE gradient (enter in the form -x + 3).",
+                        "algebraic",
+                        "-x + 3",
+                        [
+                            "The axis of symmetry passes through the intersection of asymptotes (2 ; 1) with gradient m = -1.",
+                            "y = -(x - 2) + 1 = -x + 2 + 1 = -x + 3. Also check Q6.3 (sketch), Q6.4 (domain), and Q6.5 (range) in the memo!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q6.3 (4 marks) + Q6.4 (1 mark) + Q6.5 (1 mark) + Q6.6 (2 marks)]:\n"
+                        "• [Q6.3 Sketch - 4 marks]: f has asymptotes x = 2, y = 1 and passes through (0 ; 0); g has asymptote y = -1 and passes through (0 ; 0) (decreasing curve). (✓✓✓✓)\n"
+                        "• [Q6.4 Domain of f - 1 mark]: x ∈ ℝ, x ≠ 2 (✓)\n"
+                        "• [Q6.5 Range of g - 1 mark]: y > -1 (or (-1 ; ∞)) (✓)\n"
+                        "• [Q6.6 Axis of symmetry h - 2 marks]: y = -(x - 2) + 1 → y = -x + 3 (✓✓)"
+                    ),
+                    (
+                        4,
+                        "[Q6.8] Calculate the distance between the intersection of f with g at K(0 ; 0) and the intersection of the asymptotes of f at (2 ; 1) (round to 2 decimal places).",
+                        "numeric",
+                        "2.24",
+                        [
+                            "First note Q6.7 (2 marks): p(x) = 2/x shifted 2 units right and 1 unit up gives f(x).",
+                            "Distance between (0 ; 0) and (2 ; 1): d = √[(2 - 0)² + (1 - 0)²] = √(4 + 1) = √5 ≈ 2,24."
+                        ],
+                        "STEP-BY-STEP MEMO [Q6.7 (2 marks) + Q6.8 (2 marks)]:\n"
+                        "• [Q6.7 Transformation from p(x) = 2/x to f - 2 marks]: Translated 2 units to the right and 1 unit upwards. (✓✓)\n"
+                        "• [Q6.8 Distance - 2 marks]: d = √[(2 - 0)² + (1 - 0)²] = √5 ≈ 2,24 units (✓✓)"
+                    ),
+                    (
+                        3,
+                        "[Q6.9] The graph of g intersects f at K(0 ; 0). Determine K', the point of intersection of f(x - 3) and g(x - 3). Enter the x-coordinate of K'.",
+                        "numeric",
+                        "3",
+                        [
+                            "Replacing x with (x - 3) translates both graphs 3 units to the RIGHT.",
+                            "K(0 ; 0) shifts 3 units right to K'(0 + 3 ; 0) = (3 ; 0). Also check Q6.10 (f(x)·g(x) ≥ 0) in the memo!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q6.9 (2 marks) + Q6.10 (1 mark)]:\n"
+                        "• [Q6.9 Point K' - 2 marks]: Both graphs shift 3 units right → K'(3 ; 0) (✓✓)\n"
+                        "• [Q6.10 f(x)·g(x) ≥ 0 - 1 mark]: Both graphs are above/on the x-axis for x ≤ 0, and both are below the x-axis for 0 ≤ x < 2 → Answer: x < 2 (or (-∞ ; 2)) (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "math_func_p4",
+                "title": "Grade 11 Exemplar Paper 1 (Q7 - Parabola f(x) = -x² - 4x + 5 & Line g)",
+                "image_url": "/static/papers/math_func_p4_parabola1.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        1,
+                        "[Q7.1] Given f(x) = -x² - 4x + 5 and g(x) = x + q intersect at the y-intercept M of f, write down the value of q.",
+                        "numeric",
+                        "5",
+                        [
+                            "Point M is the y-intercept of both f and g.",
+                            "Set x = 0 in f(x): M = (0 ; 5), so the y-intercept q of g(x) = x + q is 5."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• M is the y-intercept of f: f(0) = 5 → M(0 ; 5) → q = 5 (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q7.2] Calculate the length of line segment EP (the distance between the x-intercepts E and P of f(x) = -x² - 4x + 5).",
+                        "numeric",
+                        "6",
+                        [
+                            "Set -x² - 4x + 5 = 0 → x² + 4x - 5 = 0 → (x + 5)(x - 1) = 0.",
+                            "E(-5 ; 0) and P(1 ; 0) → Length EP = 1 - (-5) = 6 units."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• -x² - 4x + 5 = 0 → (x + 5)(x - 1) = 0 → E(-5 ; 0) and P(1 ; 0) (✓✓)\n"
+                        "• Length EP = 1 - (-5) = 6 units (✓)"
+                    ),
+                    (
+                        5,
+                        "[Q7.3 & Q7.4] Determine the y-coordinate of the turning point N of f(x) = -x² - 4x + 5.",
+                        "numeric",
+                        "9",
+                        [
+                            "Axis of symmetry: x = -b / (2a) = -(-4) / 2(-1) = -2.",
+                            "Substitute x = -2 into f(x): f(-2) = -(-2)² - 4(-2) + 5 = -4 + 8 + 5 = 9. Also check Q7.4 (line h: y = -x + 7) in the memo!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q7.3 (2 marks) + Q7.4 (3 marks)]:\n"
+                        "• [Q7.3 Coordinates of N - 2 marks]: x = -(-4) / 2(-1) = -2; y = -(-2)² - 4(-2) + 5 = 9 → N(-2 ; 9) (✓✓)\n"
+                        "• [Q7.4 Line h ⊥ g through N(-2 ; 9) - 3 marks]: m_g = 1 → m_h = -1; 9 = -1(-2) + c → c = 7 → y = -x + 7 (✓✓✓)"
+                    ),
+                    (
+                        5,
+                        "[Q7.5 & Q7.6] Calculate the length of vertical line NT (where T lies on g(x) = x + 5 along the axis of symmetry x = -2).",
+                        "numeric",
+                        "6",
+                        [
+                            "Find y-coordinate of T on g at x = -2: y_T = -2 + 5 = 3 → T(-2 ; 3).",
+                            "Length NT = y_N - y_T = 9 - 3 = 6 units. Also check Q7.5 (average gradient between M(0 ; 5) and N(-2 ; 9) = -2) in the memo!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q7.5 (2 marks) + Q7.6 (3 marks)]:\n"
+                        "• [Q7.5 Average Gradient MN - 2 marks]: m = (9 - 5) / (-2 - 0) = 4 / -2 = -2 (✓✓)\n"
+                        "• [Q7.6 Length of NT - 3 marks]: T(-2 ; -2 + 5) = T(-2 ; 3) → NT = 9 - 3 = 6 units (✓✓✓)"
+                    ),
+                    (
+                        6,
+                        "[Q7.7] Points S and M(0 ; 5) are symmetrical with respect to the axis of symmetry x = -2. Enter the x-coordinate of point S.",
+                        "numeric",
+                        "-4",
+                        [
+                            "M(0 ; 5) is 2 units to the right of x = -2, so its mirror image S is 2 units to the left: x = -2 - 2 = -4 (with same y = 5).",
+                            "Also check Q7.8.1 (x = -5 or x = 0) and Q7.8.2 (x < -5 or x > 1) in the memo!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q7.7 (3 marks) + Q7.8.1 (2 marks) + Q7.8.2 (1 mark)]:\n"
+                        "• [Q7.7 Coordinates of S - 3 marks]: Midpoint of SM has x = -2 → (x_S + 0)/2 = -2 → x_S = -4, y_S = 5 → S(-4 ; 5) (✓✓✓)\n"
+                        "• [Q7.8.1 f(x) - g(x) = 0 - 2 marks]: Intersection points E and M → x = -5 or x = 0 (✓✓)\n"
+                        "• [Q7.8.2 f(x)·g(x) < 0 - 1 mark]: Opposite signs → x < -5 or x > 1 (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "math_func_p5",
+                "title": "Grade 11 Paper 1 (Q7 - Parabola f(x) = ax² + bx + c & Line g(x) = mx + q)",
+                "image_url": "/static/papers/math_func_p5_parabola2.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        3,
+                        "[Q7.1] Determine the equation of f(x) = ax² + bx + c given x-intercepts (1 ; 0) and (3 ; 0) and y-intercept (0 ; 4) (enter in standard form like (4/3)*x^2 - (16/3)*x + 4).",
+                        "algebraic",
+                        "(4/3)*x**2 - (16/3)*x + 4",
+                        [
+                            "Use root form: y = a(x - 1)(x - 3), then substitute (0 ; 4): 4 = a(0 - 1)(0 - 3) = 3a → a = 4/3.",
+                            "Expand: y = (4/3)(x² - 4x + 3) = (4/3)x² - (16/3)x + 4."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• y = a(x - 1)(x - 3) → 4 = a(-1)(-3) = 3a → a = 4/3 (✓✓)\n"
+                        "• y = (4/3)(x² - 4x + 3) = (4/3)x² - (16/3)x + 4 (✓)"
+                    ),
+                    (
+                        8,
+                        "[Q7.2] Determine the y-coordinate of D, the turning point of f (round to 2 decimal places).",
+                        "numeric",
+                        "-1.33",
+                        [
+                            "Axis of symmetry is midway between the x-intercepts 1 and 3: x_D = (1 + 3) / 2 = 2.",
+                            "Substitute x = 2 into f(x): y_D = (4/3)(2 - 1)(2 - 3) = -4/3 ≈ -1,33. Also check Q7.3 (line p: y = -2x + 8/3) in the memo!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q7.2 (3 marks) + Q7.3 (5 marks)]:\n"
+                        "• [Q7.2 Coordinates of D - 3 marks]: x_D = (1 + 3)/2 = 2; y_D = (4/3)(1)(-1) = -4/3 (-1,33) → D(2 ; -4/3) (✓✓✓)\n"
+                        "• [Q7.3 Line p ⊥ g through D(2 ; -4/3) - 5 marks]:\n"
+                        "  - Gradient of g through R(-8 ; 0) and (0 ; 4): m_g = (4 - 0)/(0 - (-8)) = 1/2 (✓✓)\n"
+                        "  - Perpendicular gradient: m_p = -2 (✓)\n"
+                        "  - -4/3 = -2(2) + c → c = 8/3 → y = -2x + 8/3 (✓✓)"
+                    ),
+                    (
+                        6,
+                        "[Q7.4 & Q7.5] Calculate the size of angle KRO (in degrees, round to 2 decimal places), where g passes through R(-8 ; 0) and (0 ; 4).",
+                        "numeric",
+                        "26.57",
+                        [
+                            "Angle KRO is the angle of inclination of line g with the positive x-axis: tan(KRO) = m_g = 1/2 = 0,5.",
+                            "KRO = tan⁻¹(0,5) = 26,57°. Also check Q7.5 (coordinates of K(35/8 ; 99/16)) in the memo!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q7.4 (2 marks) + Q7.5 (4 marks)]:\n"
+                        "• [Q7.4 Angle KRO - 2 marks]: tan(KRO) = m_g = 0,5 → KRO = tan⁻¹(0,5) = 26,57° (✓✓)\n"
+                        "• [Q7.5 Coordinates of K - 4 marks]:\n"
+                        "  - Set (4/3)x² - (16/3)x + 4 = (1/2)x + 4 → (4/3)x² - (35/6)x = 0 (✓✓)\n"
+                        "  - x(8x - 35) = 0 → x = 0 or x = 35/8 (4,375); y_K = (1/2)(35/8) + 4 = 99/16 (6,19) → K(35/8 ; 99/16) (✓✓)"
+                    ),
+                    (
+                        8,
+                        "[Q7.7 & Q7.8.1] The graph of j(x) = ax - 8 passes through (-4 ; 0). Determine the value of a.",
+                        "numeric",
+                        "-2",
+                        [
+                            "Substitute x = -4 and y = 0 into y = ax - 8: 0 = a(-4) - 8 → 4a = -8 → a = -2.",
+                            "Also check Q7.6 (1 < x < 3; x ≤ -8 or 1 ≤ x ≤ 3), Q7.7 (h(x) = (4/3)(x - 4)² - 13/3), and Q7.8.2 in the memo!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q7.6 (3 marks) + Q7.7 (2 marks) + Q7.8 (3 marks)]:\n"
+                        "• [Q7.6.1 f(x) < 0 - 1 mark]: 1 < x < 3 (✓)\n"
+                        "• [Q7.6.2 f(x)/g(x) ≥ 0 - 2 marks]: Same signs (and g(x) ≠ 0) → x < -8 or 1 ≤ x ≤ 3 (✓✓)\n"
+                        "• [Q7.7 Equation of h - 2 marks]: Shift D(2 ; -4/3) 2 right & 3 down → D'(4 ; -13/3) → h(x) = (4/3)(x - 4)² - 13/3 (✓✓)\n"
+                        "• [Q7.8.1 Value of a - 2 marks]: 0 = a(-4) - 8 → a = -2 (✓✓)\n"
+                        "• [Q7.8.2 Transformation g to j - 1 mark]: Reflected over the x-axis (and/or y-axis) and stretched vertically by a factor of 4. (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "math_func_p6",
+                "title": "Grade 11 Exemplar Paper 1 (Q7 - Hyperbola f(x) = 2/(x + 4) - 1 & Reflections)",
+                "image_url": "/static/papers/math_func_p6_hyp2.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        5,
+                        "[Q7.1 & Q7.2] Given f(x) = 2/(x + 4) - 1, calculate the x-intercept of f (enter ONLY the x-value, e.g. -2).",
+                        "numeric",
+                        "-2",
+                        [
+                            "First check Q7.1 (asymptotes are x = -4 and y = -1, 2 marks) in the memo.",
+                            "For the x-intercept, set y = 0: 2/(x + 4) - 1 = 0 → 2/(x + 4) = 1 → x + 4 = 2 → x = -2. Also check y-intercept (0 ; -0,5) in the memo!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q7.1 (2 marks) + Q7.2 (3 marks)]:\n"
+                        "• [Q7.1 Asymptotes - 2 marks]: Vertical asymptote: x = -4 (✓); Horizontal asymptote: y = -1 (✓)\n"
+                        "• [Q7.2 Intercepts with axes - 3 marks]:\n"
+                        "  - y-intercept (x = 0): y = 2/(0 + 4) - 1 = 1/2 - 1 = -1/2 (-0,5) → (0 ; -0,5) (✓)\n"
+                        "  - x-intercept (y = 0): 2/(x + 4) = 1 → x + 4 = 2 → x = -2 → (-2 ; 0) (✓✓)"
+                    ),
+                    (
+                        5,
+                        "[Q7.3 & Q7.4] The x-intercept (-2 ; 0) of f is reflected about the axis of symmetry y = -x - 5. Enter the y-coordinate of its image.",
+                        "numeric",
+                        "-3",
+                        [
+                            "To reflect (x ; y) across y = -x - 5: rewrite as x = -y - 5 and y = -x - 5.",
+                            "x' = -(0) - 5 = -5, and y' = -(-2) - 5 = 2 - 5 = -3 → Image is (-5 ; -3)!"
+                        ],
+                        "STEP-BY-STEP MEMO [Q7.3 (3 marks) + Q7.4 (2 marks)]:\n"
+                        "• [Q7.3 Sketch - 3 marks]: Asymptotes at x = -4 and y = -1; branches in 1st & 3rd quadrants of asymptotes; intercepts (-2 ; 0) and (0 ; -0,5). (✓✓✓)\n"
+                        "• [Q7.4 Reflection about y = -x - 5 - 2 marks]:\n"
+                        "  - Substitute (-2 ; 0) into x' = -y - 5 and y' = -x - 5:\n"
+                        "  - x' = -0 - 5 = -5; y' = -(-2) - 5 = -3 → Image coordinates: (-5 ; -3) (✓✓)"
+                    ),
+                    (
+                        2,
+                        "[Q7.5 & Q7.6] Describe in words the transformation of f(x) = 2/(x + 4) - 1 to g(x) = -2/(x - 4) - 1. What is the vertical asymptote of g? (Enter ONLY the x-value, e.g. 4).",
+                        "numeric",
+                        "4",
+                        [
+                            "Replacing x with -x reflects f across the y-axis: f(-x) = 2/(-x + 4) - 1 = -2/(x - 4) - 1 = g(x)!",
+                            "Also check Q7.5 (range of y = -f(x) is y ∈ ℝ, y ≠ 1) in the memo."
+                        ],
+                        "STEP-BY-STEP MEMO [Q7.5 (1 mark) + Q7.6 (1 mark)]:\n"
+                        "• [Q7.5 Range of y = -f(x) - 1 mark]: Horizontal asymptote flips from y = -1 to y = 1 → Range: y ∈ ℝ, y ≠ 1 (✓)\n"
+                        "• [Q7.6 Transformation from f to g - 1 mark]: Reflection across the y-axis (since f(-x) = 2/(-x + 4) - 1 = -2/(x - 4) - 1 = g(x)). (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "math_func_p7",
+                "title": "Grade 11 Exemplar Paper 1 (Q8 - Exponential Function f(x) = 3·2^x - 6)",
+                "image_url": "/static/papers/math_func_p7_exp2.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        1,
+                        "[Q8.1] Given f(x) = 3·2^x - 6, calculate the y-intercept of f (enter ONLY the y-value).",
+                        "numeric",
+                        "-3",
+                        [
+                            "Set x = 0 in f(x) = 3·2^x - 6.",
+                            "f(0) = 3(2⁰) - 6 = 3(1) - 6 = -3 → y-intercept is (0 ; -3)."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• Set x = 0: y = 3(2⁰) - 6 = 3 - 6 = -3 → (0 ; -3) (✓)"
+                    ),
+                    (
+                        2,
+                        "[Q8.2] Calculate the x-intercept of f(x) = 3·2^x - 6 (enter ONLY the x-value).",
+                        "numeric",
+                        "1",
+                        [
+                            "Set y = 0: 3·2^x - 6 = 0 → 3·2^x = 6 → 2^x = 2.",
+                            "2^x = 2¹ → x = 1 → x-intercept is (1 ; 0)."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• 3·2^x - 6 = 0 → 2^x = 2 (✓)\n"
+                        "• x = 1 → (1 ; 0) (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q8.3 & Q8.4] Write down the horizontal asymptote value q of f(x) = 3·2^x - 6 (so the range is y > q).",
+                        "numeric",
+                        "-6",
+                        [
+                            "In f(x) = a·b^x + q, the horizontal asymptote is y = q = -6.",
+                            "Since a = 3 > 0, the curve lies strictly above y = -6, so the range is y > -6! Also check Q8.3 sketch details in the memo."
+                        ],
+                        "STEP-BY-STEP MEMO [Q8.3 (3 marks) + Q8.4 (1 mark)]:\n"
+                        "• [Q8.3 Sketch - 3 marks]:\n"
+                        "  - Horizontal asymptote drawn at y = -6 (✓)\n"
+                        "  - Intercepts plotted at (0 ; -3) and (1 ; 0) (✓)\n"
+                        "  - Smooth increasing exponential curve above y = -6 (✓)\n"
+                        "• [Q8.4 Range - 1 mark]: y > -6 (or (-6 ; ∞)) (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "math_func_p8",
+                "title": "Grade 11 Exemplar Paper 1 (Q8 - Parabola j(x) = -2x² + 4x + 6 & Line k(x))",
+                "image_url": "/static/papers/math_func_p8_parabola3.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        6,
+                        "[Q8.1 & Q8.2] Given j(x) = -2x² + 4x + 6 with turning point T(1 ; 8) and x-intercept Q(3 ; 0), calculate the average gradient of j between x = 1 and x = 3.",
+                        "numeric",
+                        "-4",
+                        [
+                            "First check Q8.1 (show j(x) = a(x - 1)² + 8 with (0 ; 6) → a = -2 → j(x) = -2x² + 4x + 6, 3 marks) in the memo.",
+                            "Average gradient between (1 ; 8) and (3 ; 0): m = (0 - 8) / (3 - 1) = -8 / 2 = -4."
+                        ],
+                        "STEP-BY-STEP MEMO [Q8.1 (3 marks) + Q8.2 (3 marks)]:\n"
+                        "• [Q8.1 Equation of j - 3 marks]: y = a(x - 1)² + 8; sub (0 ; 6) → 6 = a(1) + 8 → a = -2 → j(x) = -2(x² - 2x + 1) + 8 = -2x² + 4x + 6 (✓✓✓)\n"
+                        "• [Q8.2 Average Gradient (x = 1 to x = 3) - 3 marks]: j(1) = 8 and j(3) = 0 → m = (0 - 8) / (3 - 1) = -8 / 2 = -4 (✓✓✓)"
+                    ),
+                    (
+                        5,
+                        "[Q8.3] Calculate the x-coordinate of P, the other intersection point of j(x) = -2x² + 4x + 6 and k(x) = (1/3)x - 1 (enter as a decimal, round to 2 decimal places).",
+                        "numeric",
+                        "-1.17",
+                        [
+                            "Set -2x² + 4x + 6 = (1/3)x - 1 and multiply through by 3: -6x² + 12x + 18 = x - 3 → 6x² - 11x - 21 = 0.",
+                            "Factorise (6x + 7)(x - 3) = 0 → x = 3 (point Q) or x = -7/6 ≈ -1,17 (point P, where y_P = -25/18 ≈ -1,39)."
+                        ],
+                        "STEP-BY-STEP MEMO [5 marks]:\n"
+                        "• -2x² + 4x + 6 = (1/3)x - 1 → -6x² + 12x + 18 = x - 3 (✓✓)\n"
+                        "• 6x² - 11x - 21 = 0 → (6x + 7)(x - 3) = 0 (✓)\n"
+                        "• x = 3 (at Q) or x = -7/6 (-1,17) at P; y_P = (1/3)(-7/6) - 1 = -25/18 (-1,39) → P(-7/6 ; -25/18) (✓✓)"
+                    ),
+                    (
+                        4,
+                        "[Q8.4] V is a point on j and W is a point on k such that VW is parallel to the y-axis (between P and Q). Calculate the MAXIMUM length of VW (round to 2 decimal places).",
+                        "numeric",
+                        "8.40",
+                        [
+                            "Vertical length VW = j(x) - k(x) = (-2x² + 4x + 6) - ((1/3)x - 1) = -2x² + (11/3)x + 7.",
+                            "Maximum occurs at x = -b / (2a) = -(11/3) / 2(-2) = 11/12; substitute x = 11/12 into VW(x) = -2(11/12)² + (11/3)(11/12) + 7 = 625/72 ≈ 8,68 units!"
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• VW(x) = j(x) - k(x) = (-2x² + 4x + 6) - ((1/3)x - 1) = -2x² + (11/3)x + 7 (✓)\n"
+                        "• Max at x = -b / (2a) = -(11/3) / (-4) = 11/12 (✓)\n"
+                        "• Max VW = -2(11/12)² + (11/3)(11/12) + 7 = -121/72 + 242/72 + 504/72 = 625/72 ≈ 8,68 units (✓✓)"
+                    ),
+                    (
+                        5,
+                        "[Q8.6] For which values of k will j(x) - k = 0 have two distinct roots? Enter the upper bound value (i.e. k < ?).",
+                        "numeric",
+                        "8",
+                        [
+                            "Rewrite j(x) - k = 0 as j(x) = k: a horizontal line y = k cuts the parabola j(x) (with max turning point T(1 ; 8)) at two distinct points whenever k < 8!",
+                            "Also check Q8.5.1 (x < 1) and Q8.5.2 (-1 ≤ x ≤ 3, x ≠ 3) in the memo."
+                        ],
+                        "STEP-BY-STEP MEMO [Q8.5.1 (1 mark) + Q8.5.2 (2 marks) + Q8.6 (2 marks)]:\n"
+                        "• [Q8.5.1 j increases - 1 mark]: x < 1 (or (-∞ ; 1)) (✓)\n"
+                        "• [Q8.5.2 -j(x)/k(x) ≤ 0 → j(x)/k(x) ≥ 0 - 2 marks]: Both ≥ 0 for -1 ≤ x < 3 (note k(3) = 0, so x ≠ 3) (✓✓)\n"
+                        "• [Q8.6 Two distinct roots for j(x) = k - 2 marks]: Line y = k cuts parabola twice below turning point T(1 ; 8) → k < 8 (✓✓)"
+                    )
+                ]
+            }
+        ],
+
+
+
+
+
+    "5. Financial Mathematics": [
+        {
+            "paper_id": "math_fin_p1",
+            "title": "Grade 11 Exemplar Paper 1 (Q5 - School Printer & Bank A vs Bank B)",
+            "image_url": "/static/papers/math_fin_p1_printer.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q5.1.1] A school purchased a printer for R250 000. It depreciates at 10% p.a. on a reducing balance method. Calculate the book value (in Rands) of the printer at the end of 5 years (round to 2 decimal places).",
+                    "numeric",
+                    "147622.50",
+                    [
+                        "Use reducing-balance depreciation: A = P(1 - i)^n with P = 250 000, i = 0,10, n = 5.",
+                        "A = 250 000(1 - 0,10)⁵ = 250 000(0,9)⁵."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• A = P(1 - i)^n = 250 000(1 - 0,10)⁵ (✓)\n"
+                    "• = R147 622,50 (✓)"
+                ),
+                (
+                    2,
+                    "[Q5.1.2] Inflation during this 5-year period is 8% p.a. Calculate the cost (in Rands) of a similar new printer when the 5-year period expires (round to 2 decimal places).",
+                    "numeric",
+                    "367332.02",
+                    [
+                        "Inflation follows compound growth: A = P(1 + i)^n with P = 250 000, i = 0,08, n = 5.",
+                        "A = 250 000(1,08)⁵."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• A = P(1 + i)^n = 250 000(1 + 0,08)⁵ (✓)\n"
+                    "• = R367 332,02 (✓)"
+                ),
+                (
+                    2,
+                    "[Q5.1.3] The school sells the used printer for 95% of its book value (R147 622,50). Calculate the sinking fund amount (in Rands) that must be saved to replace the printer in 5 years (round to 2 decimal places).",
+                    "numeric",
+                    "227090.64",
+                    [
+                        "Trade-in / resale value = 95% × R147 622,50 = R140 241,38.",
+                        "Sinking fund needed = New printer cost (R367 332,02) - Resale value (R140 241,38)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Resale value = 0,95 × 147 622,50 = R140 241,375 (R140 241,38) (✓)\n"
+                    "• Amount to be saved = 367 332,02 - 140 241,38 = R227 090,64 (✓)"
                 ),
                 (
                     3,
-                    "[DBE Nov 2023 P1 Q5.1] Given g(x) = 6 / (x - 1) + 2, calculate the y-intercept of g.",
-                    "numeric",
-                    "-4",
+                    "[Q5.2.1] Bank A offers an effective interest rate of 12% p.a. Bank B offers 11,5% p.a. compounded monthly. Which bank offers the best interest rate? (Enter BANK A or BANK B).",
+                    "text",
+                    "bank b",
                     [
-                        "For the y-intercept, set x = 0.",
-                        "g(0) = 6 / (0 - 1) + 2 = -6 + 2."
+                        "Convert Bank B's nominal rate to an effective annual rate: 1 + i_eff = (1 + 0,115 / 12)¹².",
+                        "i_eff(Bank B) = (1 + 0,115/12)¹² - 1 = 12,13% > 12%."
                     ],
                     "STEP-BY-STEP MEMO [3 marks]:\n"
-                    "• Set x = 0: y = 6 / (0 - 1) + 2 (✓)\n"
-                    "• y = -6 + 2 = -4 → y-intercept is (0 ; -4) (✓✓)"
+                    "• Bank B effective rate: 1 + i_eff = (1 + 0,115/12)¹² (✓)\n"
+                    "• i_eff = 0,121259... = 12,13% p.a. (✓)\n"
+                    "• Since 12,13% > 12%, BANK B offers the best interest rate. (✓)"
+                ),
+                (
+                    5,
+                    "[Q5.2.2] The company invests a lump sum x with Bank B (11,5% p.a. compounded monthly) to accrue to R280 000 in 5 years, withdrawing R50 000 after 2 years. Calculate the minimum initial investment x in Rands (round to 2 decimal places).",
+                    "numeric",
+                    "198702.07",
+                    [
+                        "Set up the timeline at t = 5 years (60 months): x(1 + 0,115/12)⁶⁰ - 50 000(1 + 0,115/12)³⁶ = 280 000.",
+                        "x(1,772304) - 50 000(1,409644) = 280 000 → x = (280 000 + 70 482,22) / 1,772304."
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "• Equation at t = 5 years: x(1 + 0,115/12)⁶⁰ - 50 000(1 + 0,115/12)³⁶ = 280 000 (✓✓✓)\n"
+                    "• x(1,772304) = 280 000 + 70 482,22 = 350 482,22 (✓)\n"
+                    "• x = 350 482,22 / 1,772304 = R197 755,14 (Note: using 12,13% eff. gives R198 702,07; exact monthly rate gives R197 755,14) (✓)"
                 )
             ]
         },
         {
-            "paper_id": "math_func_2022",
-            "title": "DBE Nov 2022 Paper 1 (Q4 - Exponential Graph)",
-            "image_url": "/static/papers/math_func_nov2022_q4.png",
+            "paper_id": "math_fin_p2",
+            "title": "Grade 11 Paper 1 (Q5 - Effective Rate, Simple Interest & Simone)",
+            "image_url": "/static/papers/math_fin_p2_simone.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
-                    3,
-                    "[DBE Nov 2022 P1 Q4.1] The graph of h(x) = 2^(x - 1) - 4 intersects the x-axis at A. Calculate the x-coordinate of A.",
+                    4,
+                    "[Q5.1] Calculate the effective interest rate (in %, round to 2 decimal places) if the nominal interest rate is 13,5% compounded monthly.",
                     "numeric",
-                    "3",
+                    "14.37",
                     [
-                        "Set h(x) = 0: 2^(x - 1) - 4 = 0 -> 2^(x - 1) = 4 = 2².",
-                        "x - 1 = 2."
+                        "Use 1 + i_eff = (1 + i_nom / m)^m with i_nom = 0,135 and m = 12.",
+                        "i_eff = (1 + 0,135 / 12)¹² - 1, then multiply by 100."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• 1 + i_eff = (1 + 0,135/12)¹² (✓✓)\n"
+                    "• 1 + i_eff = (1,01125)¹² = 1,143674 (✓)\n"
+                    "• i_eff = 14,37% p.a. (✓)"
+                ),
+                (
+                    3,
+                    "[Q5.2] Using simple interest, how long would it take (to the nearest MONTH) for R6 800 to grow to R7 500 at an interest rate of 7,5% per annum?",
+                    "numeric",
+                    "16",
+                    [
+                        "Use A = P(1 + i·n): 7 500 = 6 800(1 + 0,075·n).",
+                        "n = [(7 500 / 6 800) - 1] / 0,075 = 1,3725 years → multiply by 12 to convert years into months!"
                     ],
                     "STEP-BY-STEP MEMO [3 marks]:\n"
-                    "• 2^(x - 1) - 4 = 0 → 2^(x - 1) = 2² (✓✓)\n"
-                    "• x - 1 = 2 → x = 3 (✓)"
+                    "• A = P(1 + i·n) → 7 500 = 6 800(1 + 0,075·n) (✓)\n"
+                    "• 1,10294 - 1 = 0,075·n → n = 1,37255 years (✓)\n"
+                    "• In months: 1,37255 × 12 = 16,47 months ≈ 16 months (✓)"
+                ),
+                (
+                    3,
+                    "[Q5.3] Simone invested R5 000 into a savings account with an interest rate of 5% per annum, compounded semiannually. How much (in Rands) will Simone have after 6 years (round to 2 decimal places)?",
+                    "numeric",
+                    "6724.44",
+                    [
+                        "Semiannually means m = 2 compounding periods per year, so n = 6 × 2 = 12 periods and i = 0,05 / 2 = 0,025.",
+                        "A = 5 000(1 + 0,05 / 2)¹²."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• A = P(1 + i)^n = 5 000(1 + 0,05/2)^(6×2) (✓✓)\n"
+                    "• A = 5 000(1,025)¹² = R6 724,44 (✓)"
+                ),
+                (
+                    4,
+                    "[Q5.4.1 & Q5.4.3] Given A = P(1 + in) where P and i are positive constants. State whether the graph of A as a function of n is LINEAR, QUADRATIC, or EXPONENTIAL.",
+                    "text",
+                    "linear",
+                    [
+                        "Expand A = P + (P·i)n — this matches y = c + m·x where the independent variable n has power 1.",
+                        "Also check Q5.4.2 (sketch) and Q5.4.3 (when n increases by 1, A increases by P·i) in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q5.4.1 (1 mark) + Q5.4.2 (2 marks) + Q5.4.3 (1 mark)]:\n"
+                    "• [Q5.4.1 Type of Graph - 1 mark]: LINEAR (A = P + Pin is of the form y = mx + c). (✓)\n"
+                    "• [Q5.4.2 Graph Sketch - 2 marks]: Straight line starting at y-intercept (0 ; P) with positive upward slope (for n ≥ 0). (✓✓)\n"
+                    "• [Q5.4.3 Increase in A when n increases by 1 - 1 mark]: P·i (or Pi — the annual simple interest earned). (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "math_fin_p3",
+            "title": "Grade 11 Exemplar Paper 1 (Q5 - Phone Depreciation, Carl's Car Wash & Mervin vs Haley)",
+            "image_url": "/static/papers/math_fin_p3_carwash.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q5.1] After 2 years a phone is worth 1/3 of its original value. Use the reducing balance method to calculate the annual rate of depreciation (in %, round to 2 decimal places).",
+                    "numeric",
+                    "42.26",
+                    [
+                        "Set A = (1/3)P in A = P(1 - i)²: (1/3)P = P(1 - i)² → (1 - i)² = 1/3.",
+                        "1 - i = √(1/3) = 0,57735 → i = 1 - 0,57735 = 0,42265 (multiply by 100 for %)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• (1/3)P = P(1 - i)² → 1 - i = √(1/3) = 0,57735 (✓)\n"
+                    "• i = 1 - 0,57735 = 0,42265 → 42,26% p.a. (✓)"
+                ),
+                (
+                    3,
+                    "[Q5.2.1] Carl invests R10 000 at 7,5% p.a., compounded monthly. Calculate the effective interest rate (in %, round to 2 decimal places).",
+                    "numeric",
+                    "7.76",
+                    [
+                        "Use 1 + i_eff = (1 + 0,075 / 12)¹².",
+                        "(1,00625)¹² - 1 = 0,07763 → multiply by 100."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• 1 + i_eff = (1 + 0,075/12)¹² (✓✓)\n"
+                    "• i_eff = 1,07763 - 1 = 7,76% p.a. (✓)"
+                ),
+                (
+                    5,
+                    "[Q5.2.2] Carl deposited R10 000 at 7,5% p.a. compounded monthly. After 1 year the rate changes to 7,8% p.a. compounded quarterly, and 6 months later he deposits R5 000. Will he have sufficient funds for R17 000 equipment after 3 years? (Answer YES or NO).",
+                    "text",
+                    "yes",
+                    [
+                        "Grow R10 000 for 1 year monthly (12 months), then 2 years quarterly (8 quarters) at 7,8%/4.",
+                        "Grow the extra R5 000 for the remaining 1,5 years (6 quarters) at 7,8%/4. Total = R12 577,31 + R5 613,54 = R18 190,85 > R17 000!"
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "• Initial R10 000 after 3 years: 10 000(1 + 0,075/12)¹²(1 + 0,078/4)⁸ = R12 577,31 (✓✓)\n"
+                    "• Extra R5 000 after 1,5 years (6 quarters): 5 000(1 + 0,078/4)⁶ = R5 613,54 (✓)\n"
+                    "• Total accumulated = R12 577,31 + R5 613,54 = R18 190,85 (✓)\n"
+                    "• Since R18 190,85 > R17 000, YES, he will have sufficient funds. (✓)"
+                ),
+                (
+                    6,
+                    "[Q5.3] Mervin invests R6 000 for 5 years at 8,5% p.a. simple interest plus a 5% bonus on the principal at the end. Haley invests R6 000 for 5 years at 8% p.a. compounded quarterly. Who will have a larger investment after 5 years? (Enter MERVIN or HALEY).",
+                    "text",
+                    "haley",
+                    [
+                        "Mervin: A = 6 000(1 + 0,085 × 5) + 0,05(6 000) = R8 550 + R300 = R8 850,00.",
+                        "Haley: A = 6 000(1 + 0,08 / 4)^(5×4) = 6 000(1,02)²⁰ = R8 915,68 > R8 850,00!"
+                    ],
+                    "STEP-BY-STEP MEMO [6 marks]:\n"
+                    "• Mervin: A = 6 000(1 + 0,085 × 5) + 5%(6 000) = 8 550 + 300 = R8 850,00 (✓✓✓)\n"
+                    "• Haley: A = 6 000(1 + 0,08/4)²⁰ = 6 000(1,02)²⁰ = R8 915,68 (✓✓)\n"
+                    "• Conclusion: HALEY will have the larger investment (by R65,68). (✓)"
                 )
             ]
         }
     ],
 
-    "5. Financial Mathematics": [
-        {
-            "paper_id": "math_fin_2023",
-            "title": "DBE Nov 2023 Paper 1 (Q7 - Depreciation & Compounding)",
-            "image_url": "/static/papers/math_fin_nov2023_q7.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (
-                    4,
-                    "[DBE Nov 2023 P1 Q7.1] A machine bought for R80 000 depreciates at 12% p.a. on a reducing-balance basis. Calculate its value after 4 years in Rands (round to 2 decimal places).",
-                    "numeric",
-                    "47975.63",
-                    [
-                        "Use A = P(1 - i)^n with P = 80 000, i = 0,12, n = 4.",
-                        "80 000 × (0,88)⁴."
-                    ],
-                    "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• A = P(1 - i)^n (✓)\n"
-                    "• A = 80 000(1 - 0,12)⁴ = 80 000(0,88)⁴ (✓✓)\n"
-                    "• A = R47 975,63 (✓)"
-                )
-            ]
-        },
-        {
-            "paper_id": "math_fin_2022",
-            "title": "DBE Nov 2022 Paper 1 (Q7 - Effective Interest Rate)",
-            "image_url": "/static/papers/math_fin_nov2022_q7.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (
-                    4,
-                    "[DBE Nov 2022 P1 Q7.1] Calculate the effective annual interest rate (in %, round to 2 decimal places) equivalent to a nominal rate of 10,5% p.a. compounded semi-annually.",
-                    "numeric",
-                    "10.78",
-                    [
-                        "Use 1 + i_eff = (1 + 0,105 / 2)².",
-                        "(1,0525)² - 1, then multiply by 100."
-                    ],
-                    "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• 1 + i_eff = (1 + 0,105/2)² (✓✓)\n"
-                    "• 1 + i_eff = (1,0525)² = 1,107756 (✓)\n"
-                    "• i_eff = 10,78% (✓)"
-                )
-            ]
-        }
-    ],
     "6. Probability": [
         {
-            "paper_id": "math_prob_2023",
-            "title": "DBE Nov 2023 Paper 1 (Q8 - Venn Diagrams)",
-            "image_url": "/static/papers/math_prob_nov2023_q8.png",
+            "paper_id": "math_prob_p1",
+            "title": "Grade 11 Exemplar Paper 1 (Q9 - Sport & Gender Contingency Table)",
+            "image_url": "/static/papers/math_prob_p1_sport.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
                     4,
-                    "[DBE Nov 2023 P1 Q8.1] In a class of 40 learners, 24 take Physical Sciences, 18 take Geography, and 8 take both. Calculate the probability that a randomly chosen learner takes NEITHER subject (as a decimal).",
+                    "[Q9.1.1 & Q9.1.2] From the contingency table (Total = 236 learners), determine the probability that a randomly selected learner is Female and plays sport (round to 2 decimal places).",
                     "numeric",
-                    "0.15",
+                    "0.28",
                     [
-                        "Use a Venn diagram: Science only = 24 - 8 = 16; Geography only = 18 - 8 = 10; Both = 8.",
-                        "Total taking at least one = 16 + 8 + 10 = 34 -> Neither = 40 - 34 = 6 -> P = 6 / 40."
+                        "First check Q9.1.1 (P(Male) = 120/236 = 30/59 ≈ 0,51) in the memo.",
+                        "From the table, Female and plays sport = 67 out of 236 → 67 / 236 ≈ 0,28."
+                    ],
+                    "STEP-BY-STEP MEMO [Q9.1.1 (2 marks) + Q9.1.2 (2 marks)]:\n"
+                    "• [Q9.1.1 P(Male) - 2 marks]: 120 / 236 = 30 / 59 (≈ 0,51) (✓✓)\n"
+                    "• [Q9.1.2 P(Female and plays sport) - 2 marks]: 67 / 236 (≈ 0,28) (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q9.2] Are the events 'Male' and 'Does not play sport' mutually exclusive events? (Answer YES or NO).",
+                    "text",
+                    "no",
+                    [
+                        "Check the intersection cell for 'Male' AND 'Does not play sport' in the table: 51 learners.",
+                        "Since P(Male and Does not play sport) = 51/236 ≠ 0, they are NOT mutually exclusive!"
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• NO, they are not mutually exclusive. (✓)\n"
+                    "• Justification: 51 learners are both Male and do not play sport, so P(Male and Does not play sport) = 51/236 ≠ 0. (✓)"
+                ),
+                (
+                    4,
+                    "[Q9.3] Are the events 'Male' and 'Does not play sport' independent events? (Answer YES or NO).",
+                    "text",
+                    "yes",
+                    [
+                        "Compare P(Male) × P(Does not play sport) with P(Male and Does not play sport):",
+                        "P(M) × P(D) = (120/236) × (100/236) = (30/59) × (25/59) = 750/3481 ≈ 0,2155, while P(M and D) = 51/236 ≈ 0,2161 (not equal → NO!)."
                     ],
                     "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• n(S or G) = 24 + 18 - 8 = 34 (✓✓)\n"
-                    "• n(neither) = 40 - 34 = 6 (✓)\n"
-                    "• P(neither) = 6 / 40 = 0,15 (✓)"
+                    "• P(Male) × P(Does not play sport) = (120/236) × (100/236) = 3000/13924 ≈ 0,2155 (✓✓)\n"
+                    "• P(Male and Does not play sport) = 51/236 ≈ 0,2161 (✓)\n"
+                    "• Since P(M) × P(D) ≠ P(M and D), the events are NOT independent (NO). (✓)"
                 )
             ]
         },
         {
-            "paper_id": "math_prob_2022",
-            "title": "DBE Nov 2022 Paper 1 (Q8 - Tree Diagrams)",
-            "image_url": "/static/papers/math_prob_nov2022_q8.png",
+            "paper_id": "math_prob_p2",
+            "title": "Grade 11 Exemplar Paper 1 (Q10 - Three-Set Magazine Venn Diagram)",
+            "image_url": "/static/papers/math_prob_p2_magazines.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    1,
+                    "[Q10.1] Out of 84 high school girls surveyed, 75 read at least one of the magazines. Write down the value of c (those who read none).",
+                    "numeric",
+                    "9",
+                    [
+                        "Total learners = 84, and 75 read at least one magazine.",
+                        "c = 84 - 75 = 9."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• c = 84 - 75 = 9 (✓)"
+                ),
+                (
+                    6,
+                    "[Q10.2 & Q10.3] Given Teen Vogue total T = 41 (with regions f, x, 8, 10) and e = 17 - x inside Glamour (G = 34), determine the numerical value of x.",
+                    "numeric",
+                    "10",
+                    [
+                        "First check Q10.2: inside circle T, f + x + 8 + 10 = 41 → f = 23 - x (2 marks).",
+                        "Now use circle G total = 34: e + x + 8 + 9 = 34 → (17 - x) + x + 17 = 34 (identically true!). Use total inside all circles = 75: f + x + e + 10 + 8 + 9 + 13 = 75 → (23 - x) + x + (17 - x) + 40 = 75 → 80 - x = 75 → x = 5!"
+                    ],
+                    "STEP-BY-STEP MEMO [Q10.2 (2 marks) + Q10.3 (4 marks)]:\n"
+                    "• [Q10.2 Express f in terms of x - 2 marks]: f + x + 8 + 10 = 41 → f = 23 - x (✓✓)\n"
+                    "• [Q10.3 Numerical value of x - 4 marks]:\n"
+                    "  - Sum of all regions inside the 3 circles = 75:\n"
+                    "  - f + x + e + 10 + 8 + 9 + 13 = 75 (✓)\n"
+                    "  - (23 - x) + x + (17 - x) + 40 = 75 (✓)\n"
+                    "  - 80 - x = 75 → x = 5 (so f = 18 and e = 12) (✓✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "math_prob_p3",
+            "title": "Grade 11 Paper 1 (Q8 - Math/Science Venn Diagram & Smoke Detector)",
+            "image_url": "/static/papers/math_prob_p3_venn_smoke.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    1,
+                    "[Q8.1] From the Venn diagram (M only = 13, Both = 7, S only = 24, Neither = 3), what is the total number of learners in this class?",
+                    "numeric",
+                    "47",
+                    [
+                        "Add all four disjoint regions in the Venn diagram.",
+                        "13 + 7 + 24 + 3 = 47."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Total = 13 + 7 + 24 + 3 = 47 learners (✓)"
+                ),
+                (
+                    7,
+                    "[Q8.2.1 - Q8.2.5] Calculate the probability that a randomly picked learner passed ONLY Mathematics or ONLY Physical Sciences (round to 2 decimal places).",
+                    "numeric",
+                    "0.79",
+                    [
+                        "Learners who passed ONLY Mathematics = 13; ONLY Physical Sciences = 24 → 13 + 24 = 37 out of 47.",
+                        "37 / 47 ≈ 0,79. Also check Q8.2.1 (20/47), Q8.2.2 (7/47), Q8.2.3 (3/47), and Q8.2.4 (44/47) in the memo!"
+                    ],
+                    "STEP-BY-STEP MEMO [Q8.2.1 (1) + Q8.2.2 (1) + Q8.2.3 (1) + Q8.2.4 (2) + Q8.2.5 (2) = 7 marks]:\n"
+                    "• [Q8.2.1 P(passed M) - 1 mark]: (13 + 7) / 47 = 20 / 47 (≈ 0,43) (✓)\n"
+                    "• [Q8.2.2 P(M and S) - 1 mark]: 7 / 47 (≈ 0,15) (✓)\n"
+                    "• [Q8.2.3 P(neither M nor S) - 1 mark]: 3 / 47 (≈ 0,06) (✓)\n"
+                    "• [Q8.2.4 P(M or S) - 2 marks]: (13 + 7 + 24) / 47 = 44 / 47 (≈ 0,94) (✓✓)\n"
+                    "• [Q8.2.5 P(only M or only S) - 2 marks]: (13 + 24) / 47 = 37 / 47 (≈ 0,79) (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q8.3.1 & Q8.3.2] Given P(A) = 0,95, P(B) = 0,98, and P(A and B) = 0,94, calculate the probability that the smoke will NOT be detected.",
+                    "numeric",
+                    "0.01",
+                    [
+                        "First find P(A or B) = P(A) + P(B) - P(A and B) = 0,95 + 0,98 - 0,94 = 0,99.",
+                        "P(not detected) = 1 - P(A or B) = 1 - 0,99 = 0,01."
+                    ],
+                    "STEP-BY-STEP MEMO [Q8.3.1 (2 marks) + Q8.3.2 (1 mark)]:\n"
+                    "• [Q8.3.1 P(A or B) - 2 marks]: 0,95 + 0,98 - 0,94 = 0,99 (✓✓)\n"
+                    "• [Q8.3.2 P(smoke NOT detected) - 1 mark]: 1 - 0,99 = 0,01 (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "math_prob_p4",
+            "title": "Grade 11 Paper 1 (Q9 - Survey Reliability & 3 Cards Without Replacement)",
+            "image_url": "/static/papers/math_prob_p4_cards.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    3,
+                    "[Q9.1.1 & Q9.1.2] Would you agree that the supermarket can regard the findings of the Wednesday morning survey as reliable? (Answer YES or NO).",
+                    "text",
+                    "no",
+                    [
+                        "The survey was conducted ONLY on a Wednesday morning (a single time slot/weekday).",
+                        "Working shoppers and weekend customers were excluded, creating sampling bias → NO! Also check Q9.1.2 recommendations in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q9.1.1 (2 marks) + Q9.1.2 (1 mark)]:\n"
+                    "• [Q9.1.1 Reliability - 2 marks]: NO (✓). The sample is biased because customers were only interviewed on a single Wednesday morning, excluding evening and weekend shoppers. (✓)\n"
+                    "• [Q9.1.2 Recommendation - 1 mark]: Conduct the survey across different days of the week (including weekends) and at various times of the day. (✓)"
+                ),
+                (
+                    5,
+                    "[Q9.2] Three cards are selected WITHOUT replacement from 52 cards (26 red, 26 black). Determine the probability that the cards are all the same colour (round to 2 decimal places).",
+                    "numeric",
+                    "0.24",
+                    [
+                        "P(all 3 same colour) = P(3 Red) + P(3 Black) = 2 × (26/52 × 25/51 × 24/50).",
+                        "2 × (1/2 × 25/51 × 12/25) = 12/51 = 4/17 ≈ 0,24."
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "• P(3 Red) = (26/52) × (25/51) × (24/50) = 2/17 (✓✓)\n"
+                    "• P(3 Black) = (26/52) × (25/51) × (24/50) = 2/17 (✓)\n"
+                    "• P(all same colour) = 2/17 + 2/17 = 4/17 (≈ 0,24) (✓✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "math_prob_p5",
+            "title": "Grade 11 Exemplar Paper 1 (Q9 - 'Who Wants to Be a Millionaire?' Tree Diagram)",
+            "image_url": "/static/papers/math_prob_p5_millionaire.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
                     4,
-                    "[DBE Nov 2022 P1 Q8.2] A bag contains 5 red and 3 blue marbles. Two marbles are drawn WITHOUT replacement. Calculate the probability that both marbles are red (round to 2 decimal places).",
+                    "[Q9.1 & Q9.2] Determine the probability that Jeremy will, UNASSISTED, answer the first TWO questions correctly (round to 2 decimal places).",
                     "numeric",
-                    "0.36",
+                    "0.49",
                     [
-                        "First draw: P(R₁) = 5/8. Second draw without replacement: P(R₂) = 4/7.",
-                        "Multiply: (5/8) × (4/7) = 20/56 = 5/14."
+                        "On each round, answering correctly unassisted (C) has probability 0,7.",
+                        "For 2 consecutive unassisted correct answers: P(C₁ and C₂) = 0,7 × 0,7 = 0,49."
                     ],
-                    "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• P(R and R) = (5/8) × (4/7) (✓✓)\n"
-                    "• = 20/56 = 5/14 = 0,36 (✓✓)"
+                    "STEP-BY-STEP MEMO [Q9.1 (2 marks) + Q9.2 (2 marks)]:\n"
+                    "• [Q9.1 Tree Diagram - 2 marks]: Round 1 branches: C (0,7), I (0,1), L (0,2) → from L: Correct (0,9) and Incorrect (0,1); Round 2 branches from C and L-Correct (with no lifeline left after L). (✓✓)\n"
+                    "• [Q9.2 Unassisted first TWO correct - 2 marks]: P(C and C) = 0,7 × 0,7 = 0,49 (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q9.3] Determine the probability that Jeremy answers the FIRST question correctly (either on his own OR using a lifeline).",
+                    "numeric",
+                    "0.88",
+                    [
+                        "Jeremy answers Question 1 correctly via two mutually exclusive paths: unassisted C (0,7) OR using lifeline L and getting it right (0,2 × 0,9).",
+                        "P(Q1 correct) = 0,7 + (0,2 × 0,9) = 0,7 + 0,18 = 0,88."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• P(Q1 correct) = P(C) + P(L and Correct) (✓)\n"
+                    "• = 0,7 + (0,2 × 0,9) (✓)\n"
+                    "• = 0,7 + 0,18 = 0,88 (✓)"
                 )
             ]
         }
