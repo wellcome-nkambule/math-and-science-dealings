@@ -560,52 +560,196 @@ EXAM_PAPERS_MATH_G11 = {
         }
     ],
 
-    "3. Number Patterns": [
+        "3. Number Patterns": [
         {
-            "paper_id": "math_pat_2023",
-            "title": "DBE Nov 2023 Paper 1 (Q2 - Quadratic Sequence)",
-            "image_url": "/static/papers/math_pat_nov2023_q2.png",
+            "paper_id": "math_pat_p1",
+            "title": "Grade 11 Exemplar Paper 1 (Q3 - Matches & Linear Pattern)",
+            "image_url": "/static/papers/math_pat_p1_matches.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
-                    4,
-                    "[DBE Nov 2023 P1 Q2.1] Consider the quadratic pattern: 5 ; 12 ; 23 ; 38 ; ... Calculate the 15th term (T₁₅).",
+                    2,
+                    "[Q3.1.1] From the table (1 triangle = 3 matches, 2 = 5, 3 = 7), write down the numerical value of B (for 5 triangles).",
                     "numeric",
-                    "467",
+                    "11",
                     [
-                        "First differences: 7, 11, 15. Second difference: 2a = 4 -> a = 2.",
-                        "3a + b = 7 -> b = 1; a + b + c = 5 -> c = 2. So Tn = 2n² + n + 2."
+                        "Each new triangle adds 2 matches (constant first difference d = 2).",
+                        "A (4 triangles) = 7 + 2 = 9, and B (5 triangles) = 9 + 2."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• A = 9 (✓)\n"
+                    "• B = 11 (✓)"
+                ),
+                (
+                    2,
+                    "[Q3.1.2] Determine a formula to represent the general term Tn of the matchstick pattern (enter in terms of n, e.g. 2*n + 1).",
+                    "algebraic",
+                    "2*n + 1",
+                    [
+                        "Use the linear pattern formula Tn = a + (n - 1)d with first term a = 3 and common difference d = 2.",
+                        "Tn = 3 + (n - 1)(2) = 2n + 1."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Tn = a + (n - 1)d = 3 + (n - 1)(2) (✓)\n"
+                    "• Tn = 2n + 1 (✓)"
+                ),
+                (
+                    2,
+                    "[Q3.1.3] How many matches are required to create 100 triangles?",
+                    "numeric",
+                    "201",
+                    [
+                        "Substitute n = 100 into Tn = 2n + 1.",
+                        "T₁₀₀ = 2(100) + 1."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• T₁₀₀ = 2(100) + 1 (✓)\n"
+                    "• = 201 matches (✓)"
+                ),
+                (
+                    2,
+                    "[Q3.1.4] How many triangles can be made with 305 matches?",
+                    "numeric",
+                    "152",
+                    [
+                        "Set Tn = 305: 2n + 1 = 305.",
+                        "2n = 304 → n = 304 / 2."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• 2n + 1 = 305 → 2n = 304 (✓)\n"
+                    "• n = 152 triangles (✓)"
+                ),
+                (
+                    4,
+                    "[Q3.2] The first 3 terms of a linear number pattern are: 2x² + 5x + 5 ; 2x² + 5x + 2 and 3x² + 4x - 3. Determine the POSITIVE value of x.",
+                    "numeric",
+                    "2",
+                    [
+                        "In a linear pattern, the first difference is constant: T₂ - T₁ = T₃ - T₂.",
+                        "T₂ - T₁ = (2x² + 5x + 2) - (2x² + 5x + 5) = -3. Set T₃ - T₂ = -3: (3x² + 4x - 3) - (2x² + 5x + 2) = -3 → x² - x - 2 = 0 → (x - 2)(x + 1) = 0!"
                     ],
                     "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• 2a = 4 → a = 2; 3(2) + b = 7 → b = 1; 2 + 1 + c = 5 → c = 2 (✓✓)\n"
-                    "• Tn = 2n² + n + 2 (✓)\n"
-                    "• T₁₅ = 2(15)² + 15 + 2 = 450 + 17 = 467 (✓)"
+                    "• Constant first difference: T₂ - T₁ = T₃ - T₂ (✓)\n"
+                    "• (2x² + 5x + 2) - (2x² + 5x + 5) = (3x² + 4x - 3) - (2x² + 5x + 2)\n"
+                    "• -3 = x² - x - 5 → x² - x - 2 = 0 (✓)\n"
+                    "• (x - 2)(x + 1) = 0 (✓)\n"
+                    "• x = 2 or x = -1 → Positive value: x = 2 (✓)"
                 )
             ]
         },
-        {
-            "paper_id": "math_pat_2022",
-            "title": "DBE Nov 2022 Paper 1 (Q2 - General Term & Finding n)",
-            "image_url": "/static/papers/math_pat_nov2022_q2.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (
-                    4,
-                    "[DBE Nov 2022 P1 Q2.2] A quadratic sequence has general term Tn = n² - 3n + 4. Which term of the sequence is equal to 112?",
-                    "numeric",
-                    "12",
-                    [
-                        "Set n² - 3n + 4 = 112 -> n² - 3n - 108 = 0.",
-                        "Factorise (n - 12)(n + 9) = 0 (since n > 0)."
-                    ],
-                    "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• n² - 3n + 4 = 112 (✓)\n"
-                    "• n² - 3n - 108 = 0 (✓)\n"
-                    "• (n - 12)(n + 9) = 0 → n = 12 (n ≠ -9 since n ∈ ℕ) (✓✓)"
-                )
-            ]
-        }
-    ],
+            {
+                "paper_id": "math_pat_p2",
+                "title": "Grade 11 Paper 1 (Q3 - Pyramid of Cans Quadratic Pattern)",
+                "image_url": "/static/papers/math_pat_p2_cans.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        4,
+                        "[Q3.1] Determine an expression for the FIRST value in the nth row of the pattern (1 ; 2 ; 5 ; 10 ; ...) in the form Tn = an² + bn + c (enter in terms of n, e.g. n^2 - 2*n + 2).",
+                        "algebraic",
+                        "n**2 - 2*n + 2",
+                        [
+                            "First differences: 1, 3, 5. Second difference: 2a = 2 -> a = 1.",
+                            "3a + b = 1 -> 3(1) + b = 1 -> b = -2; a + b + c = 1 -> 1 - 2 + c = 1 -> c = 2."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• Pattern of first numbers: 1 ; 2 ; 5 ; 10 ; ...\n"
+                        "• First differences: 1 ; 3 ; 5 → Second difference: 2a = 2 → a = 1 (✓)\n"
+                        "• 3(1) + b = 1 → b = -2 (✓)\n"
+                        "• 1 + (-2) + c = 1 → c = 2 (✓)\n"
+                        "• Tn = n² - 2n + 2 (✓)"
+                    ),
+                    (
+                        2,
+                        "[Q3.2] Write down the number of the first can in the 50th row.",
+                        "numeric",
+                        "2402",
+                        [
+                            "Substitute n = 50 into Tn = n² - 2n + 2.",
+                            "T₅₀ = 50² - 2(50) + 2 = 2500 - 100 + 2."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• T₅₀ = (50)² - 2(50) + 2 (✓)\n"
+                        "• = 2500 - 100 + 2 = 2402 (✓)"
+                    ),
+                    (
+                        2,
+                        "[Q3.3] In which row will the LAST numbered can be 121?",
+                        "numeric",
+                        "11",
+                        [
+                            "Look at the last numbers in each row: Row 1 = 1 (1²), Row 2 = 4 (2²), Row 3 = 9 (3²), Row 4 = 16 (4²).",
+                            "In Row n, the last can is n². Solve n² = 121."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Last can in Row n is n² → n² = 121 (✓)\n"
+                        "• n = 11 (11th row) (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q3.4] If this pattern continues consistently, which row would have 241 cans?",
+                        "numeric",
+                        "121",
+                        [
+                            "Count the number of cans in each row: Row 1 = 1, Row 2 = 3, Row 3 = 5, Row 4 = 7 (linear pattern with a = 1, d = 2).",
+                            "General term for number of cans in Row n is 2n - 1. Solve 2n - 1 = 241."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• Number of cans per row: 1 ; 3 ; 5 ; 7 ; ... → Tn = 2n - 1 (✓)\n"
+                        "• 2n - 1 = 241 → 2n = 242 (✓)\n"
+                        "• n = 121 (121st row) (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "math_pat_p3",
+                "title": "Grade 11 Exemplar Paper 1 (Q3 - Trig Ratio & Linear Pattern)",
+                "image_url": "/static/papers/math_pat_p3_trig_linear.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q3.1.1 & Q3.1.2] Given the pattern: tan x ; sin x ; sin x·cos x ; ... Write down the fourth term (T₄) of the pattern (enter in simplest form like sin(x)*cos(x)^2).",
+                        "algebraic",
+                        "sin(x)*cos(x)**2",
+                        [
+                            "Since tan x = sin x / cos x, multiplying T₁ by cos x gives T₂ = sin x, and multiplying T₂ by cos x gives T₃ = sin x·cos x.",
+                            "Multiply T₃ by cos x to get T₄ = sin x·cos²x."
+                        ],
+                        "STEP-BY-STEP MEMO [Q3.1.1 (1 mark) + Q3.1.2 (1 mark)]:\n"
+                        "• [Q3.1.1 Rule - 1 mark]: Each term is found by multiplying the previous term by cos x (common ratio r = cos x). (✓)\n"
+                        "• [Q3.1.2 Fourth Term T₄ - 1 mark]: T₄ = sin x · cos²x (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q3.2.1] Given the pattern: -1 ; 2 ; 5 ; 8 ; ... Determine an expression for the nth term of this pattern (enter in terms of n, e.g. 3*n - 4).",
+                        "algebraic",
+                        "3*n - 4",
+                        [
+                            "This is a linear pattern with first term a = -1 and constant first difference d = 3.",
+                            "Use Tn = a + (n - 1)d = -1 + (n - 1)(3)."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• First term a = -1 and constant first difference d = 3 (✓✓)\n"
+                        "• Tn = a + (n - 1)d = -1 + (n - 1)(3) (✓)\n"
+                        "• Tn = 3n - 4 (✓)"
+                    ),
+                    (
+                        2,
+                        "[Q3.2.2] Which term of the pattern (-1 ; 2 ; 5 ; 8 ; ...) will be equal to 161?",
+                        "numeric",
+                        "55",
+                        [
+                            "Set Tn = 161: 3n - 4 = 161.",
+                            "3n = 165 → n = 165 / 3."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• 3n - 4 = 161 → 3n = 165 (✓)\n"
+                        "• n = 55 (the 55th term) (✓)"
+                    )
+                ]
+            }
+        ],
 
     "4. Functions and Graphs": [
         {
