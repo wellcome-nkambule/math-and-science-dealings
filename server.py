@@ -11,6 +11,11 @@ from sympy import simplify
 from sympy.parsing.sympy_parser import parse_expr, standard_transformations, implicit_multiplication_application
 
 from past_papers_g11 import PAST_PAPERS_G11, EXAM_PAPERS_P1
+from past_papers_g11_math import PAST_PAPERS_MATH_G11, EXAM_PAPERS_MATH_G11
+
+PAST_PAPERS_G11.update(PAST_PAPERS_MATH_G11)
+EXAM_PAPERS_P1.update(EXAM_PAPERS_MATH_G11)
+
 
 
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./math_science_dealings.db")
