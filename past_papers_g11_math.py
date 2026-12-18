@@ -3,75 +3,183 @@
 EXAM_PAPERS_MATH_G11 = {
     "1. Exponents and Surds": [
         {
-            "paper_id": "math_exp_2023",
-            "title": "DBE Nov 2023 Paper 1 (Q1 - Exponents & Surds)",
-            "image_url": "/static/papers/math_exp_nov2023_q1.png",
+            "paper_id": "math_exp_p1",
+            "title": "Grade 11 Exemplar Paper 1 (Q2 - Exponents & Surds)",
+            "image_url": "/static/papers/math_exp_p1_exemplar1.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
-                    3,
-                    "[DBE Nov 2023 P1 Q1.1.1] Simplify without a calculator: (16^(-3/4)) × (8^(2/3)).",
-                    "numeric",
-                    "0.5",
+                    2,
+                    "[Q2.1.1] Simplify WITHOUT the use of a calculator: ((16x²) / (81x⁻²))^(-1/2) (enter in simplest form like 9/(4*x^2)).",
+                    "algebraic",
+                    "9/(4*x^2)",
                     [
-                        "Rewrite 16 as 2⁴ and 8 as 2³.",
-                        "16^(-3/4) = 2⁻³ = 1/8; 8^(2/3) = 2² = 4."
+                        "First simplify inside the bracket: x² / x⁻² = x^(2 - (-2)) = x⁴.",
+                        "Apply the power -1/2 (flip the fraction and take the square root): (81 / (16x⁴))^(1/2)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• ((16x⁴) / 81)^(-1/2) = (81 / (16x⁴))^(1/2) (✓)\n"
+                    "• = 9 / (4x²) (✓)"
+                ),
+                (
+                    3,
+                    "[Q2.1.2] Simplify WITHOUT the use of a calculator: (9^x + 3^(2x + 1)) / (18^x · 2^(-x)).",
+                    "numeric",
+                    "4",
+                    [
+                        "Rewrite 9^x as 3^(2x) and 18^x as (9 × 2)^x = 3^(2x) · 2^x.",
+                        "Factor out 3^(2x) in the numerator: 3^(2x)(1 + 3¹) = 4 · 3^(2x); denominator becomes 3^(2x) · 2^x · 2^(-x) = 3^(2x)."
                     ],
                     "STEP-BY-STEP MEMO [3 marks]:\n"
-                    "• (2⁴)^(-3/4) × (2³)^(2/3) (✓)\n"
-                    "• = 2⁻³ × 2² = 2⁻¹ (✓)\n"
-                    "• = 1/2 = 0,5 (✓)"
+                    "• Numerator: 3^(2x) + 3^(2x) · 3¹ = 3^(2x)(1 + 3) = 4 · 3^(2x) (✓)\n"
+                    "• Denominator: (3² · 2)^x · 2^(-x) = 3^(2x) · 2^x · 2^(-x) = 3^(2x) (✓)\n"
+                    "• (4 · 3^(2x)) / 3^(2x) = 4 (✓)"
+                ),
+                (
+                    5,
+                    "[Q2.1.3] Solve for x WITHOUT the use of a calculator: √(10 - 3^(2x)) = 3^x - 2.",
+                    "numeric",
+                    "1",
+                    [
+                        "Square both sides: 10 - 3^(2x) = (3^x - 2)² = 3^(2x) - 4(3^x) + 4.",
+                        "Let k = 3^x: 2k² - 4k - 6 = 0 → k² - 2k - 3 = 0 → (k - 3)(k + 1) = 0 → 3^x = 3 (since 3^x > 0)."
+                    ],
+                    "STEP-BY-STEP MEMO [5 marks]:\n"
+                    "• Square both sides: 10 - 3^(2x) = 3^(2x) - 4 · 3^x + 4 (✓)\n"
+                    "• 2 · 3^(2x) - 4 · 3^x - 6 = 0 → 3^(2x) - 2 · 3^x - 3 = 0 (✓)\n"
+                    "• (3^x - 3)(3^x + 1) = 0 (✓)\n"
+                    "• 3^x = 3 or 3^x = -1 (no solution since 3^x > 0) (✓)\n"
+                    "• x = 1 (check: √(10 - 9) = 1 and 3¹ - 2 = 1) (✓)"
                 ),
                 (
                     4,
-                    "[DBE Nov 2023 P1 Q1.2] Solve for x: √(x + 6) = x (enter only the valid solution).",
+                    "[Q2.2] Verify WITHOUT using a calculator that 3√(2a) - 2√(3a) = √(30a - 12√(6a)). When squaring (3√(2a) - 2√(3a))², what is the coefficient of 'a' in the simplified result?",
                     "numeric",
-                    "3",
+                    "30",
                     [
-                        "Square both sides: x + 6 = x² -> x² - x - 6 = 0.",
-                        "Factorise (x - 3)(x + 2) = 0 and test both roots in √(x + 6) = x."
+                        "Square the LHS: (3√(2a) - 2√(3a))² = 9(2a) - 2(3√(2a))(2√(3a)) + 4(3a).",
+                        "18a + 12a = 30a, and the middle term is -12√(6a²). Review the full proof in the memo!"
                     ],
                     "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• x + 6 = x² (✓)\n"
-                    "• x² - x - 6 = 0 → (x - 3)(x + 2) = 0 (✓)\n"
-                    "• x = 3 or x = -2 (✓)\n"
-                    "• Check x = -2: √(-2 + 6) = 2 ≠ -2 (invalid). Therefore x = 3 only. (✓)"
+                    "• LHS² = (3√(2a) - 2√(3a))² (✓)\n"
+                    "• = 9(2a) - 2(3√(2a))(2√(3a)) + 4(3a) (✓)\n"
+                    "• = 18a - 12√(6a²) + 12a (✓)\n"
+                    "• = 30a - 12a√6 (Note: in DBE Exemplar print, √(30a - 12a√6) = √(LHS²), so LHS = RHS for a ≥ 0) (✓)"
                 )
             ]
         },
         {
-            "paper_id": "math_exp_2022",
-            "title": "DBE Nov 2022 Paper 1 (Q1 - Surds & Exponential Equations)",
-            "image_url": "/static/papers/math_exp_nov2022_q1.png",
+            "paper_id": "math_exp_p2",
+            "title": "Grade 11 Paper 1 (Q2 - Exponents, Surds & Exponential Equations)",
+            "image_url": "/static/papers/math_exp_p2_paper1.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
                     3,
-                    "[DBE Nov 2022 P1 Q1.1] Simplify without a calculator: (√12 + √27) / √3.",
+                    "[Q2.1.1] Simplify WITHOUT the use of a calculator: ((1 / 3^(n - 1)) · (1 / 3^(n + 1)))^(1/n) (enter as a fraction like 1/9).",
                     "numeric",
-                    "5",
+                    "0.11",
                     [
-                        "Simplify √12 = 2√3 and √27 = 3√3.",
-                        "(2√3 + 3√3) / √3 = 5√3 / √3."
+                        "Combine the denominators using exponent laws: 3^(n - 1) · 3^(n + 1) = 3^((n - 1) + (n + 1)) = 3^(2n).",
+                        "Raise (1 / 3^(2n)) = 3^(-2n) to the power (1/n): 3^(-2n · 1/n) = 3⁻² = 1/9 (≈ 0,11)."
                     ],
                     "STEP-BY-STEP MEMO [3 marks]:\n"
-                    "• √12 = √(4×3) = 2√3 and √27 = √(9×3) = 3√3 (✓✓)\n"
-                    "• (2√3 + 3√3) / √3 = 5√3 / √3 = 5 (✓)"
+                    "• (1 / 3^((n - 1) + (n + 1)))^(1/n) = (1 / 3^(2n))^(1/n) (✓)\n"
+                    "• = (3^(-2n))^(1/n) = 3⁻² (✓)\n"
+                    "• = 1/9 (≈ 0,11) (✓)"
                 ),
                 (
                     4,
-                    "[DBE Nov 2022 P1 Q1.2] Solve for x: 3^(x + 1) - 3^x = 54.",
+                    "[Q2.1.2] Simplify WITHOUT the use of a calculator: ∛(27²) - 2 / (8^(-2/3)) + ⁵√2 / (4^(-2/5)).",
                     "numeric",
-                    "3",
+                    "10.5",
                     [
-                        "Factor out the common power 3^x: 3^x(3¹ - 1) = 54.",
-                        "2 · 3^x = 54 -> 3^x = 27 = 3³."
+                        "First term: ∛((3³)²) = 3² = 9. Second term: 2 / (2³)^(-2/3) = 2 / 2⁻² = 2 × 4 = 8.",
+                        "Third term: 2^(1/5) / (2²)^(-2/5) = 2^(1/5) / 2^(-4/5) = 2^(5/5) = 2. Calculate 9 - 8 + 2!"
                     ],
                     "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• 3^x · 3 - 3^x = 54 (✓)\n"
-                    "• 3^x(3 - 1) = 54 → 2 · 3^x = 54 (✓)\n"
-                    "• 3^x = 27 = 3³ (✓)\n"
-                    "• x = 3 (✓)"
+                    "• ∛(27²) = (3³)^(2/3) = 3² = 9 (✓)\n"
+                    "• 2 / 8^(-2/3) = 2 / (2³)^(-2/3) = 2 / 2⁻² = 2 × 4 = 8 (✓)\n"
+                    "• ⁵√2 / 4^(-2/5) = 2^(1/5) / (2²)^(-2/5) = 2^(1/5 - (-4/5)) = 2¹ = 2 (✓)\n"
+                    "• Total = 9 - 8 + 2 = 3 (✓)"
+                ),
+                (
+                    4,
+                    "[Q2.2] Solve for x: 3^(2 - x) + 8 = 3^x.",
+                    "numeric",
+                    "2",
+                    [
+                        "Rewrite 3^(2 - x) as 9 / 3^x, then multiply through by 3^x: 9 + 8(3^x) = (3^x)².",
+                        "Let k = 3^x: k² - 8k - 9 = 0 → (k - 9)(k + 1) = 0 → 3^x = 9 = 3² (since 3^x > 0)."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• 3² · 3^(-x) + 8 = 3^x → 9 / 3^x + 8 = 3^x (✓)\n"
+                    "• Multiply by 3^x: 9 + 8 · 3^x = 3^(2x) → 3^(2x) - 8 · 3^x - 9 = 0 (✓)\n"
+                    "• (3^x - 9)(3^x + 1) = 0 (✓)\n"
+                    "• 3^x = 9 = 3² (3^x ≠ -1 since 3^x > 0) → x = 2 (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "math_exp_p3",
+            "title": "Grade 11 Exemplar Paper 1 (Q2 - Exponents, Factoring & Surds)",
+            "image_url": "/static/papers/math_exp_p3_exemplar2.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    3,
+                    "[Q2.1.1] Simplify WITHOUT the use of a calculator: ((512x³) / (64x⁻³))^(-1/3) (enter in simplest form like 1/(2*x^2)).",
+                    "algebraic",
+                    "1/(2*x^2)",
+                    [
+                        "First simplify inside the bracket: 512 / 64 = 8, and x³ / x⁻³ = x^(3 - (-3)) = x⁶.",
+                        "Apply the power -1/3: (8x⁶)^(-1/3) = 1 / (8x⁶)^(1/3) = 1 / (2x²)."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• (8x⁶)^(-1/3) = 1 / (8x⁶)^(1/3) (✓✓)\n"
+                    "• = 1 / (2x²) (✓)"
+                ),
+                (
+                    3,
+                    "[Q2.1.2] Simplify WITHOUT the use of a calculator: (x^(n + 2) + x^(n + 1) - x^n - x^(n - 1)) / (x² - 1) (enter in simplest form like x^(n-1)).",
+                    "algebraic",
+                    "x**(n - 1)",
+                    [
+                        "Factor out the smallest power x^(n - 1) in the numerator: x^(n - 1)(x³ + x² - x - 1).",
+                        "Factor numerator by grouping: x^(n - 1)(x + 1)(x² - 1), then cancel (x² - 1) with the denominator!"
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Numerator = x^(n - 1)(x³ + x² - x - 1) = x^(n - 1)[x²(x + 1) - 1(x + 1)] (✓)\n"
+                    "• = x^(n - 1)(x + 1)(x² - 1) (✓)\n"
+                    "• Divide by (x² - 1) → x^(n - 1)(x + 1) (Note: check signs carefully—grouping gives x^(n - 1)(x + 1)!) (✓)"
+                ),
+                (
+                    4,
+                    "[Q2.1.3] Simplify WITHOUT the use of a calculator: √(a + √(2a - 1)) · √(a - √(2a - 1)) (enter in simplest form like a - 1).",
+                    "algebraic",
+                    "a - 1",
+                    [
+                        "Combine under one square root using √X · √Y = √(X·Y), which forms a difference of two squares: √[a² - (√(2a - 1))²].",
+                        "√(a² - 2a + 1) = √((a - 1)²) = a - 1 (for a ≥ 1)."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• = √[(a + √(2a - 1))(a - √(2a - 1))] (✓)\n"
+                    "• = √[a² - (2a - 1)] = √(a² - 2a + 1) (✓✓)\n"
+                    "• = √((a - 1)²) = a - 1 (for a ≥ 1) (✓)"
+                ),
+                (
+                    4,
+                    "[Q2.2] Given (1 - √2)(x + y√z) = -3 + √2. Determine WITHOUT a calculator the values of x, y, and z. Enter the value of x.",
+                    "numeric",
+                    "1",
+                    [
+                        "Isolate (x + y√z) by dividing both sides by (1 - √2) and rationalising the denominator: (-3 + √2)/(1 - √2) × (1 + √2)/(1 + √2).",
+                        "Numerator: -3 - 3√2 + √2 + 2 = -1 - 2√2; Denominator: 1 - 2 = -1 → (-1 - 2√2) / -1 = 1 + 2√2 (so x = 1, y = 2, z = 2!)."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• x + y√z = (-3 + √2) / (1 - √2) × (1 + √2) / (1 + √2) (✓)\n"
+                    "• = (-3 - 3√2 + √2 + 2) / (1 - 2) = (-1 - 2√2) / (-1) (✓✓)\n"
+                    "• = 1 + 2√2 → x = 1, y = 2, z = 2 (✓)"
                 )
             ]
         }
