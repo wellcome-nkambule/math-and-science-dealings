@@ -23,7 +23,6 @@
       overflow-x: hidden;
     }
 
-    /* Floating Cartoon Math & Science Backdrop */
     .cartoon-bg {
       position: fixed;
       inset: 0;
@@ -58,7 +57,6 @@
       50%      { transform: translateY(-12px) rotate(-5deg) scale(1.04); }
     }
 
-    /* Cartoon Rocket Fly-By Every 60 Seconds */
     .cartoon-rocket {
       position: absolute;
       width: 115px;
@@ -80,23 +78,12 @@
     }
 
     @keyframes rocketFlyBy {
-      0% {
-        transform: translate(0vw, 0vh) rotate(-32deg);
-        opacity: 0;
-      }
+      0%   { transform: translate(0vw, 0vh) rotate(-32deg); opacity: 0; }
       1.5% { opacity: 0.78; }
       10%  { opacity: 0.78; }
-      12% {
-        transform: translate(122vw, -88vh) rotate(-32deg);
-        opacity: 0;
-      }
-      100% {
-        transform: translate(122vw, -88vh) rotate(-32deg);
-        opacity: 0;
-      }
+      12%  { transform: translate(122vw, -88vh) rotate(-32deg); opacity: 0; }
+      100% { transform: translate(122vw, -88vh) rotate(-32deg); opacity: 0; }
     }
-
-    /* === Cartoon Student Reading & Waving Every 3 Minutes (180s) === */
     .cartoon-walker {
       position: fixed;
       bottom: 8px;
@@ -109,89 +96,37 @@
       animation: walkerJourney 180s linear infinite;
     }
 
-    /* Horizontal movement: walks in (0-3.3%), stops in middle for 5s (3.3%-6.1%), exits right (6.1%-9.5%) */
     @keyframes walkerJourney {
-      0% {
-        transform: translateX(0vw);
-        opacity: 0;
-      }
-      0.4% {
-        opacity: 0.95;
-      }
-      3.33% {
-        transform: translateX(48vw);
-        opacity: 0.95;
-      }
-      6.11% {
-        transform: translateX(48vw);
-        opacity: 0.95;
-      }
-      9.2% {
-        opacity: 0.95;
-      }
-      9.6% {
-        transform: translateX(118vw);
-        opacity: 0;
-      }
-      100% {
-        transform: translateX(118vw);
-        opacity: 0;
-      }
+      0%    { transform: translateX(0vw); opacity: 0; }
+      0.4%  { opacity: 0.95; }
+      3.33% { transform: translateX(48vw); opacity: 0.95; }
+      6.11% { transform: translateX(48vw); opacity: 0.95; }
+      9.2%  { opacity: 0.95; }
+      9.6%  { transform: translateX(118vw); opacity: 0; }
+      100%  { transform: translateX(118vw); opacity: 0; }
     }
 
-    /* Subtle walking bounce while moving; stands still while waving */
-    .walker-body {
-      animation: walkerBounce 180s ease-in-out infinite;
-    }
+    .walker-body { animation: walkerBounce 180s ease-in-out infinite; }
     @keyframes walkerBounce {
-      0%, 0.5%, 1.1%, 1.7%, 2.3%, 2.9%, 3.33%, 6.11%, 6.7%, 7.3%, 7.9%, 8.5%, 9.1%, 9.6%, 100% {
-        transform: translateY(0px);
-      }
-      0.8%, 1.4%, 2.0%, 2.6%, 6.4%, 7.0%, 7.6%, 8.2%, 8.8% {
-        transform: translateY(-4px);
-      }
+      0%, 0.5%, 1.1%, 1.7%, 2.3%, 2.9%, 3.33%, 6.11%, 6.7%, 7.3%, 7.9%, 8.5%, 9.1%, 9.6%, 100% { transform: translateY(0px); }
+      0.8%, 1.4%, 2.0%, 2.6%, 6.4%, 7.0%, 7.6%, 8.2%, 8.8% { transform: translateY(-4px); }
     }
 
-    /* Swinging legs during walking phases, straight during 5s wave */
-    .walker-leg-left {
-      transform-origin: 54px 104px;
-      animation: legSwingLeft 180s ease-in-out infinite;
-    }
-    .walker-leg-right {
-      transform-origin: 66px 104px;
-      animation: legSwingRight 180s ease-in-out infinite;
-    }
+    .walker-leg-left { transform-origin: 54px 104px; animation: legSwingLeft 180s ease-in-out infinite; }
+    .walker-leg-right { transform-origin: 66px 104px; animation: legSwingRight 180s ease-in-out infinite; }
     @keyframes legSwingLeft {
-      0%, 0.6%, 1.2%, 1.8%, 2.4%, 3.0%, 3.33%, 6.11%, 6.7%, 7.3%, 7.9%, 8.5%, 9.1%, 9.6%, 100% {
-        transform: rotate(0deg);
-      }
-      0.3%, 1.5%, 2.7%, 6.4%, 7.6%, 8.8% {
-        transform: rotate(22deg);
-      }
-      0.9%, 2.1%, 7.0%, 8.2% {
-        transform: rotate(-22deg);
-      }
+      0%, 0.6%, 1.2%, 1.8%, 2.4%, 3.0%, 3.33%, 6.11%, 6.7%, 7.3%, 7.9%, 8.5%, 9.1%, 9.6%, 100% { transform: rotate(0deg); }
+      0.3%, 1.5%, 2.7%, 6.4%, 7.6%, 8.8% { transform: rotate(22deg); }
+      0.9%, 2.1%, 7.0%, 8.2% { transform: rotate(-22deg); }
     }
     @keyframes legSwingRight {
-      0%, 0.6%, 1.2%, 1.8%, 2.4%, 3.0%, 3.33%, 6.11%, 6.7%, 7.3%, 7.9%, 8.5%, 9.1%, 9.6%, 100% {
-        transform: rotate(0deg);
-      }
-      0.3%, 1.5%, 2.7%, 6.4%, 7.6%, 8.8% {
-        transform: rotate(-22deg);
-      }
-      0.9%, 2.1%, 7.0%, 8.2% {
-        transform: rotate(22deg);
-      }
+      0%, 0.6%, 1.2%, 1.8%, 2.4%, 3.0%, 3.33%, 6.11%, 6.7%, 7.3%, 7.9%, 8.5%, 9.1%, 9.6%, 100% { transform: rotate(0deg); }
+      0.3%, 1.5%, 2.7%, 6.4%, 7.6%, 8.8% { transform: rotate(-22deg); }
+      0.9%, 2.1%, 7.0%, 8.2% { transform: rotate(22deg); }
     }
 
-    /* Face toggle: reading face vs looking-at-screen smiling face during 3.33%-6.11% */
-    .face-reading {
-      animation: showReadingFace 180s steps(1, end) infinite;
-    }
-    .face-waving {
-      opacity: 0;
-      animation: showWavingFace 180s steps(1, end) infinite;
-    }
+    .face-reading { animation: showReadingFace 180s steps(1, end) infinite; }
+    .face-waving { opacity: 0; animation: showWavingFace 180s steps(1, end) infinite; }
     @keyframes showReadingFace {
       0%, 6.11% { opacity: 1; }
       3.33%     { opacity: 0; }
@@ -203,38 +138,16 @@
       100%      { opacity: 0; }
     }
 
-    /* Right arm holds book while walking, raises and waves back & forth during 3.33%-6.11% */
-    .arm-book-pose {
-      animation: showReadingFace 180s steps(1, end) infinite;
-    }
-    .arm-wave-pose {
-      opacity: 0;
-      transform-origin: 74px 72px;
-      animation: waveArmSequence 180s ease-in-out infinite;
-    }
+    .arm-book-pose { animation: showReadingFace 180s steps(1, end) infinite; }
+    .arm-wave-pose { opacity: 0; transform-origin: 74px 72px; animation: waveArmSequence 180s ease-in-out infinite; }
     @keyframes waveArmSequence {
-      0%, 3.25%, 6.18%, 100% {
-        opacity: 0;
-        transform: rotate(0deg);
-      }
-      3.35%, 6.08% {
-        opacity: 1;
-      }
-      3.6%, 4.2%, 4.8%, 5.4%, 5.9% {
-        opacity: 1;
-        transform: rotate(-26deg);
-      }
-      3.9%, 4.5%, 5.1%, 5.7% {
-        opacity: 1;
-        transform: rotate(16deg);
-      }
+      0%, 3.25%, 6.18%, 100% { opacity: 0; transform: rotate(0deg); }
+      3.35%, 6.08% { opacity: 1; }
+      3.6%, 4.2%, 4.8%, 5.4%, 5.9% { opacity: 1; transform: rotate(-26deg); }
+      3.9%, 4.5%, 5.1%, 5.7% { opacity: 1; transform: rotate(16deg); }
     }
 
-    /* Speech bubble ("Hi!") pops up while waving */
-    .wave-bubble {
-      opacity: 0;
-      animation: showBubble 180s ease-in-out infinite;
-    }
+    .wave-bubble { opacity: 0; animation: showBubble 180s ease-in-out infinite; }
     @keyframes showBubble {
       0%, 3.3%, 6.12%, 100% { opacity: 0; transform: translateY(6px); }
       3.5%, 5.95%           { opacity: 1; transform: translateY(0px); }
@@ -245,12 +158,7 @@
       .cartoon-rocket { width: 85px; }
       .cartoon-walker { width: 92px; }
     }
-
-    /* Header Banner */
-    .brand-header {
-      text-align: center;
-      margin-bottom: 6px;
-    }
+    .brand-header { text-align: center; margin-bottom: 6px; }
     .brand-title {
       margin: 0;
       font-size: 26px;
@@ -260,14 +168,8 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .brand-sub {
-      margin: 4px 0 0 0;
-      font-size: 13px;
-      font-weight: 600;
-      color: #cbd5e1;
-    }
+    .brand-sub { margin: 4px 0 0 0; font-size: 13px; font-weight: 600; color: #cbd5e1; }
 
-    /* Playful Tactile Cards & Buttons */
     .card {
       background: rgba(30, 41, 59, 0.92);
       backdrop-filter: blur(8px);
@@ -314,23 +216,14 @@
       cursor: pointer;
       transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
     }
-    button:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.05);
-    }
-    button:active {
-      transform: translateY(0px);
-    }
+    button:hover { transform: translateY(-2px); filter: brightness(1.05); }
+    button:active { transform: translateY(0px); }
     .btn-primary {
       background: linear-gradient(135deg, #22c55e, #4ade80);
       color: #052e16;
       box-shadow: 0 4px 0 #15803d;
     }
-    .btn-hint {
-      background: #334155;
-      color: #f1f5f9;
-      box-shadow: 0 3px 0 #1e293b;
-    }
+    .btn-hint { background: #334155; color: #f1f5f9; box-shadow: 0 3px 0 #1e293b; }
     .btn-yt {
       background: #dc2626;
       color: #ffffff;
@@ -391,11 +284,7 @@
       padding: 11px 14px;
       margin-top: 0;
     }
-    .paper-btn.active {
-      border-color: #22c55e;
-      background: #052e16;
-      color: #86efac;
-    }
+    .paper-btn.active { border-color: #22c55e; background: #052e16; color: #86efac; }
     .notice-box {
       margin-top: 12px;
       padding: 12px;
@@ -423,22 +312,7 @@
       font-size: 14px;
       line-height: 1.55;
     }
-    .memo-text {
-      margin-top: 8px;
-      white-space: pre-line;
-      color: #e2e8f0;
-    }
-    details.guide {
-      margin-top: 12px;
-      padding: 12px;
-      border-radius: 10px;
-      background: #0f172a;
-      border: 1.5px solid #3b82f6;
-      font-size: 14px;
-      line-height: 1.5;
-    }
-    details.guide summary { font-weight: 700; color: #60a5fa; cursor: pointer; }
-    .guide-text { margin-top: 8px; white-space: pre-line; color: #e2e8f0; }
+    .memo-text { margin-top: 8px; white-space: pre-line; color: #e2e8f0; }
     .symbol-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
     .sym-btn {
       width: auto;
@@ -455,9 +329,7 @@
   </style>
 </head>
 <body>
-  <!-- Floating Cartoon Math & Science Background -->
   <div class="cartoon-bg" aria-hidden="true">
-    <!-- Flying Cartoon Rocket (Crosses screen once every 60 seconds) -->
     <svg class="cartoon-rocket" viewBox="0 0 140 120" fill="none">
       <g class="rocket-flame">
         <path d="M32 52 Q8 60 32 68 Q22 60 32 52 Z" fill="#f97316"/>
@@ -473,7 +345,6 @@
       <circle cx="6" cy="70" r="2.5" fill="#38bdf8"/>
     </svg>
 
-    <!-- Smiling Cartoon Atom (Top Left) -->
     <svg class="doodle" style="top: 4%; left: 3%; width: 135px;" viewBox="0 0 140 140" fill="none">
       <ellipse cx="70" cy="70" rx="58" ry="22" transform="rotate(-30 70 70)" stroke="#38bdf8" stroke-width="4.5"/>
       <ellipse cx="70" cy="70" rx="58" ry="22" transform="rotate(30 70 70)" stroke="#4ade80" stroke-width="4.5"/>
@@ -487,7 +358,6 @@
       <circle cx="70" cy="12" r="5" fill="#f472b6"/>
     </svg>
 
-    <!-- Smiling Ringed Planet (Upper Left-Center) -->
     <svg class="doodle wobble" style="top: 23%; left: 11%; width: 105px;" viewBox="0 0 120 100" fill="none">
       <circle cx="60" cy="50" r="24" fill="#38bdf8" stroke="#bae6fd" stroke-width="3"/>
       <ellipse cx="60" cy="52" rx="46" ry="12" transform="rotate(-18 60 52)" stroke="#facc15" stroke-width="4.5"/>
@@ -496,7 +366,6 @@
       <path d="M54 53 Q60 58 66 53" stroke="#091326" stroke-width="2.3" stroke-linecap="round"/>
     </svg>
 
-    <!-- Cartoon Lightning Bolt & Sparkles (Top Right) -->
     <svg class="doodle slow" style="top: 5%; right: 4%; width: 120px;" viewBox="0 0 120 120" fill="none">
       <path d="M68 10 L26 66 H58 L46 110 L94 52 H62 L68 10 Z" fill="#facc15" stroke="#fef08a" stroke-width="4" stroke-linejoin="round"/>
       <circle cx="22" cy="28" r="4.5" fill="#38bdf8"/>
@@ -504,7 +373,6 @@
       <path d="M96 22 L99 29 L106 32 L99 35 L96 42 L93 35 L86 32 L93 29 Z" fill="#f472b6"/>
     </svg>
 
-    <!-- Glowing Cartoon Idea Lightbulb (Upper Right-Center) -->
     <svg class="doodle fast" style="top: 25%; right: 11%; width: 95px;" viewBox="0 0 100 115" fill="none">
       <path d="M32 52 C32 34 68 34 68 52 C68 62 60 68 58 76 H42 C40 68 32 62 32 52 Z" fill="#fde047" stroke="#fef9c3" stroke-width="3.5"/>
       <rect x="42" y="78" width="16" height="7" rx="2" fill="#94a3b8"/>
@@ -516,8 +384,6 @@
       <circle cx="55" cy="50" r="2" fill="#091326"/>
       <path d="M46 56 Q50 60 54 56" stroke="#091326" stroke-width="2.2" stroke-linecap="round"/>
     </svg>
-
-    <!-- Cartoon Horseshoe Magnet (Middle Left) -->
     <svg class="doodle slow" style="top: 47%; left: 2.5%; width: 115px;" viewBox="0 0 120 120" fill="none">
       <path d="M28 24 V65 C28 86 44 100 60 100 C76 100 92 86 92 65 V24 H70 V63 C70 73 66 79 60 79 C54 79 50 73 50 63 V24 H28 Z" fill="#f43f5e" stroke="#fda4af" stroke-width="3.5"/>
       <rect x="28" y="24" width="22" height="17" rx="2" fill="#f8fafc"/>
@@ -527,7 +393,6 @@
       <path d="M42 12 Q60 4 78 12" stroke="#facc15" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round"/>
     </svg>
 
-    <!-- Cartoon Vector Force Triangle (Middle Right) -->
     <svg class="doodle fast" style="top: 48%; right: 3%; width: 130px;" viewBox="0 0 140 120" fill="none">
       <line x1="24" y1="96" x2="116" y2="96" stroke="#4ade80" stroke-width="5.5" stroke-linecap="round"/>
       <polygon points="124,96 108,88 108,104" fill="#4ade80"/>
@@ -538,7 +403,6 @@
       <text x="66" y="48" fill="#f472b6" font-size="16" font-weight="900" font-family="sans-serif">F_net</text>
     </svg>
 
-    <!-- Cartoon Geometry Protractor & Ruler (Lower Left-Center) -->
     <svg class="doodle wobble" style="bottom: 24%; left: 10%; width: 115px;" viewBox="0 0 130 90" fill="none">
       <path d="M15 72 A50 50 0 0 1 115 72 Z" fill="#1e293b" stroke="#facc15" stroke-width="3.5"/>
       <path d="M35 72 A30 30 0 0 1 95 72 Z" fill="#091326" stroke="#38bdf8" stroke-width="2.5"/>
@@ -546,7 +410,6 @@
       <text x="53" y="65" fill="#4ade80" font-size="12" font-weight="900" font-family="sans-serif">90°</text>
     </svg>
 
-    <!-- Cartoon Math & Physics Chalkboard Card (Bottom Left) -->
     <svg class="doodle fast" style="bottom: 12%; left: 3%; width: 140px;" viewBox="0 0 150 105" fill="none">
       <rect x="8" y="10" width="134" height="84" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="4"/>
       <text x="24" y="44" fill="#38bdf8" font-size="22" font-weight="900" font-family="sans-serif">π ≈ 3,14</text>
@@ -554,13 +417,11 @@
       <circle cx="126" cy="26" r="5" fill="#facc15"/>
     </svg>
 
-    <!-- Floating Circuit & Relativity Pill Badge (Lower Right-Center) -->
     <svg class="doodle slow" style="bottom: 25%; right: 10%; width: 125px;" viewBox="0 0 140 70" fill="none">
       <rect x="8" y="10" width="124" height="50" rx="25" fill="#1e293b" stroke="#a78bfa" stroke-width="3.5"/>
       <text x="26" y="41" fill="#facc15" font-size="18" font-weight="900" font-family="sans-serif">V = I·R ⚡</text>
     </svg>
 
-    <!-- Cartoon Smiling Science Flask (Bottom Right) -->
     <svg class="doodle" style="bottom: 12%; right: 3%; width: 125px;" viewBox="0 0 120 120" fill="none">
       <path d="M45 18 H75 M52 18 V44 L26 92 C23 98 27 105 35 105 H85 C93 105 97 98 94 92 L68 44 V18" stroke="#a78bfa" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M35 78 H85 L91 93 C92 97 90 100 86 100 H34 C30 100 28 97 29 93 L35 78 Z" fill="#34d399"/>
@@ -573,18 +434,14 @@
     </svg>
   </div>
 
-  <!-- Cartoon Student Mascot Walking, Reading, Pausing 5s to Wave, & Continuing (Every 3 Minutes) -->
   <div class="cartoon-walker" aria-hidden="true">
     <svg viewBox="0 0 130 155" fill="none">
-      <!-- Greeting Speech Bubble (Appears during 5s pause) -->
       <g class="wave-bubble">
         <rect x="66" y="4" width="54" height="26" rx="12" fill="#facc15" stroke="#091326" stroke-width="2.5"/>
         <polygon points="76,30 84,30 74,38" fill="#facc15" stroke="#091326" stroke-width="2"/>
         <text x="77" y="21" fill="#091326" font-size="13" font-weight="900" font-family="sans-serif">Hi! 👋</text>
       </g>
-
       <g class="walker-body">
-        <!-- Legs & Sneakers -->
         <g class="walker-leg-left">
           <rect x="49" y="102" width="10" height="28" rx="5" fill="#1e3a8a"/>
           <rect x="47" y="126" width="18" height="9" rx="4.5" fill="#38bdf8" stroke="#091326" stroke-width="2"/>
@@ -593,26 +450,15 @@
           <rect x="63" y="102" width="10" height="28" rx="5" fill="#2563eb"/>
           <rect x="61" y="126" width="18" height="9" rx="4.5" fill="#4ade80" stroke="#091326" stroke-width="2"/>
         </g>
-
-        <!-- Backpack -->
         <rect x="34" y="64" width="14" height="32" rx="7" fill="#f43f5e" stroke="#091326" stroke-width="2.5"/>
-
-        <!-- Hoodie Torso -->
         <rect x="44" y="62" width="32" height="44" rx="14" fill="#38bdf8" stroke="#091326" stroke-width="2.5"/>
-
-        <!-- Head -->
         <circle cx="60" cy="40" r="19" fill="#f59e0b" stroke="#091326" stroke-width="2.5"/>
-        <!-- Hair / Cap -->
         <path d="M41 36 C41 21 79 21 79 36 C74 28 46 28 41 36 Z" fill="#1e293b"/>
-
-        <!-- Face 1: Looking Down Reading Book -->
         <g class="face-reading">
           <circle cx="57" cy="43" r="2.2" fill="#091326"/>
           <circle cx="69" cy="43" r="2.2" fill="#091326"/>
           <path d="M59 49 Q63 52 67 49" stroke="#091326" stroke-width="2.2" stroke-linecap="round"/>
         </g>
-
-        <!-- Face 2: Looking at Screen & Smiling During 5s Pause -->
         <g class="face-waving">
           <circle cx="54" cy="39" r="2.5" fill="#091326"/>
           <circle cx="67" cy="39" r="2.5" fill="#091326"/>
@@ -620,25 +466,17 @@
           <circle cx="71" cy="44" r="3" fill="#fb7185" opacity="0.7"/>
           <path d="M54 46 Q60.5 54 67 46" stroke="#091326" stroke-width="2.5" stroke-linecap="round"/>
         </g>
-
-        <!-- Left Arm Supporting Book -->
         <path d="M48 72 Q58 84 74 82" stroke="#0284c7" stroke-width="8" stroke-linecap="round"/>
-
-        <!-- Open Study Book -->
         <g transform="translate(68, 70) rotate(-10)">
           <path d="M0 6 L16 2 L16 22 L0 26 Z" fill="#f8fafc" stroke="#091326" stroke-width="2"/>
           <path d="M16 2 L32 6 L32 26 L16 22 Z" fill="#e2e8f0" stroke="#091326" stroke-width="2"/>
           <line x1="4" y1="10" x2="13" y2="8" stroke="#3b82f6" stroke-width="1.8"/>
           <line x1="19" y1="8" x2="28" y2="10" stroke="#22c55e" stroke-width="1.8"/>
         </g>
-
-        <!-- Right Arm Pose 1: Holding Book While Walking -->
         <g class="arm-book-pose">
           <path d="M72 72 Q78 82 84 82" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
           <circle cx="85" cy="82" r="4.5" fill="#f59e0b" stroke="#091326" stroke-width="2"/>
         </g>
-
-        <!-- Right Arm Pose 2: Raised & Waving During 5s Pause -->
         <g class="arm-wave-pose">
           <path d="M74 72 Q90 56 96 42" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
           <circle cx="97" cy="40" r="5.5" fill="#f59e0b" stroke="#091326" stroke-width="2"/>
@@ -647,7 +485,6 @@
     </svg>
   </div>
 
-  <!-- Foreground App Container -->
   <div class="app-shell">
     <div class="brand-header">
       <h2 class="brand-title">🚀 Math and Science Dealings</h2>
@@ -667,7 +504,7 @@
       <button class="btn-primary" onclick="startSession()">Start Studying ✨</button>
     </div>
 
-           <div id="modeSwitcher" class="mode-tabs" style="display:none; flex-wrap:wrap;">
+    <div id="modeSwitcher" class="mode-tabs" style="display:none; flex-wrap:wrap;">
       <button id="tabSyllabus" class="mode-tab" style="min-width:140px;" onclick="switchMode('syllabus')">🎬 Video Lessons</button>
       <button id="tabPractice" class="mode-tab active" style="min-width:140px;" onclick="switchMode('practice')">📖 Topic Practice</button>
       <button id="tabExamP1" class="mode-tab" style="min-width:140px;" onclick="switchMode('p1')">⚡ Physics P1</button>
@@ -694,9 +531,6 @@
           ▶️ Watch Topic Video Lesson on YouTube
         </a>
       </div>
-
-      <p id="prompt" style="font-size: 18px; font-weight: 600; margin-top: 14px;"></p>
-
 
       <p id="prompt" style="font-size: 18px; font-weight: 600; margin-top: 14px;"></p>
       <button class="btn-hint" id="hintBtn" onclick="loadHint()">💡 Need a Hint?</button>
@@ -729,7 +563,7 @@
       <div id="resultBox"></div>
     </div>
 
-        <div id="examCard" class="card" style="display:none;">
+    <div id="examCard" class="card" style="display:none;">
       <span id="examBadge" class="badge">⚡ Grade 11 Physics • Paper 1 Exam Simulator</span>
       <p style="font-size:13px; color:#cbd5e1; margin-top:8px;">1. Select a topic → 2. Pick a past paper → 3. Submit to unlock the step-by-step memo & video.</p>
 
@@ -761,9 +595,8 @@
       </div>
     </div>
   </div>
-
-       <script>
-       let studentId = null;
+  <script>
+    let studentId = null;
     let currentQ = null;
     let hintStep = 0;
     let p1PapersData = {};
@@ -887,7 +720,6 @@
         container.appendChild(section);
       });
     }
-
     function changeTopic() {
       loadNextQuestion();
     }
@@ -916,48 +748,6 @@
       document.getElementById('answerInput').value = '';
     }
 
-
-      await loadExamPapersP1();
-    }
-
-    async function loadTopics(grade) {
-      const res = await fetch(`/topics/${grade}`);
-      const data = await res.json();
-      const sel = document.getElementById('topicSelect');
-      sel.innerHTML = '<option value="">🎯 Smart Practice (Weakest Topic First)</option>';
-      data.topics.forEach(t => {
-        const opt = document.createElement('option');
-        opt.value = t.id;
-        opt.textContent = `${t.subject}: ${t.name}`;
-        sel.appendChild(opt);
-      });
-      sel.style.display = 'block';
-    }
-
-    function changeTopic() {
-      loadNextQuestion();
-    }
-
-    async function loadNextQuestion() {
-      const topicId = document.getElementById('topicSelect').value;
-      const excludeId = currentQ ? currentQ.question_id : '';
-      let url = `/practice/student/${studentId}?`;
-      if (excludeId) url += `exclude_id=${excludeId}&`;
-      if (topicId) url += `topic_id=${topicId}`;
-
-      const res = await fetch(url);
-      currentQ = await res.json();
-      hintStep = 0;
-
-      document.getElementById('meta').textContent = `Grade ${currentQ.grade} • ${currentQ.subject} • ${currentQ.topic_name} (${currentQ.marks} marks)`;
-      document.getElementById('mastery').textContent = `Current Topic Mastery: ${currentQ.current_mastery}%`;
-      document.getElementById('guideContent').textContent = currentQ.topic_notes || 'Read the question carefully and show all steps on paper.';
-      document.getElementById('prompt').textContent = currentQ.prompt;
-      document.getElementById('hintsBox').innerHTML = '';
-      document.getElementById('resultBox').innerHTML = '';
-      document.getElementById('answerInput').value = '';
-    }
-
     async function loadHint() {
       if (!currentQ) return;
       hintStep += 1;
@@ -969,6 +759,7 @@
       div.textContent = `💡 Hint ${data.hint_number}/${data.total_hints}: ${data.hint}`;
       document.getElementById('hintsBox').appendChild(div);
     }
+
     async function submitAns() {
       const ans = document.getElementById('answerInput').value;
       if (!ans.trim()) { alert('Please enter your answer first.'); return; }
@@ -1018,7 +809,7 @@
       populateExamTopics();
     }
 
-        function populateExamTopics() {
+    function populateExamTopics() {
       const sel = document.getElementById('examTopicSelect');
       sel.innerHTML = '';
       const subjectMap = {
@@ -1047,7 +838,6 @@
       }
       renderPaperChoices();
     }
-
 
     function renderPaperChoices() {
       const topicName = document.getElementById('examTopicSelect').value;
@@ -1138,7 +928,7 @@
       ytLink.href = youtubeUrl;
       ytLink.target = '_blank';
       ytLink.rel = 'noopener';
-      ytLink.textContent = '▶️ Watch Video Walkthrough onYouTube';
+      ytLink.textContent = '▶️ Watch Video Walkthrough on YouTube';
       box.appendChild(ytLink);
 
       resBox.appendChild(box);
