@@ -667,7 +667,8 @@
       <button class="btn-primary" onclick="startSession()">Start Studying ✨</button>
     </div>
 
-          <div id="modeSwitcher" class="mode-tabs" style="display:none; flex-wrap:wrap;">
+           <div id="modeSwitcher" class="mode-tabs" style="display:none; flex-wrap:wrap;">
+      <button id="tabSyllabus" class="mode-tab" style="min-width:140px;" onclick="switchMode('syllabus')">🎬 Video Lessons</button>
       <button id="tabPractice" class="mode-tab active" style="min-width:140px;" onclick="switchMode('practice')">📖 Topic Practice</button>
       <button id="tabExamP1" class="mode-tab" style="min-width:140px;" onclick="switchMode('p1')">⚡ Physics P1</button>
       <button id="tabExamP2" class="mode-tab" style="min-width:140px;" onclick="switchMode('p2')">🧪 Chemistry P2</button>
@@ -675,7 +676,11 @@
       <button id="tabExamMath2" class="mode-tab" style="min-width:140px;" onclick="switchMode('math2')">📊 Math Paper 2</button>
     </div>
 
-
+    <div id="syllabusCard" class="card" style="display:none;">
+      <span class="badge">🎬 Grade 11 Full CAPS Video Syllabus</span>
+      <p style="font-size:13px; color:#cbd5e1; margin-top:8px;">Tap any topic below to watch the full video lesson on our YouTube channel before practicing past papers.</p>
+      <div id="syllabusContainer"></div>
+    </div>
 
     <div id="practiceCard" class="card" style="display:none;">
       <span class="badge" id="meta">Loading...</span>
@@ -684,10 +689,14 @@
       </select>
       <p id="mastery" style="font-size:13px; color:#94a3b8; margin-top:8px;"></p>
 
-      <details id="guideBox" class="guide" open>
-        <summary>📖 Quick Topic Study Guide (Read First)</summary>
-        <div id="guideContent" class="guide-text"></div>
-      </details>
+      <div id="topicVideoBox" style="margin-top:12px;">
+        <a id="topicVideoLink" class="btn-yt" href="https://youtube.com" target="_blank" rel="noopener">
+          ▶️ Watch Topic Video Lesson on YouTube
+        </a>
+      </div>
+
+      <p id="prompt" style="font-size: 18px; font-weight: 600; margin-top: 14px;"></p>
+
 
       <p id="prompt" style="font-size: 18px; font-weight: 600; margin-top: 14px;"></p>
       <button class="btn-hint" id="hintBtn" onclick="loadHint()">💡 Need a Hint?</button>
@@ -754,11 +763,12 @@
   </div>
 
        <script>
-    let studentId = null;
+       let studentId = null;
     let currentQ = null;
     let hintStep = 0;
     let p1PapersData = {};
     let activeExamPaperType = 'p1';
+    let allTopicsData = [];
 
     function insertSymbol(sym) {
       const input = document.getElementById('answerInput');
@@ -769,7 +779,8 @@
       input.setSelectionRange(start + sym.length, start + sym.length);
     }
 
-        function switchMode(mode) {
+    function switchMode(mode) {
+      document.getElementById('tabSyllabus').classList.toggle('active', mode === 'syllabus');
       document.getElementById('tabPractice').classList.toggle('active', mode === 'practice');
       document.getElementById('tabExamP1').classList.toggle('active', mode === 'p1');
       document.getElementById('tabExamP2').classList.toggle('active', mode === 'p2');
@@ -777,6 +788,7 @@
       document.getElementById('tabExamMath2').classList.toggle('active', mode === 'math2');
 
       const isExam = ['p1', 'p2', 'math1', 'math2'].includes(mode);
+      document.getElementById('syllabusCard').style.display = mode === 'syllabus' ? 'block' : 'none';
       document.getElementById('practiceCard').style.display = mode === 'practice' ? 'block' : 'none';
       document.getElementById('examCard').style.display = isExam ? 'block' : 'none';
 
@@ -792,7 +804,6 @@
         populateExamTopics();
       }
     }
-
 
     async function startSession() {
       const name = document.getElementById('studentName').value;
@@ -814,6 +825,98 @@
 
       await loadTopics(grade);
       await loadNextQuestion();
+      await loadExamPapersP1();
+    }
+
+    async function loadTopics(grade) {
+      const res = await fetch(`/topics/${grade}`);
+      const data = await res.json();
+      allTopicsData = data.topics || [];
+
+      const sel = document.getElementById('topicSelect');
+      sel.innerHTML = '<option value="">🎯 Smart Practice (Weakest Topic First)</option>';
+      allTopicsData.forEach(t => {
+        const opt = document.createElement('option');
+        opt.value = t.id;
+        opt.textContent = `${t.subject}: ${t.name}`;
+        sel.appendChild(opt);
+      });
+      sel.style.display = 'block';
+      renderSyllabus();
+    }
+
+    function renderSyllabus() {
+      const container = document.getElementById('syllabusContainer');
+      container.innerHTML = '';
+
+      const subjectIcons = {
+        'Physical Sciences': '⚡ Physics (Paper 1)',
+        'Chemistry (Paper 2)': '🧪 Chemistry (Paper 2)',
+        'Mathematics (Paper 1)': '📐 Mathematics (Paper 1)',
+        'Mathematics (Paper 2)': '📊 Mathematics (Paper 2)'
+      };
+
+      const grouped = {};
+      allTopicsData.forEach(t => {
+        if (!grouped[t.subject]) grouped[t.subject] = [];
+        grouped[t.subject].push(t);
+      });
+
+      Object.keys(grouped).forEach(subj => {
+        const section = document.createElement('div');
+        section.className = 'box';
+        section.style.border = '1.5px solid #334155';
+
+        const heading = document.createElement('h4');
+        heading.style.margin = '0 0 8px 0';
+        heading.style.color = '#38bdf8';
+        heading.textContent = subjectIcons[subj] || subj;
+        section.appendChild(heading);
+
+        grouped[subj].forEach(t => {
+          const ytBtn = document.createElement('a');
+          ytBtn.className = 'btn-yt';
+          ytBtn.style.marginTop = '8px';
+          ytBtn.href = t.youtube_url || 'https://youtube.com';
+          ytBtn.target = '_blank';
+          ytBtn.rel = 'noopener';
+          ytBtn.textContent = `▶️ ${t.name}`;
+          section.appendChild(ytBtn);
+        });
+
+        container.appendChild(section);
+      });
+    }
+
+    function changeTopic() {
+      loadNextQuestion();
+    }
+
+    async function loadNextQuestion() {
+      const topicId = document.getElementById('topicSelect').value;
+      const excludeId = currentQ ? currentQ.question_id : '';
+      let url = `/practice/student/${studentId}?`;
+      if (excludeId) url += `exclude_id=${excludeId}&`;
+      if (topicId) url += `topic_id=${topicId}`;
+
+      const res = await fetch(url);
+      currentQ = await res.json();
+      hintStep = 0;
+
+      document.getElementById('meta').textContent = `Grade ${currentQ.grade} • ${currentQ.subject} • ${currentQ.topic_name} (${currentQ.marks} marks)`;
+      document.getElementById('mastery').textContent = `Current Topic Mastery: ${currentQ.current_mastery}%`;
+
+      const vidLink = document.getElementById('topicVideoLink');
+      vidLink.href = currentQ.topic_youtube_url || 'https://youtube.com';
+      vidLink.textContent = `▶️ Watch ${currentQ.topic_name} Lesson on YouTube`;
+
+      document.getElementById('prompt').textContent = currentQ.prompt;
+      document.getElementById('hintsBox').innerHTML = '';
+      document.getElementById('resultBox').innerHTML = '';
+      document.getElementById('answerInput').value = '';
+    }
+
+
       await loadExamPapersP1();
     }
 
