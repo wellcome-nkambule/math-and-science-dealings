@@ -9,7 +9,6 @@ from sqlalchemy import Column, Integer, String, Float, DateTime, JSON, ForeignKe
 from sqlalchemy.orm import declarative_base, sessionmaker, Session
 from sympy import simplify
 from sympy.parsing.sympy_parser import parse_expr, standard_transformations, implicit_multiplication_application
-
 from past_papers_g11 import PAST_PAPERS_G11, EXAM_PAPERS_P1
 from past_papers_g11_math import PAST_PAPERS_MATH_G11, EXAM_PAPERS_MATH_G11
 from syllabus_g11 import TOPIC_VIDEOS
@@ -17,12 +16,13 @@ from syllabus_g10 import TOPIC_VIDEOS_G10, TOPICS_DATA_G10
 from past_papers_g10 import PAST_PAPERS_G10, EXAM_PAPERS_G10
 from past_papers_g10_math import PAST_PAPERS_MATH_G10, EXAM_PAPERS_MATH_G10
 
-PAST_PAPERS_G11.update(PAST_PAPERS_G10)
-PAST_PAPERS_G11.update(PAST_PAPERS_MATH_G10)
+PAST_PAPERS_G11.update(PAST_PAPERS_MATH_G11)
+EXAM_PAPERS_P1.update(EXAM_PAPERS_MATH_G11)
+
+PAST_PAPERS_G10.update(PAST_PAPERS_MATH_G10)
 EXAM_PAPERS_G10.update(EXAM_PAPERS_MATH_G10)
 
 
-TOPIC_VIDEOS.update(TOPIC_VIDEOS_G10)
 
 
 PAST_PAPERS_G11.update(PAST_PAPERS_MATH_G11)
@@ -402,8 +402,24 @@ def seed_sample_questions():
         ]
         topics_data.extend(TOPICS_DATA_G10)
 
+        valid_topics_by_grade = {}
+        for grade, subj, tname, _, _ in topics_data:
+            valid_topics_by_grade.setdefault(grade, set()).add((subj, tname))
+
+        for grade, valid_pairs in valid_topics_by_grade.items():
+            existing_topics = db.query(Topic).filter(Topic.grade == grade).all()
+            for old_t in existing_topics:
+                if (old_t.subject, old_t.name) not in valid_pairs:
+                    db.query(Question).filter(Question.topic_id == old_t.id).delete(synchronize_session=False)
+                    db.query(StudentMastery).filter(StudentMastery.topic_id == old_t.id).delete(
+                        synchronize_session=False)
+                    db.delete(old_t)
+
         for grade, subj, tname, notes, questions in topics_data:
-            video_url = TOPIC_VIDEOS.get(tname, "")
+            video_map = TOPIC_VIDEOS_G10 if grade == 10 else TOPIC_VIDEOS
+            papers_map = PAST_PAPERS_G10 if grade == 10 else PAST_PAPERS_G11
+            video_url = video_map.get(tname, "")
+
             topic = db.query(Topic).filter(Topic.grade == grade, Topic.subject == subj, Topic.name == tname).first()
             if not topic:
                 topic = Topic(grade=grade, subject=subj, name=tname, notes=notes, youtube_url=video_url)
@@ -413,7 +429,7 @@ def seed_sample_questions():
                 topic.notes = notes
                 topic.youtube_url = video_url
 
-            all_questions = questions + PAST_PAPERS_G11.get(tname, [])
+            all_questions = questions + papers_map.get(tname, [])
             valid_prompts = {prompt for _, prompt, _, _, _, _ in all_questions}
 
             db.query(Question).filter(
@@ -445,6 +461,7 @@ def seed_sample_questions():
         db.commit()
     finally:
         db.close()
+
 
 seed_sample_questions()
 TRANSFORMATIONS = standard_transformations + (implicit_multiplication_application,)
@@ -720,3 +737,4 @@ def admin_student_progress(pin: str, db: Session = Depends(get_db)):
                 "attempts": r.attempts,
                 "updated_at": r.updated_at.isoformat() if r.updated_at else None,
             })
+    return {"progress": results}
