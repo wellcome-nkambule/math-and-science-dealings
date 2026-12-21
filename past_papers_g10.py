@@ -2,66 +2,611 @@
 
 EXAM_PAPERS_G10 = {
     # ==================== PHYSICS (PAPER 1) ====================
-    "1. Transverse Pulses & Waves": [
+        "1. Transverse Pulses & Waves": [
         {
-            "paper_id": "g10_phys_wav1",
-            "title": "Grade 10 Paper 1 (Q2 - Transverse Wave Profile & Superposition)",
-            "image_url": "/static/papers/g10_phys_transverse_wave.png",
+            "paper_id": "g10_phys_wav_2021",
+            "title": "Grade 10 Paper 1 (Q2 - Slinky Spring Transverse Wave Profile [12 Marks])",
+            "image_url": "/static/papers/g10_phys_wav_2021.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
                     2,
-                    "[Q2.1] Define the term 'transverse wave'.",
+                    "[Q2.1] Define the term 'superposition'.",
+                    "text",
+                    "algebraic sum of the amplitudes",
+                    [
+                        "Describe what happens when two pulses occupy the same space at the same time.",
+                        "Include 'algebraic sum of the amplitudes'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The algebraic sum of the amplitudes of two pulses that occupy the same space at the same time. (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q2.2.1] What does distance BD represent on the transverse wave diagram?",
+                    "text",
+                    "wavelength",
+                    [
+                        "B and D are two consecutive points on the equilibrium line moving in the same direction (in phase).",
+                        "Wavelength (λ)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Wavelength (λ) (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.2.2] What does point A represent on the diagram?",
+                    "text",
+                    "trough",
+                    [
+                        "Point A is the lowest point on the wave.",
+                        "Trough."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Trough (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.2.3] What does point C represent on the diagram?",
+                    "text",
+                    "crest",
+                    [
+                        "Point C is the highest point (peak) on the wave.",
+                        "Crest."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Crest (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.2.4] What does distance CE represent on the diagram?",
+                    "text",
+                    "amplitude",
+                    [
+                        "CE is the maximum vertical displacement from the rest (equilibrium) position to crest C.",
+                        "Amplitude."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Amplitude (✓)"
+                ),
+                (
+                    2,
+                    "[Q2.3.1] Identify TWO labelled points on the diagram that are in-phase (enter e.g. A and F).",
+                    "text",
+                    "a and f",
+                    [
+                        "Look for two troughs or two points at the exact same stage of vibration.",
+                        "Points A and F (both troughs) or B and D."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• A and F (or B and D) (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q2.3.2] Identify TWO labelled points on the diagram that are out-of-phase (enter e.g. A and C).",
+                    "text",
+                    "a and c",
+                    [
+                        "Pick a trough and a crest, or any two points not vibrating in step.",
+                        "A and C (or B and C, D and C, etc.)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• A and C (any two points not in phase, e.g. A and B, B and C, C and F) (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q2.4] If the distance between points A and F is 4 cm, what is the wavelength (in cm) of this wave?",
+                    "numeric",
+                    "2",
+                    [
+                        "Count how many complete waves lie between trough A and trough F: there are 2 full waves.",
+                        "λ = 4 cm / 2 = 2 cm."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Number of wavelengths between A and F = 2 (✓)\n"
+                    "• λ = 4 cm / 2 = 2 cm (or 0,02 m) (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "g10_phys_wav_2022",
+            "title": "Grade 10 Paper 1 (Q2 - Transverse Wave f = 1,5 Hz, 4 m & 20 cm [16 Marks])",
+            "image_url": "/static/papers/g10_phys_wav_2022.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                {
+                    "paper_id": "g10_phys_wav_2023",
+                    "title": "Grade 10 Paper 1 (Q6 - Transverse Wave f = 30 Hz, 4 m & 2,25 m [12 Marks])",
+                    "image_url": "/static/papers/g10_phys_wav_2023.png",
+                    "youtube_url": "https://youtube.com",
+                    "questions": [
+                        (
+                            2,
+                            "[Q6.1] Define the term 'transverse wave'.",
+                            "text",
+                            "perpendicular",
+                            [
+                                "Compare particle vibration direction to the direction of wave propagation.",
+                                "Include 'perpendicular'."
+                            ],
+                            "STEP-BY-STEP MEMO [2 marks]:\n"
+                            "• Definition: A wave in which the particles of the medium vibrate at right angles (perpendicular) to the direction of propagation of the wave. (✓✓)"
+                        ),
+                        (
+                            3,
+                            "[Q6.2] Label points A, B, and C in order (separate with commas).",
+                            "text",
+                            "trough, wavelength, crest",
+                            [
+                                "A is at the bottom of a wave; B spans between two consecutive crests; C is at the top peak.",
+                                "Trough, wavelength, crest."
+                            ],
+                            "STEP-BY-STEP MEMO [3 marks]:\n"
+                            "• A: Trough (✓)\n"
+                            "• B: Wavelength (✓)\n"
+                            "• C: Crest (✓)"
+                        ),
+                        (
+                            2,
+                            "[Q6.3] How much time (in s) has lapsed while the wave moved from R to T (f = 30 Hz)? (Round to 3 decimal places).",
+                            "numeric",
+                            "0.033",
+                            [
+                                "From R to T is 1 complete wavelength, so the time taken equals 1 period (T = 1 / f).",
+                                "T = 1 / 30 = 0,033 s."
+                            ],
+                            "STEP-BY-STEP MEMO [2 marks]:\n"
+                            "• R to T is 1 complete wave, so Δt = T = 1 / f (✓)\n"
+                            "• Δt = 1 / 30 = 0,033 s (0,03 s) (✓)"
+                        ),
+                        (
+                            2,
+                            "[Q6.4] Are points R and S on the wave in phase? Answer YES or NO.",
+                            "text",
+                            "no",
+                            [
+                                "At R the wave is moving upwards into a crest; at S the wave is moving downwards into a trough.",
+                                "No — they are moving in opposite directions (180° out of phase)."
+                            ],
+                            "STEP-BY-STEP MEMO [2 marks]:\n"
+                            "• No (✓) — Reason: Although both are on the rest position, R is moving upwards while S is moving downwards (they are not moving in the same direction / separated by ½λ). (✓)"
+                        ),
+                        (
+                            3,
+                            "[Q6.5] Calculate the speed (in m·s⁻¹) of the wave (f = 30 Hz, wavelength = 4 m).",
+                            "numeric",
+                            "120",
+                            [
+                                "From the diagram, the distance between two consecutive troughs is λ = 4 m.",
+                                "Use v = f · λ = 30 × 4 = 120 m·s⁻¹."
+                            ],
+                            "STEP-BY-STEP MEMO [3 marks]:\n"
+                            "• v = f · λ (✓)\n"
+                            "• v = (30)(4) (✓)\n"
+                            "• v = 120 m·s⁻¹ (✓)"
+                        )
+                    ]
+                }
+
+                (
+                    2,
+                    "[Q2.1] Define a 'transverse wave'.",
                     "text",
                     "perpendicular",
                     [
-                        "Compare the direction of vibration of the particles with the direction of wave motion.",
-                        "Include the keyword 'perpendicular'."
+                        "Compare particle vibration direction to the direction of wave propagation.",
+                        "Include 'perpendicular'."
                     ],
                     "STEP-BY-STEP MEMO [2 marks]:\n"
-                    "• Definition: A transverse wave is a wave in which the particles of the medium vibrate at right angles (perpendicular) to the direction of propagation of the wave. (✓✓)"
+                    "• Definition: A wave in which the particles of the medium vibrate at right angles (perpendicular) to the direction of propagation of the wave. (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q2.2.1] Name TWO labelled points on the diagram that are in phase (enter e.g. A and C).",
+                    "text",
+                    "a and c",
+                    [
+                        "Look at points A and C on the equilibrium axis, both heading upwards into a crest.",
+                        "A and C."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• A and C (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.2.2] Name point B on the diagram.",
+                    "text",
+                    "trough",
+                    [
+                        "Point B is at the bottom of the wave.",
+                        "Trough."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Trough (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.2.3] Name point D on the diagram.",
+                    "text",
+                    "crest",
+                    [
+                        "Point D is at the top peak of the wave.",
+                        "Crest."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Crest (✓)"
                 ),
                 (
                     3,
-                    "[Q2.2] From the wave diagram, 3 complete waves span 1,8 m and take 0,6 s to pass a point. Calculate the frequency (in Hz) of the wave.",
+                    "[Q2.3.1] Determine the amplitude of the wave in metres (m).",
                     "numeric",
-                    "5",
+                    "0.1",
                     [
-                        "Frequency f = number of waves / time taken (or f = 1 / T).",
-                        "f = 3 waves / 0,6 s."
+                        "The crest-to-trough vertical distance is 20 cm, so amplitude = 20 cm / 2 = 10 cm.",
+                        "Convert 10 cm to metres: 10 / 100 = 0,1 m."
                     ],
                     "STEP-BY-STEP MEMO [3 marks]:\n"
-                    "• f = number of waves / Δt (✓)\n"
-                    "• f = 3 / 0,6 (✓)\n"
-                    "• f = 5 Hz (✓)"
+                    "• Amplitude = 20 cm / 2 = 10 cm (✓)\n"
+                    "• Convert to metres: 10 / 100 (✓)\n"
+                    "• Amplitude = 0,1 m (✓)"
+                ),
+                (
+                    2,
+                    "[Q2.3.2] Determine the wavelength (in m) of the wave.",
+                    "numeric",
+                    "2",
+                    [
+                        "The 4 m arrow spans from A to C, which is 2 complete waves.",
+                        "λ = 4 m / 2 = 2 m."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• 2 complete wavelengths = 4 m (✓)\n"
+                    "• λ = 4 / 2 = 2 m (✓)"
                 ),
                 (
                     3,
-                    "[Q2.3] Calculate the speed (in m·s⁻¹) of this transverse wave.",
+                    "[Q2.4.1] Calculate the period (in s) of the wave (round to 2 decimal places).",
+                    "numeric",
+                    "0.67",
+                    [
+                        "Use T = 1 / f with f = 1,5 Hz.",
+                        "T = 1 / 1,5 = 0,67 s."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• T = 1 / f (✓)\n"
+                    "• T = 1 / 1,5 (✓)\n"
+                    "• T = 0,67 s (✓)"
+                ),
+                (
+                    3,
+                    "[Q2.4.2] Calculate the speed (in m·s⁻¹) of the wave.",
                     "numeric",
                     "3",
                     [
-                        "First find wavelength λ = 1,8 m / 3 waves = 0,6 m.",
-                        "Use v = f · λ = 5 × 0,6."
+                        "Use v = f · λ with f = 1,5 Hz and λ = 2 m.",
+                        "v = 1,5 × 2 = 3 m·s⁻¹."
                     ],
                     "STEP-BY-STEP MEMO [3 marks]:\n"
-                    "• λ = 1,8 / 3 = 0,6 m (✓)\n"
-                    "• v = f · λ = (5)(0,6) (✓)\n"
+                    "• v = f · λ (✓)\n"
+                    "• v = (1,5)(2) (✓)\n"
                     "• v = 3 m·s⁻¹ (✓)"
                 )
             ]
         }
     ],
-    "5. Electric Circuits (G10)": [
+
+    "3. Electromagnetic Radiation": [
         {
-            "paper_id": "g10_phys_circ1",
-            "title": "Grade 10 Paper 1 (Q8 - Series & Parallel Resistors)",
-            "image_url": "/static/papers/g10_phys_circuits.png",
+            "paper_id": "g10_phys_em_2021",
+            "title": "Grade 10 Paper 1 (Q3 - Electromagnetic Spectrum & 700 nm Photon [11 Marks])",
+            "image_url": "/static/papers/g10_phys_em_2021.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                {
+                    "paper_id": "g10_phys_em_2022",
+                    "title": "Grade 10 Paper 1 (Q5 - Electromagnetic Spectrum Table A–D & Microwaves [13 Marks])",
+                    "image_url": "/static/papers/g10_phys_em_2022.png",
+                    "youtube_url": "https://youtube.com",
+                    "questions": [
+                        (
+                            2,
+                            "[Q5.1] Define the term 'photon'.",
+                            "text",
+                            "packet of energy",
+                            [
+                                "Think about light/EM radiation behaving as discrete particles.",
+                                "Include 'a packet of energy found in light / electromagnetic radiation'."
+                            ],
+                            "STEP-BY-STEP MEMO [2 marks]:\n"
+                            "• Definition: A photon is a packet of energy (quantum of electromagnetic energy). (✓✓)"
+                        ),
+                        (
+                            4,
+                            "[Q5.2] Identify the four types of electromagnetic waves represented by A, B, C, and D in order (separate with commas).",
+                            "text",
+                            "microwaves, visible light, ultraviolet, gamma rays",
+                            [
+                                "A is between Radio waves and Infrared; B and C are between Infrared and X-rays; D is above X-rays.",
+                                "Microwaves, visible light, ultraviolet, gamma rays."
+                            ],
+                            "STEP-BY-STEP MEMO [4 marks]:\n"
+                            "• A: Microwaves (✓)\n"
+                            "• B: Visible light (✓)\n"
+                            "• C: Ultraviolet (UV) rays (✓)\n"
+                            "• D: Gamma rays (✓)"
+                        ),
+                        (
+                            1,
+                            "[Q5.3] Give ONE medical use of X-rays.",
+                            "text",
+                            "imaging broken bones",
+                            [
+                                "Think of hospital scans used to inspect fractures or teeth.",
+                                "Imaging broken bones / checking for bone fractures / dental X-rays."
+                            ],
+                            "STEP-BY-STEP MEMO [1 mark]:\n"
+                            "• To take images of broken bones / skeletal fractures (or dental imaging / detecting lung diseases). (✓)"
+                        ),
+                        (
+                            3,
+                            "[Q5.4] Which has a greater penetrating ability: RADIO WAVES or INFRARED RAYS?",
+                            "text",
+                            "infrared rays",
+                            [
+                                "Higher frequency means higher photon energy (E = h·f) and greater penetrating ability.",
+                                "Infrared rays have a higher frequency than radio waves."
+                            ],
+                            "STEP-BY-STEP MEMO [3 marks]:\n"
+                            "• Infrared rays (✓)\n"
+                            "• Reason: Infrared rays have a higher frequency (shorter wavelength) than radio waves, so their photons carry more energy (E = h·f). (✓✓)"
+                        ),
+                        (
+                            3,
+                            "[Q5.5] Calculate the energy (in J) of a photon of microwaves with a frequency of 3,2 × 10¹⁰ Hz (enter like 2.12e-23).",
+                            "numeric",
+                            "2.12e-23",
+                            [
+                                "Use E = h · f with h = 6,63 × 10⁻³⁴ J·s and f = 3,2 × 10¹⁰ Hz.",
+                                "E = (6,63 × 10⁻³⁴)(3,2 × 10¹⁰) = 2,12 × 10⁻²³ J."
+                            ],
+                            "STEP-BY-STEP MEMO [3 marks]:\n"
+                            "• E = h · f (✓)\n"
+                            "• E = (6,63 × 10⁻³⁴)(3,2 × 10¹⁰) (✓)\n"
+                            "• E = 2,12 × 10⁻²³ J (✓)"
+                        )
+                    ]
+                }
+
+                (
+                    1,
+                    "[Q3.1] How is an electromagnetic wave created?",
+                    "text",
+                    "accelerating charges",
+                    [
+                        "Think about what charged particles do to produce changing electric and magnetic fields.",
+                        "Accelerating charges (or oscillating electric charges)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• By accelerating (oscillating) electric charges, which create mutually perpendicular oscillating electric and magnetic fields. (✓)"
+                ),
+                (
+                    3,
+                    "[Q3.2] Name THREE types of electromagnetic waves with a frequency LOWER than ultraviolet light, arranged in order of INCREASING frequency (separate with commas).",
+                    "text",
+                    "radio, microwave, infrared",
+                    [
+                        "Look to the right of Ultraviolet on the diagram (from lowest frequency to highest).",
+                        "Any three of: radio, microwave, infrared, visible (in increasing frequency order)."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Radio, Microwave, Infrared (or Visible) — arranged from lowest to highest frequency. (✓✓✓)"
+                ),
+                (
+                    4,
+                    "[Q3.3.1] A photon has a wavelength of 700 nm (700 × 10⁻⁹ m). Calculate the energy of the photon in Joules (enter like 2.84e-19).",
+                    "numeric",
+                    "2.84e-19",
+                    [
+                        "Convert 700 nm to metres: λ = 700 × 10⁻⁹ m = 7,0 × 10⁻⁷ m.",
+                        "Use E = h·c / λ = (6,63 × 10⁻³⁴)(3,00 × 10⁸) / (700 × 10⁻⁹)."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• E = h·c / λ (✓)\n"
+                    "• E = (6,63 × 10⁻³⁴)(3,00 × 10⁸) / (700 × 10⁻⁹) (✓✓)\n"
+                    "• E = 2,84 × 10⁻¹⁹ J (✓)"
+                ),
+                (
+                    3,
+                    "[Q3.3.2] Calculate the frequency (in Hz) of this 700 nm photon (enter like 4.29e14).",
+                    "numeric",
+                    "4.29e14",
+                    [
+                        "Use c = f · λ (or E = h · f).",
+                        "f = (3,00 × 10⁸) / (700 × 10⁻⁹) = 4,29 × 10¹⁴ Hz."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• c = f · λ (✓)\n"
+                    "• 3,00 × 10⁸ = f(700 × 10⁻⁹) (✓)\n"
+                    "• f = 4,29 × 10¹⁴ Hz (✓)"
+                )
+            ]
+        }
+    ],
+
+    "4. Magnetism & Electrostatics": [
+        {
+            "paper_id": "g10_phys_elec_2021",
+            "title": "Grade 10 Paper 1 (Q3 - Spheres P [-4 nC] & T [+6 nC] Contact [16 Marks])",
+            "image_url": "/static/papers/g10_phys_elec_2021.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                {
+                    "paper_id": "g10_phys_elec_2022",
+                    "title": "Grade 10 Paper 1 (Q6 - Spheres A [+5 × 10⁻⁹ C] & B [-2 × 10⁻⁹ C] Contact [13 Marks])",
+                    "image_url": "/static/papers/g10_phys_elec_2022.png",
+                    "youtube_url": "https://youtube.com",
+                    "questions": [
+                        (
+                            2,
+                            "[Q6.1] State the Principle of Conservation of Charge in words.",
+                            "text",
+                            "net charge of an isolated system remains constant",
+                            [
+                                "Describe what happens to the total/net charge in an isolated system.",
+                                "Include 'net charge of an isolated system remains constant'."
+                            ],
+                            "STEP-BY-STEP MEMO [2 marks]:\n"
+                            "• Principle of Conservation of Charge: The net charge of an isolated system remains constant during any physical process. (✓✓)"
+                        ),
+                        (
+                            2,
+                            "[Q6.2] Which sphere, A or B, will gain electrons when they touch?",
+                            "text",
+                            "a",
+                            [
+                                "Sphere A is positively charged (electron-deficient), while Sphere B has excess electrons.",
+                                "Sphere A gains electrons from negatively charged Sphere B."
+                            ],
+                            "STEP-BY-STEP MEMO [2 marks]:\n"
+                            "• Sphere A (✓) — Motivation: Sphere A is positively charged (has a shortage/deficiency of electrons), so electrons flow from negatively charged Sphere B onto Sphere A. (✓)"
+                        ),
+                        (
+                            2,
+                            "[Q6.3.1] Calculate the net charge (in C) of the two spheres during contact (enter like 3e-9).",
+                            "numeric",
+                            "3e-9",
+                            [
+                                "Add the charges: Q_net = Q_A + Q_B = (+5 × 10⁻⁹) + (-2 × 10⁻⁹).",
+                                "3 × 10⁻⁹ C."
+                            ],
+                            "STEP-BY-STEP MEMO [2 marks]:\n"
+                            "• Q_net = Q_A + Q_B = (+5 × 10⁻⁹) + (-2 × 10⁻⁹) (✓)\n"
+                            "• = +3 × 10⁻⁹ C (✓)"
+                        ),
+                        (
+                            3,
+                            "[Q6.3.2] Calculate the charge (in C) on each sphere after they have separated again (enter like 1.5e-9).",
+                            "numeric",
+                            "1.5e-9",
+                            [
+                                "Use Q_new = (Q_A + Q_B) / 2 = (3 × 10⁻⁹) / 2.",
+                                "1,5 × 10⁻⁹ C."
+                            ],
+                            "STEP-BY-STEP MEMO [3 marks]:\n"
+                            "• Q_new = (Q_A + Q_B) / 2 (✓)\n"
+                            "• = (3 × 10⁻⁹) / 2 (✓)\n"
+                            "• = +1,5 × 10⁻⁹ C (✓)"
+                        ),
+                        (
+                            4,
+                            "[Q6.3.3] Calculate the number of electrons transferred during contact (enter like 2.19e10).",
+                            "numeric",
+                            "2.19e10",
+                            [
+                                "Find ΔQ = |Q_final - Q_initial| = |1,5 × 10⁻⁹ - (-2 × 10⁻⁹)| = 3,5 × 10⁻⁹ C.",
+                                "Divide by qe: n = (3,5 × 10⁻⁹) / (1,6 × 10⁻¹⁹) = 2,19 × 10¹⁰ electrons."
+                            ],
+                            "STEP-BY-STEP MEMO [4 marks]:\n"
+                            "• ΔQ = Q_f - Q_i = 1,5 × 10⁻⁹ - (-2 × 10⁻⁹) = 3,5 × 10⁻⁹ C (✓)\n"
+                            "• n = ΔQ / qe = (3,5 × 10⁻⁹) / (1,6 × 10⁻¹⁹) (✓✓)\n"
+                            "• n = 2,19 × 10¹⁰ electrons (✓)"
+                        )
+                    ]
+                }
+
+                (
+                    2,
+                    "[Q3.1] State the principle of conservation of charge in words.",
+                    "text",
+                    "net charge of an isolated system remains constant",
+                    [
+                        "Describe what happens to the total/net charge in an isolated system during any physical process.",
+                        "Include 'net charge of an isolated system remains constant'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Principle of Conservation of Charge: The net charge of an isolated system remains constant during any physical process. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q3.2] Calculate the net charge (in nC) of this two-sphere system (P = -4 nC, T = +6 nC).",
+                    "numeric",
+                    "2",
+                    [
+                        "Add the charges on P and T algebraically: Q_net = Q_P + Q_T.",
+                        "-4 nC + 6 nC = +2 nC."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Q_net = Q_P + Q_T (✓)\n"
+                    "• = (-4 nC) + (+6 nC) (✓)\n"
+                    "• = +2 nC (or 2 × 10⁻⁹ C) (✓)"
+                ),
+                (
+                    3,
+                    "[Q3.3.1] The two identical spheres touch and are separated. Calculate the new charge (in nC) on sphere T after separation.",
+                    "numeric",
+                    "1",
+                    [
+                        "Use Q_new = (Q_P + Q_T) / 2.",
+                        "(+2 nC) / 2 = +1 nC."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Q_new = (Q_P + Q_T) / 2 (✓)\n"
+                    "• = (-4 + 6) / 2 (✓)\n"
+                    "• = +1 nC (or 1 × 10⁻⁹ C) (✓)"
+                ),
+                (
+                    2,
+                    "[Q3.3.2] State the principle of quantisation of charge in words.",
+                    "text",
+                    "integer multiple of the charge on an electron",
+                    [
+                        "Relate every charge Q in the universe to the elementary charge qe = 1,6 × 10⁻¹⁹ C.",
+                        "Include 'integer multiple of the charge on an electron'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Principle of Quantisation of Charge: Every charge in the universe consists of an integer multiple of the charge on one electron (Q = n·qe). (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q3.3.3] Calculate the number of electrons transferred between the two spheres while in contact (enter like 3.13e10).",
+                    "numeric",
+                    "3.13e10",
+                    [
+                        "Find change in charge ΔQ = |Q_final - Q_initial| = |1 nC - (-4 nC)| = 5 nC = 5 × 10⁻⁹ C.",
+                        "Divide by qe: n = (5 × 10⁻⁹) / (1,6 × 10⁻¹⁹) = 3,125 × 10¹⁰."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• ΔQ = Q_f - Q_i = 1 × 10⁻⁹ - (-4 × 10⁻⁹) = 5 × 10⁻⁹ C (✓)\n"
+                    "• n = ΔQ / qe = (5 × 10⁻⁹) / (1,6 × 10⁻¹⁹) (✓)\n"
+                    "• n = 3,13 × 10¹⁰ electrons (✓)"
+                ),
+                (
+                    3,
+                    "[Q3.3.4] Were electrons transferred from SPHERE P TO SPHERE T or from SPHERE T TO SPHERE P?",
+                    "text",
+                    "sphere p to sphere t",
+                    [
+                        "Sphere P started negatively charged (excess electrons) and became positively charged.",
+                        "Electrons moved from Sphere P to Sphere T."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• From Sphere P to Sphere T (✓)\n"
+                    "• Reason: Sphere P was negatively charged (had an excess of electrons) and became less negative/positive by losing electrons to positively charged Sphere T. (✓✓)"
+                )
+            ]
+        }
+    ],
+
+        "5. Electric Circuits": [
+        {
+            "paper_id": "g10_phys_circ_2021",
+            "title": "Grade 10 Paper 1 (Q4 - 24 V Battery, 2 Ω Series & 24 Ω || 8 Ω Parallel [12 Marks])",
+            "image_url": "/static/papers/g10_phys_circ_2021.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
                     2,
-                    "[Q8.1] Define the term 'potential difference'.",
+                    "[Q4.1] Define the term 'voltage' (potential difference).",
                     "text",
                     "work done per unit positive charge",
                     [
@@ -69,111 +614,520 @@ EXAM_PAPERS_G10 = {
                         "Include 'work done per unit positive charge'."
                     ],
                     "STEP-BY-STEP MEMO [2 marks]:\n"
-                    "• Definition: Potential difference across the ends of a conductor is the energy transferred (work done) per unit electric charge flowing through it (V = W/Q). (✓✓)"
+                    "• Definition: Voltage (potential difference) across the ends of a conductor is the work done per unit positive electric charge moving between the two points (V = W/Q). (✓✓)"
                 ),
                 (
                     4,
-                    "[Q8.2] A 4 Ω resistor and a 12 Ω resistor are connected in parallel, and this combination is connected in series with a 5 Ω resistor to a 16 V battery. Calculate the total resistance (in Ω) of the circuit.",
+                    "[Q4.2.1] Switch S is CLOSED. Calculate the total resistance (in Ω) of the circuit (2 Ω in series with 24 Ω and 8 Ω in parallel).",
                     "numeric",
                     "8",
                     [
-                        "First find parallel resistance Rp: 1/Rp = 1/4 + 1/12 = 4/12 → Rp = 3 Ω.",
-                        "Add the series 5 Ω resistor: R_total = 3 + 5."
+                        "First calculate the parallel resistance Rp: 1/Rp = 1/24 + 1/8 = 4/24 → Rp = 6 Ω.",
+                        "Add the 2 Ω series resistor: R_total = 2 + 6 = 8 Ω."
                     ],
                     "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• 1/Rp = 1/R1 + 1/R2 = 1/4 + 1/12 = 4/12 (✓)\n"
-                    "• Rp = 12 / 4 = 3 Ω (✓)\n"
-                    "• R_total = Rp + R_series = 3 + 5 = 8 Ω (✓✓)"
+                    "• 1/Rp = 1/R1 + 1/R2 = 1/24 + 1/8 = 4/24 (✓)\n"
+                    "• Rp = 24 / 4 = 6 Ω (✓)\n"
+                    "• R_total = R_series + Rp = 2 + 6 = 8 Ω (✓✓)"
                 ),
                 (
                     3,
-                    "[Q8.3] Calculate the main ammeter reading (in A) in this 16 V circuit.",
+                    "[Q4.2.2] If 4 A of current passes through the 2 Ω resistor, determine the amount of charge (in C) passing through it in 2 minutes.",
                     "numeric",
-                    "2",
+                    "480",
                     [
-                        "Use Ohm's Law: I = V / R_total.",
-                        "I = 16 / 8."
+                        "Convert 2 minutes to seconds: Δt = 2 × 60 = 120 s.",
+                        "Use Q = I · Δt = 4 × 120 = 480 C."
                     ],
                     "STEP-BY-STEP MEMO [3 marks]:\n"
-                    "• I = V / R_total (✓)\n"
-                    "• I = 16 / 8 (✓)\n"
-                    "• I = 2 A (✓)"
-                )
-            ]
-        }
-    ],
-    "6. Vectors, Scalars & Motion in 1D": [
-        {
-            "paper_id": "g10_phys_mot1",
-            "title": "Grade 10 Paper 1 (Q9 - Equations of Motion & Velocity-Time Graph)",
-            "image_url": "/static/papers/g10_phys_motion1d.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (
-                    2,
-                    "[Q9.1] Define the term 'acceleration'.",
-                    "text",
-                    "rate of change of velocity",
-                    [
-                        "Use a = Δv / Δt as a guide.",
-                        "Rate of change of velocity."
-                    ],
-                    "STEP-BY-STEP MEMO [2 marks]:\n"
-                    "• Definition: Acceleration is the rate of change of velocity (a = Δv / Δt). (✓✓)"
+                    "• Δt = 2 × 60 = 120 s (✓)\n"
+                    "• Q = I · Δt = (4)(120) (✓)\n"
+                    "• Q = 480 C (✓)"
                 ),
                 (
-                    4,
-                    "[Q9.2] A taxi travelling at 10 m·s⁻¹ accelerates uniformly at 2 m·s⁻² for 6 s. Calculate the distance (in m) covered during this 6 s interval.",
+                    3,
+                    "[Q4.3] If the potential difference across the 2 Ω resistor is 6 V, deduce the potential difference (in V) across the parallel combination (battery = 24 V).",
                     "numeric",
-                    "96",
+                    "18",
                     [
-                        "Use Δx = vi·Δt + ½·a·Δt² with vi = 10, a = 2, Δt = 6.",
-                        "Δx = (10)(6) + 0,5(2)(6)² = 60 + 36."
+                        "In a series circuit, V_total = V_series + V_parallel.",
+                        "V_parallel = 24 V - 6 V = 18 V."
                     ],
-                    "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• Δx = vi·Δt + ½·a·Δt² (✓)\n"
-                    "• Δx = (10)(6) + ½(2)(6)² (✓✓)\n"
-                    "• Δx = 60 + 36 = 96 m (✓)"
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• V_total = V_2Ω + V_parallel (✓)\n"
+                    "• 24 = 6 + V_parallel (✓)\n"
+                    "• V_parallel = 18 V (✓)"
                 )
             ]
         }
     ],
-    "7. Mechanical Energy": [
-        {
-            "paper_id": "g10_phys_eng1",
-            "title": "Grade 10 Paper 1 (Q10 - Conservation of Mechanical Energy on Rollercoaster)",
-            "image_url": "/static/papers/g10_phys_mech_energy.png",
+
+        "6. Vectors, Scalars & Motion in 1D": [
+
+            {
+                "paper_id": "g10_phys_athlete_2021",
+                "title": "Grade 10 Paper 1 (Q6 - Athlete Training Positions A–C over 7,5 s [10 Marks])",
+                "image_url": "/static/papers/g10_phys_athlete_2021.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q6.1] Define the term 'displacement'.",
+                        "text",
+                        "change in position",
+                        [
+                            "Describe the straight-line vector from starting position to final position.",
+                            "Include 'change in position' (or 'straight-line distance from initial to final position in a specific direction')."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Definition: Displacement is the change in position of an object (straight-line distance from start to finish in a specific direction). (✓✓)"
+                    ),
+                    (
+                        2,
+                        "[Q6.2] Between position A and B (0 s to 3,0 s), is the athlete SLOWING DOWN, SPEEDING UP, or MOVING AT CONSTANT VELOCITY?",
+                        "text",
+                        "moving at constant velocity",
+                        [
+                            "From 0 s to 1,5 s the athlete covers 3 m; from 1,5 s to 3,0 s the athlete covers another 3 m (6 m - 3 m).",
+                            "Moving at constant velocity (equal displacements in equal 1,5 s time intervals)."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• MOVING AT CONSTANT VELOCITY (✓) — Reason: The athlete covers equal displacements (3 m) in equal time intervals (1,5 s). (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q6.3] Calculate the displacement (in m) of the athlete in the last 3 s (from t = 4,5 s at 12 m to t = 7,5 s at 33 m).",
+                        "numeric",
+                        "21",
+                        [
+                            "Last 3 seconds is from t = 4,5 s (x_i = 12 m) to t = 7,5 s (x_f = 33 m).",
+                            "Δx = 33 m - 12 m = 21 m."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• Δx = x_f - x_i (✓)\n"
+                        "• Δx = 33 - 12 (✓)\n"
+                        "• Δx = 21 m to the right / forward (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q6.4] Calculate the magnitude of the athlete's velocity (in m·s⁻¹) in the last 1,5 s (from t = 6,0 s at 21 m to t = 7,5 s at 33 m).",
+                        "numeric",
+                        "8",
+                        [
+                            "Use v = Δx / Δt = (33 - 21) / (7,5 - 6,0).",
+                            "12 / 1,5 = 8 m·s⁻¹."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• v = Δx / Δt (✓)\n"
+                        "• v = (33 - 21) / (7,5 - 6,0) = 12 / 1,5 (✓)\n"
+                        "• v = 8 m·s⁻¹ (✓)"
+                    )
+                ]
+            },
+
+
+            {
+                "paper_id": "g10_phys_vgraph_2022",
+                "title": "Grade 10 Paper 1 (Q5 - Velocity-Time Graph A–D & Bread Walk [15 Marks])",
+                "image_url": "/static/papers/g10_phys_vgraph_2022.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        1,
+                        "[Q5.1.1] What is the velocity (in m·s⁻¹) of the object at t = 0 s?",
+                        "numeric",
+                        "10",
+                        [
+                            "Read point A on the vertical velocity axis at t = 0 s.",
+                            "10 m·s⁻¹ east."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• 10 m·s⁻¹ (east) (✓)"
+                    ),
+                    (
+                        2,
+                        "[Q5.1.2] Describe the motion of the object between interval A–B (0 s to 3 s).",
+                        "text",
+                        "constant velocity",
+                        [
+                            "The graph is a flat horizontal line at +10 m·s⁻¹.",
+                            "The object moves east at a constant (uniform) velocity of 10 m·s⁻¹."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• The object moves east at a constant (uniform) velocity of 10 m·s⁻¹ (zero acceleration). (✓✓)"
+                    ),
+                    (
+                        4,
+                        "[Q5.1.3] Calculate the acceleration (in m·s⁻²) of the object for interval B–D (from t = 3 s, v = 10 m·s⁻¹ to t = 7 s, v = -10 m·s⁻¹).",
+                        "numeric",
+                        "-5",
+                        [
+                            "Use gradient a = (vf - vi) / (tf - ti) with vi = +10 m·s⁻¹ and vf = -10 m·s⁻¹.",
+                            "a = (-10 - 10) / (7 - 3) = -20 / 4 = -5 m·s⁻²."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• a = Δv / Δt = (vf - vi) / (tf - ti) (✓)\n"
+                        "• a = (-10 - 10) / (7 - 3) (✓✓)\n"
+                        "• a = -5 m·s⁻² (5 m·s⁻² west) (✓)"
+                    ),
+                    (
+                        1,
+                        "[Q5.2.1] A learner walks 200 m to the shops and walks 200 m back home. Determine the learner's displacement (in m).",
+                        "numeric",
+                        "0",
+                        [
+                            "He starts and ends at the exact same place (his house).",
+                            "Displacement = 0 m."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• 0 m (returns to starting point) (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q5.2.2] State the key difference between AVERAGE SPEED and AVERAGE VELOCITY (mention scalar vs vector and distance vs displacement).",
+                        "text",
+                        "scalar and vector",
+                        [
+                            "Average speed = total distance / time (scalar); Average velocity = displacement / time (vector).",
+                            "Include both 'scalar' and 'vector'."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• Average speed is total distance divided by total time and is a SCALAR quantity (magnitude only). (✓✓)\n"
+                        "• Average velocity is net displacement divided by total time and is a VECTOR quantity (magnitude and direction). (✓✓)"
+                    ),
+                    (
+                        3,
+                        "[Q5.2.3] Calculate the learner's average speed (in m·s⁻¹) for the 4-minute round trip (200 m there and 200 m back; round to 2 decimal places).",
+                        "numeric",
+                        "1.67",
+                        [
+                            "Total distance = 200 + 200 = 400 m; Total time = 4 × 60 = 240 s.",
+                            "Average speed = 400 / 240 = 1,67 m·s⁻¹."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• Total distance = 200 + 200 = 400 m and Δt = 4 × 60 = 240 s (✓)\n"
+                        "• Average speed = Total distance / Δt = 400 / 240 (✓)\n"
+                        "• = 1,67 m·s⁻¹ (✓)"
+                    )
+                ]
+            },
+
+
+            {
+                "paper_id": "g10_phys_vgraph_2021",
+                "title": "Grade 10 Paper 1 (Q4 - Velocity vs Time Graph A–B–C–D–E–F [14 Marks])",
+                "image_url": "/static/papers/g10_phys_vgraph_2021.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q4.1] Define the term 'acceleration'.",
+                        "text",
+                        "rate of change of velocity",
+                        [
+                            "Use a = Δv / Δt as a guide.",
+                            "Include 'rate of change of velocity'."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Definition: Acceleration is the rate of change of velocity (a = Δv / Δt). (✓✓)"
+                    ),
+                    (
+                        2,
+                        "[Q4.2.1] Describe the motion of the car in section AB (0 s to 20 s).",
+                        "text",
+                        "uniform acceleration",
+                        [
+                            "Velocity increases linearly from 0 m·s⁻¹ to 10 m·s⁻¹ east.",
+                            "Constant / uniform positive acceleration."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• The car moves east with uniform (constant) positive acceleration from 0 m·s⁻¹ to 10 m·s⁻¹. (✓✓)"
+                    ),
+                    (
+                        2,
+                        "[Q4.2.2] Describe the motion of the car in section CD (30 s to 50 s).",
+                        "text",
+                        "constant velocity",
+                        [
+                            "The line is horizontal at 40 m·s⁻¹ east.",
+                            "Constant / uniform velocity (zero acceleration)."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• The car moves east at a constant (uniform) velocity of 40 m·s⁻¹ (zero acceleration). (✓✓)"
+                    ),
+                    (
+                        2,
+                        "[Q4.2.3] Describe the motion of the car in section EF (60 s to 70 s).",
+                        "text",
+                        "stationary",
+                        [
+                            "Velocity is 0 m·s⁻¹ along the time axis.",
+                            "The car is stationary / at rest."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• The car is stationary (at rest / velocity = 0 m·s⁻¹). (✓✓)"
+                    ),
+                    (
+                        4,
+                        "[Q4.3] Calculate the acceleration (in m·s⁻²) of the car between D (50 s; 40 m·s⁻¹) and E (60 s; 0 m·s⁻¹).",
+                        "numeric",
+                        "-4",
+                        [
+                            "Use gradient of v-t graph: a = (vf - vi) / (tf - ti).",
+                            "a = (0 - 40) / (60 - 50) = -40 / 10 = -4 m·s⁻²."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• a = Δv / Δt = (vf - vi) / (tf - ti) (✓)\n"
+                        "• a = (0 - 40) / (60 - 50) (✓✓)\n"
+                        "• a = -4 m·s⁻² (or 4 m·s⁻² west / decelerating) (✓)"
+                    ),
+                    (
+                        2,
+                        "[Q4.4] In which section, AB or BC, is the acceleration of the car the greatest?",
+                        "text",
+                        "bc",
+                        [
+                            "On a velocity-time graph, acceleration equals the gradient (steepness) of the line.",
+                            "Section BC has a steeper gradient (3 m·s⁻² vs 0,5 m·s⁻²)."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• BC (✓) — Reason: The gradient (slope) of the velocity-time graph is steeper in BC than in AB. (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "g10_phys_trolley_2021",
+                "title": "Grade 10 Paper 1 (Q4 - Trolley Applied Force 5 N & Friction 2 N [6 Marks])",
+                "image_url": "/static/papers/g10_phys_trolley_2021.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q4.1] Define the term 'resultant vector'.",
+                        "text",
+                        "single vector having the same effect",
+                        [
+                            "Describe one vector that replaces two or more vectors.",
+                            "Include 'single vector having the same effect as two or more vectors together'."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Definition: The single vector having the same effect as two or more vectors acting together. (✓✓)"
+                    ),
+                    (
+                        4,
+                        "[Q4.2] Calculate the magnitude of the resultant (in N) of the two horizontal forces (5 N forward and 2 N friction in the opposite direction).",
+                        "numeric",
+                        "3",
+                        [
+                            "Choose the direction of motion as positive (+): F_res = +5 N + (-2 N).",
+                            "5 - 2 = 3 N in the direction of motion."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• Take direction of motion as positive (+): F_res = F_applied + f (✓)\n"
+                        "• F_res = (+5) + (-2) (✓✓)\n"
+                        "• F_res = 3 N in the direction of motion (✓)"
+                    )
+                ]
+            },
+
+            {
+                "paper_id": "g10_phys_mot_2021",
+                "title": "Grade 10 Paper 1 (Q3 - Car A [135 km·h⁻¹] & Car B Kinematics [14 Marks])",
+                "image_url": "/static/papers/g10_phys_mot_2021.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q3.1] Convert 135 km·h⁻¹ to m·s⁻¹.",
+                        "numeric",
+                        "37.5",
+                        [
+                            "Divide km·h⁻¹ by 3,6 (or multiply by 1000 / 3600).",
+                            "135 / 3,6 = 37,5 m·s⁻¹."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• v = 135 / 3,6 (✓)\n"
+                        "• = 37,5 m·s⁻¹ (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q3.2] Car B starts from rest and accelerates at 1,5 m·s⁻² for 11,5 s. Determine the velocity (in m·s⁻¹) of Car B after 11,5 s.",
+                        "numeric",
+                        "17.25",
+                        [
+                            "Use vf = vi + a·Δt with vi = 0, a = 1,5 m·s⁻², Δt = 11,5 s.",
+                            "vf = 0 + (1,5)(11,5) = 17,25 m·s⁻¹."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• vf = vi + a·Δt (✓)\n"
+                        "• vf = 0 + (1,5)(11,5) (✓✓)\n"
+                        "• vf = 17,25 m·s⁻¹ (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q3.3] How far (in m) has Car B driven after 11,5 seconds?",
+                        "numeric",
+                        "99.19",
+                        [
+                            "Use Δx = vi·Δt + ½·a·Δt² with vi = 0, a = 1,5, Δt = 11,5.",
+                            "Δx = 0 + 0,5(1,5)(11,5)² = 99,19 m."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• Δx = vi·Δt + ½·a·Δt² (✓)\n"
+                        "• Δx = 0 + ½(1,5)(11,5)² (✓✓)\n"
+                        "• Δx = 99,19 m (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q3.4] Car A (initially at 37,5 m·s⁻¹) brakes to a standstill (vf = 0) in 4 seconds. Calculate the acceleration (in m·s⁻²) experienced by Car A (round to 2 decimal places).",
+                        "numeric",
+                        "-9.38",
+                        [
+                            "Use vf = vi + a·Δt with vi = 37,5 m·s⁻¹, vf = 0, Δt = 4 s.",
+                            "0 = 37,5 + 4a → a = -37,5 / 4 = -9,38 m·s⁻²."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• vf = vi + a·Δt (✓)\n"
+                        "• 0 = 37,5 + a(4) (✓✓)\n"
+                        "• a = -9,38 m·s⁻² (9,38 m·s⁻² in the opposite direction) (✓)"
+                    )
+                ]
+            },
+
+            {
+            "paper_id": "g10_phys_vec_2021",
+            "title": "Grade 10 Paper 1 (Q2 - Vectors, Scalars & Peter's Walk [8 Marks])",
+            "image_url": "/static/papers/g10_phys_vec_2021.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
                     2,
-                    "[Q10.1] State the law of conservation of mechanical energy in words.",
+                    "[Q2.1] Define the term 'vector'.",
+                    "text",
+                    "magnitude and direction",
+                    [
+                        "Compare a vector with a scalar (which has magnitude only).",
+                        "Include 'physical quantity that has both magnitude and direction'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: A physical quantity that has both magnitude (size) and direction. (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q2.2.1] What is the total distance (in m) that Peter has walked?",
+                    "numeric",
+                    "50",
+                    [
+                        "Peter walks 25 m to Avogadro Street and 25 m back to his front door.",
+                        "Distance = 25 m + 25 m = 50 m."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Distance = 25 m + 25 m (✓)\n"
+                    "• = 50 m (✓)"
+                ),
+                (
+                    2,
+                    "[Q2.2.2] Write down Peter's final displacement (in m).",
+                    "numeric",
+                    "0",
+                    [
+                        "Displacement is the change in position from start to finish.",
+                        "Since Peter ends back at his starting point (front door), Δx = 0 m."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Displacement = 0 m (returns to starting position) (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q2.2.3] Is displacement a VECTOR or a SCALAR?",
+                    "text",
+                    "vector",
+                    [
+                        "Displacement measures straight-line change in position in a specific direction.",
+                        "Vector (because it has both magnitude and direction)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Vector (✓) — Reason: It has both magnitude and direction (✓)."
+                )
+            ]
+        }
+    ],
+
+        "7. Mechanical Energy": [
+        {
+            "paper_id": "g10_phys_eng_2021",
+            "title": "Grade 10 Paper 1 (Q5 - 2 kg Rollercoaster Cart at A [30 m], B [10 m], C [25 m] [13 Marks])",
+            "image_url": "/static/papers/g10_phys_eng_2021.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q5.1] Define the term 'gravitational potential energy'.",
+                    "text",
+                    "energy an object has because of its position",
+                    [
+                        "Relate Ep = m·g·h to an object's position/height above a reference point.",
+                        "Include 'energy an object possesses due to its position in the gravitational field'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The energy an object possesses due to its position in a gravitational field relative to a reference point (Ep = m·g·h). (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q5.2] Calculate the total mechanical energy (in J) of the 2 kg cart released from rest at point A (30 m above the ground; g = 9,8 m·s⁻²).",
+                    "numeric",
+                    "588",
+                    [
+                        "At point A, Ek = 0 (released from rest) and Ep = m·g·h = (2)(9,8)(30).",
+                        "E_mech = 588 + 0 = 588 J."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• E_mech = Ep + Ek = m·g·h + ½·m·v² (✓)\n"
+                    "• = (2)(9,8)(30) + 0 (✓)\n"
+                    "• = 588 J (✓)"
+                ),
+                (
+                    2,
+                    "[Q5.3] State the law of conservation of mechanical energy in words.",
                     "text",
                     "isolated system remains constant",
                     [
-                        "Total mechanical energy (Ep + Ek) in an isolated/closed system...",
-                        "...remains constant in the absence of friction/air resistance."
+                        "Total mechanical energy in an isolated/closed system...",
+                        "...remains constant in the absence of friction."
                     ],
                     "STEP-BY-STEP MEMO [2 marks]:\n"
-                    "• Definition: The total mechanical energy (sum of gravitational potential energy and kinetic energy) in an isolated system remains constant. (✓✓)"
+                    "• Law of Conservation of Mechanical Energy: The total mechanical energy (sum of gravitational potential energy and kinetic energy) in an isolated system remains constant. (✓✓)"
                 ),
                 (
                     4,
-                    "[Q10.2] A 50 kg rollercoaster cart starts from rest at a height of 20 m on a frictionless track. Calculate its speed (in m·s⁻¹) at the bottom of the track (g = 9,8 m·s⁻²; round to 2 decimal places).",
+                    "[Q5.4] Calculate the velocity (in m·s⁻¹) of the 2 kg cart when it reaches point B (10 m above the ground).",
                     "numeric",
                     "19.80",
                     [
-                        "Set Ep(top) + Ek(top) = Ep(bottom) + Ek(bottom): m·g·h + 0 = 0 + ½·m·v².",
-                        "v = √(2·g·h) = √(2 × 9,8 × 20) = √392."
+                        "By conservation of mechanical energy, E_mech(B) = 588 J = m·g·h_B + ½·m·v_B².",
+                        "588 = (2)(9,8)(10) + ½(2)v_B² → 588 = 196 + v_B² → v_B = √392 = 19,80 m·s⁻¹."
                     ],
                     "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• (Ep + Ek)_top = (Ep + Ek)_bottom (✓)\n"
-                    "• (50)(9,8)(20) + 0 = 0 + ½(50)v² (✓✓)\n"
-                    "• 9 800 = 25v² → v² = 392 → v = 19,80 m·s⁻¹ (✓)"
+                    "• (Ep + Ek)_A = (Ep + Ek)_B (✓)\n"
+                    "• 588 = (2)(9,8)(10) + ½(2)v_B² (✓✓)\n"
+                    "• 588 - 196 = v_B² → v_B = √392 = 19,80 m·s⁻¹ (✓)"
+                ),
+                (
+                    2,
+                    "[Q5.5] How does the mechanical energy at point C compare with point B? Write ONLY: GREATER THAN, LESS THAN, or EQUAL TO.",
+                    "text",
+                    "equal to",
+                    [
+                        "The track ABC is frictionless (isolated system).",
+                        "Mechanical energy is conserved everywhere along ABC."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• EQUAL TO (✓) — Reason: The surface is frictionless (isolated system), so total mechanical energy is conserved. (✓)"
                 )
             ]
         }
     ],
+
     # ==================== CHEMISTRY (PAPER 2) ====================
     "2. States of Matter & Kinetic Theory": [
         {
