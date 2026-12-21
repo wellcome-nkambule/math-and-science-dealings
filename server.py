@@ -13,8 +13,14 @@ from sympy.parsing.sympy_parser import parse_expr, standard_transformations, imp
 from past_papers_g11 import PAST_PAPERS_G11, EXAM_PAPERS_P1
 from past_papers_g11_math import PAST_PAPERS_MATH_G11, EXAM_PAPERS_MATH_G11
 from syllabus_g11 import TOPIC_VIDEOS
-from syllabus_g11 import TOPIC_VIDEOS
 from syllabus_g10 import TOPIC_VIDEOS_G10, TOPICS_DATA_G10
+from past_papers_g10 import PAST_PAPERS_G10, EXAM_PAPERS_G10
+from past_papers_g10_math import PAST_PAPERS_MATH_G10, EXAM_PAPERS_MATH_G10
+
+PAST_PAPERS_G11.update(PAST_PAPERS_G10)
+PAST_PAPERS_G11.update(PAST_PAPERS_MATH_G10)
+EXAM_PAPERS_G10.update(EXAM_PAPERS_MATH_G10)
+
 
 TOPIC_VIDEOS.update(TOPIC_VIDEOS_G10)
 
@@ -544,11 +550,12 @@ def login_or_register(payload: StudentLogin, db: Session = Depends(get_db)):
     return {"student_id": student.id, "name": student.name, "grade": student.grade}
 
 
-@app.get("/exam-papers/p1")
-def get_p1_exam_papers(db: Session = Depends(get_db)):
+@app.get("/exam-papers/{grade}")
+def get_exam_papers_by_grade(grade: int, db: Session = Depends(get_db)):
+    source_papers = EXAM_PAPERS_G10 if grade == 10 else EXAM_PAPERS_P1
     structured = {}
-    for topic_name, papers in EXAM_PAPERS_P1.items():
-        topic = db.query(Topic).filter(Topic.grade == 11, Topic.name == topic_name).first()
+    for topic_name, papers in source_papers.items():
+        topic = db.query(Topic).filter(Topic.grade == grade, Topic.name == topic_name).first()
         if not topic:
             continue
         paper_list = list()
