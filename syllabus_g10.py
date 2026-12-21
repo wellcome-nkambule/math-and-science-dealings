@@ -6,7 +6,7 @@ TOPIC_VIDEOS_G10 = {
     "2. Longitudinal Waves & Sound": "https://youtube.com",
     "3. Electromagnetic Radiation": "https://youtube.com",
     "4. Magnetism & Electrostatics": "https://youtube.com",
-    "5. Electric Circuits (G10)": "https://youtube.com",
+    "5. Electric Circuits": "https://youtube.com",
     "6. Vectors, Scalars & Motion in 1D": "https://youtube.com",
     "7. Mechanical Energy": "https://youtube.com",
     # Chemistry (Paper 2)
@@ -15,23 +15,24 @@ TOPIC_VIDEOS_G10 = {
     "3. The Atom & Periodic Table": "https://youtube.com",
     "4. Chemical Bonding": "https://youtube.com",
     "5. Physical & Chemical Change": "https://youtube.com",
-    "6. Quantitative Aspects (Moles G10)": "https://youtube.com",
+    "6. Quantitative Aspects (Moles)": "https://youtube.com",
     "7. Reactions in Aqueous Solution": "https://youtube.com",
     # Mathematics (Paper 1)
     "1. Algebraic Expressions": "https://youtube.com",
-    "2. Exponents (G10)": "https://youtube.com",
-    "3. Number Patterns (G10)": "https://youtube.com",
-    "4. Equations & Inequalities (G10)": "https://youtube.com",
-    "5. Functions & Graphs (G10)": "https://youtube.com",
+    "2. Exponents": "https://youtube.com",
+    "3. Number Patterns": "https://youtube.com",
+    "4. Equations & Inequalities": "https://youtube.com",
+    "5. Functions & Graphs": "https://youtube.com",
     "6. Finance & Growth": "https://youtube.com",
-    "7. Probability (G10)": "https://youtube.com",
+    "7. Probability": "https://youtube.com",
     # Mathematics (Paper 2)
-    "8. Trigonometry (G10)": "https://youtube.com",
-    "9. Analytical Geometry (G10)": "https://youtube.com",
-    "10. Euclidean Geometry (G10)": "https://youtube.com",
+    "8. Trigonometry": "https://youtube.com",
+    "9. Analytical Geometry": "https://youtube.com",
+    "10. Euclidean Geometry": "https://youtube.com",
     "11. Measurement": "https://youtube.com",
-    "12. Statistics (G10)": "https://youtube.com",
+    "12. Statistics": "https://youtube.com",
 }
+
 
 TOPICS_DATA_G10 = [
     # ==================== PHYSICAL SCIENCES (PAPER 1) ====================
@@ -75,7 +76,7 @@ TOPICS_DATA_G10 = [
           ["Use n = Q / qe.", "(3,2 × 10⁻¹⁸) / (1,6 × 10⁻¹⁹)."],
           "n = (3,2 × 10⁻¹⁸) / (1,6 × 10⁻¹⁹) = 20 electrons"),
      ]),
-    (10, "Physical Sciences", "5. Electric Circuits (G10)",
+    (10, "Physical Sciences", "5. Electric Circuits",
      "• Potential Difference: V = W / Q (in Volts) | Current: I = Q / Δt (in Amperes) | Resistance: R = V / I (in Ohms).\n• Series: Same current everywhere; Rs = R1 + R2 + ... (voltage divider).\n• Parallel: Same voltage across branches; 1/Rp = 1/R1 + 1/R2 + ... (current divider).",
      [
          (3, "A charge of 15 C passes a point in a wire in 3 s. Calculate the electric current in Amperes.", "numeric", "5",
