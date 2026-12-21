@@ -13,6 +13,11 @@ from sympy.parsing.sympy_parser import parse_expr, standard_transformations, imp
 from past_papers_g11 import PAST_PAPERS_G11, EXAM_PAPERS_P1
 from past_papers_g11_math import PAST_PAPERS_MATH_G11, EXAM_PAPERS_MATH_G11
 from syllabus_g11 import TOPIC_VIDEOS
+from syllabus_g11 import TOPIC_VIDEOS
+from syllabus_g10 import TOPIC_VIDEOS_G10, TOPICS_DATA_G10
+
+TOPIC_VIDEOS.update(TOPIC_VIDEOS_G10)
+
 
 PAST_PAPERS_G11.update(PAST_PAPERS_MATH_G11)
 EXAM_PAPERS_P1.update(EXAM_PAPERS_MATH_G11)
@@ -389,6 +394,7 @@ def seed_sample_questions():
                   "x̄ - σ = 60 - 8 = 52"),
              ]),
         ]
+        topics_data.extend(TOPICS_DATA_G10)
 
         for grade, subj, tname, notes, questions in topics_data:
             video_url = TOPIC_VIDEOS.get(tname, "")
