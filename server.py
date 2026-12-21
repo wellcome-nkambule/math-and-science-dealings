@@ -12,11 +12,10 @@ from sympy.parsing.sympy_parser import parse_expr, standard_transformations, imp
 
 from past_papers_g11 import PAST_PAPERS_G11, EXAM_PAPERS_P1
 from past_papers_g11_math import PAST_PAPERS_MATH_G11, EXAM_PAPERS_MATH_G11
+from syllabus_g11 import TOPIC_VIDEOS
 
 PAST_PAPERS_G11.update(PAST_PAPERS_MATH_G11)
 EXAM_PAPERS_P1.update(EXAM_PAPERS_MATH_G11)
-
-
 
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./math_science_dealings.db")
 if DATABASE_URL.startswith("postgres://"):
@@ -50,6 +49,7 @@ class Topic(Base):
     subject = Column(String, nullable=False)
     name = Column(String, nullable=False)
     notes = Column(String, default="")
+    youtube_url = Column(String, default="")
 
 
 class Question(Base):
@@ -75,11 +75,15 @@ class StudentMastery(Base):
 
 
 Base.metadata.create_all(bind=engine)
-try:
-    with engine.begin() as conn:
-        conn.execute(text("ALTER TABLE topics ADD COLUMN notes VARCHAR DEFAULT '';"))
-except Exception:
-    pass
+for col_sql in [
+    "ALTER TABLE topics ADD COLUMN notes VARCHAR DEFAULT '';",
+    "ALTER TABLE topics ADD COLUMN youtube_url VARCHAR DEFAULT '';",
+]:
+    try:
+        with engine.begin() as conn:
+            conn.execute(text(col_sql))
+    except Exception:
+        pass
 
 
 def get_db():
@@ -229,7 +233,6 @@ def seed_sample_questions():
                   ["This metal acts as a reducing agent to replace gold in solution.", "Its chemical symbol is Zn."],
                   "Zinc (Zn)"),
              ]),
-
             # ==================== MATHEMATICS (PAPER 1) ====================
             (11, "Mathematics (Paper 1)", "1. Exponents and Surds",
              "• Laws of Exponents: a^m · a^n = a^(m+n) | a^m / a^n = a^(m-n) | (a^m)^n = a^(mn) | a^(-n) = 1/a^n | a^(m/n) = ⁿ√(a^m).\n• Surds: √(a·b) = √a · √b | √(a/b) = √a / √b (for a, b ≥ 0).\n• Surd Equations: Isolate the radical on one side, square both sides, and ALWAYS check answers in the original equation to reject extraneous roots.",
@@ -317,7 +320,6 @@ def seed_sample_questions():
                   ["For mutually exclusive events, P(A and B) = 0.", "Add P(A) + P(B)."],
                   "P(A or B) = 0,35 + 0,45 = 0,80"),
              ]),
-
             # ==================== MATHEMATICS (PAPER 2) ====================
             (11, "Mathematics (Paper 2)", "7. Analytical Geometry",
              "• Distance: d = √[(x₂ - x₁)² + (y₂ - y₁)²].\n• Midpoint: M = ((x₁ + x₂)/2 ; (y₁ + y₂)/2).\n• Gradient: m = (y₂ - y₁) / (x₂ - x₁). Parallel: m₁ = m₂ | Perpendicular: m₁ × m₂ = -1.\n• Angle of Inclination (θ): tan(θ) = m (if m < 0, θ = 180° + tan⁻¹(m)).",
@@ -386,17 +388,18 @@ def seed_sample_questions():
                   ["One standard deviation below the mean is x̄ - σ.", "60 - 8."],
                   "x̄ - σ = 60 - 8 = 52"),
              ]),
-
         ]
 
         for grade, subj, tname, notes, questions in topics_data:
+            video_url = TOPIC_VIDEOS.get(tname, "")
             topic = db.query(Topic).filter(Topic.grade == grade, Topic.subject == subj, Topic.name == tname).first()
             if not topic:
-                topic = Topic(grade=grade, subject=subj, name=tname, notes=notes)
+                topic = Topic(grade=grade, subject=subj, name=tname, notes=notes, youtube_url=video_url)
                 db.add(topic)
                 db.flush()
             else:
                 topic.notes = notes
+                topic.youtube_url = video_url
 
             all_questions = questions + PAST_PAPERS_G11.get(tname, [])
             valid_prompts = {prompt for _, prompt, _, _, _, _ in all_questions}
@@ -535,7 +538,6 @@ def login_or_register(payload: StudentLogin, db: Session = Depends(get_db)):
     return {"student_id": student.id, "name": student.name, "grade": student.grade}
 
 
-
 @app.get("/exam-papers/p1")
 def get_p1_exam_papers(db: Session = Depends(get_db)):
     structured = {}
@@ -568,10 +570,16 @@ def get_p1_exam_papers(db: Session = Depends(get_db)):
         }
     return {"papers_by_topic": structured}
 
+
 @app.get("/topics/{grade}")
 def list_topics(grade: int, db: Session = Depends(get_db)):
     topics = db.query(Topic).filter(Topic.grade == grade).order_by(Topic.id).all()
-    return {"topics": [{"id": t.id, "subject": t.subject, "name": t.name} for t in topics]}
+    return {
+        "topics": [
+            {"id": t.id, "subject": t.subject, "name": t.name, "youtube_url": t.youtube_url}
+            for t in topics
+        ]
+    }
 
 
 @app.get("/practice/student/{student_id}")
@@ -609,6 +617,7 @@ def get_student_question(student_id: int, exclude_id: int | None = None, topic_i
         "subject": chosen_topic.subject,
         "topic_name": chosen_topic.name,
         "topic_notes": chosen_topic.notes,
+        "topic_youtube_url": chosen_topic.youtube_url,
         "current_mastery": round(lowest * 100),
         "question_id": q.id,
         "marks": q.marks,
@@ -688,16 +697,14 @@ def admin_student_progress(pin: str, db: Session = Depends(get_db)):
         student = db.query(Student).filter(Student.id == r.student_id).first()
         topic = db.query(Topic).filter(Topic.id == r.topic_id).first()
         if student and topic:
-            results.append(
-                {
-                    "student_name": student.name,
-                    "phone": student.phone,
-                    "grade": student.grade,
-                    "subject": topic.subject,
-                    "topic_name": topic.name,
-                    "mastery_percent": round(r.mastery_score * 100),
-                    "attempts": r.attempts,
-                    "updated_at": r.updated_at.isoformat() if r.updated_at else None,
-                }
-            )
+            results.append({
+                "student_name": student.name,
+                "phone": student.phone,
+                "grade": student.grade,
+                "subject": topic.subject,
+                "topic_name": topic.name,
+                "mastery_percent": round(r.mastery_score * 100),
+                "attempts": r.attempts,
+                "updated_at": r.updated_at.isoformat() if r.updated_at else None,
+            })
     return {"progress": results}
