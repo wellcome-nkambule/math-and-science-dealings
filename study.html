@@ -158,6 +158,7 @@
       .cartoon-rocket { width: 85px; }
       .cartoon-walker { width: 92px; }
     }
+
     .brand-header { text-align: center; margin-bottom: 6px; }
     .brand-title {
       margin: 0;
@@ -169,7 +170,6 @@
       -webkit-text-fill-color: transparent;
     }
     .brand-sub { margin: 4px 0 0 0; font-size: 13px; font-weight: 600; color: #cbd5e1; }
-
     .card {
       background: rgba(30, 41, 59, 0.92);
       backdrop-filter: blur(8px);
@@ -384,6 +384,7 @@
       <circle cx="55" cy="50" r="2" fill="#091326"/>
       <path d="M46 56 Q50 60 54 56" stroke="#091326" stroke-width="2.2" stroke-linecap="round"/>
     </svg>
+
     <svg class="doodle slow" style="top: 47%; left: 2.5%; width: 115px;" viewBox="0 0 120 120" fill="none">
       <path d="M28 24 V65 C28 86 44 100 60 100 C76 100 92 86 92 65 V24 H70 V63 C70 73 66 79 60 79 C54 79 50 73 50 63 V24 H28 Z" fill="#f43f5e" stroke="#fda4af" stroke-width="3.5"/>
       <rect x="28" y="24" width="22" height="17" rx="2" fill="#f8fafc"/>
@@ -514,7 +515,7 @@
     </div>
 
     <div id="syllabusCard" class="card" style="display:none;">
-      <span class="badge">🎬 Grade 11 Full CAPS Video Syllabus</span>
+      <span id="syllabusBadge" class="badge">🎬 Grade 11 Full CAPS Video Syllabus</span>
       <p style="font-size:13px; color:#cbd5e1; margin-top:8px;">Tap any topic below to watch the full video lesson on our YouTube channel before practicing past papers.</p>
       <div id="syllabusContainer"></div>
     </div>
@@ -597,6 +598,7 @@
   </div>
   <script>
     let studentId = null;
+    let studentGrade = 11;
     let currentQ = null;
     let hintStep = 0;
     let p1PapersData = {};
@@ -628,10 +630,10 @@
       if (isExam) {
         activeExamPaperType = mode;
         const badgeMap = {
-          p1: '⚡ Grade 11 Physics • Paper 1 Exam Simulator',
-          p2: '🧪 Grade 11 Chemistry • Paper 2 Exam Simulator',
-          math1: '📐 Grade 11 Mathematics • Paper 1 Exam Simulator',
-          math2: '📊 Grade 11 Mathematics • Paper 2 Exam Simulator'
+          p1: `⚡ Grade ${studentGrade} Physics • Paper 1 Exam Simulator`,
+          p2: `🧪 Grade ${studentGrade} Chemistry • Paper 2 Exam Simulator`,
+          math1: `📐 Grade ${studentGrade} Mathematics • Paper 1 Exam Simulator`,
+          math2: `📊 Grade ${studentGrade} Mathematics • Paper 2 Exam Simulator`
         };
         document.getElementById('examBadge').textContent = badgeMap[mode];
         populateExamTopics();
@@ -651,14 +653,16 @@
       });
       const data = await res.json();
       studentId = data.student_id;
+      studentGrade = grade;
 
       document.getElementById('loginCard').style.display = 'none';
       document.getElementById('modeSwitcher').style.display = 'flex';
       document.getElementById('practiceCard').style.display = 'block';
+      document.getElementById('syllabusBadge').textContent = `🎬 Grade ${grade} Full CAPS Video Syllabus`;
 
       await loadTopics(grade);
       await loadNextQuestion();
-      await loadExamPapersP1();
+      await loadExamPapersP1(grade);
     }
 
     async function loadTopics(grade) {
@@ -720,6 +724,7 @@
         container.appendChild(section);
       });
     }
+
     function changeTopic() {
       loadNextQuestion();
     }
@@ -747,7 +752,6 @@
       document.getElementById('resultBox').innerHTML = '';
       document.getElementById('answerInput').value = '';
     }
-
     async function loadHint() {
       if (!currentQ) return;
       hintStep += 1;
@@ -802,8 +806,8 @@
       resBox.appendChild(box);
     }
 
-    async function loadExamPapersP1() {
-      const res = await fetch('/exam-papers/p1');
+    async function loadExamPapersP1(grade) {
+      const res = await fetch(`/exam-papers/${grade}`);
       const data = await res.json();
       p1PapersData = data.papers_by_topic || {};
       populateExamTopics();
