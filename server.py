@@ -707,4 +707,3 @@ def admin_student_progress(pin: str, db: Session = Depends(get_db)):
                 "attempts": r.attempts,
                 "updated_at": r.updated_at.isoformat() if r.updated_at else None,
             })
-    return {"progress": results}
