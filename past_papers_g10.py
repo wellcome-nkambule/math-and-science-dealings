@@ -2,7 +2,7 @@
 
 EXAM_PAPERS_G10 = {
     # ==================== PHYSICS (PAPER 1) ====================
-        "1. Transverse Pulses & Waves": [
+    "1. Transverse Pulses & Waves": [
         {
             "paper_id": "g10_phys_wav_2021",
             "title": "Grade 10 Paper 1 (Q2 - Slinky Spring Transverse Wave Profile [12 Marks])",
@@ -114,80 +114,6 @@ EXAM_PAPERS_G10 = {
             "image_url": "/static/papers/g10_phys_wav_2022.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                {
-                    "paper_id": "g10_phys_wav_2023",
-                    "title": "Grade 10 Paper 1 (Q6 - Transverse Wave f = 30 Hz, 4 m & 2,25 m [12 Marks])",
-                    "image_url": "/static/papers/g10_phys_wav_2023.png",
-                    "youtube_url": "https://youtube.com",
-                    "questions": [
-                        (
-                            2,
-                            "[Q6.1] Define the term 'transverse wave'.",
-                            "text",
-                            "perpendicular",
-                            [
-                                "Compare particle vibration direction to the direction of wave propagation.",
-                                "Include 'perpendicular'."
-                            ],
-                            "STEP-BY-STEP MEMO [2 marks]:\n"
-                            "• Definition: A wave in which the particles of the medium vibrate at right angles (perpendicular) to the direction of propagation of the wave. (✓✓)"
-                        ),
-                        (
-                            3,
-                            "[Q6.2] Label points A, B, and C in order (separate with commas).",
-                            "text",
-                            "trough, wavelength, crest",
-                            [
-                                "A is at the bottom of a wave; B spans between two consecutive crests; C is at the top peak.",
-                                "Trough, wavelength, crest."
-                            ],
-                            "STEP-BY-STEP MEMO [3 marks]:\n"
-                            "• A: Trough (✓)\n"
-                            "• B: Wavelength (✓)\n"
-                            "• C: Crest (✓)"
-                        ),
-                        (
-                            2,
-                            "[Q6.3] How much time (in s) has lapsed while the wave moved from R to T (f = 30 Hz)? (Round to 3 decimal places).",
-                            "numeric",
-                            "0.033",
-                            [
-                                "From R to T is 1 complete wavelength, so the time taken equals 1 period (T = 1 / f).",
-                                "T = 1 / 30 = 0,033 s."
-                            ],
-                            "STEP-BY-STEP MEMO [2 marks]:\n"
-                            "• R to T is 1 complete wave, so Δt = T = 1 / f (✓)\n"
-                            "• Δt = 1 / 30 = 0,033 s (0,03 s) (✓)"
-                        ),
-                        (
-                            2,
-                            "[Q6.4] Are points R and S on the wave in phase? Answer YES or NO.",
-                            "text",
-                            "no",
-                            [
-                                "At R the wave is moving upwards into a crest; at S the wave is moving downwards into a trough.",
-                                "No — they are moving in opposite directions (180° out of phase)."
-                            ],
-                            "STEP-BY-STEP MEMO [2 marks]:\n"
-                            "• No (✓) — Reason: Although both are on the rest position, R is moving upwards while S is moving downwards (they are not moving in the same direction / separated by ½λ). (✓)"
-                        ),
-                        (
-                            3,
-                            "[Q6.5] Calculate the speed (in m·s⁻¹) of the wave (f = 30 Hz, wavelength = 4 m).",
-                            "numeric",
-                            "120",
-                            [
-                                "From the diagram, the distance between two consecutive troughs is λ = 4 m.",
-                                "Use v = f · λ = 30 × 4 = 120 m·s⁻¹."
-                            ],
-                            "STEP-BY-STEP MEMO [3 marks]:\n"
-                            "• v = f · λ (✓)\n"
-                            "• v = (30)(4) (✓)\n"
-                            "• v = 120 m·s⁻¹ (✓)"
-                        )
-                    ]
-                }
-
                 (
                     2,
                     "[Q2.1] Define a 'transverse wave'.",
@@ -292,91 +218,89 @@ EXAM_PAPERS_G10 = {
                     "• v = 3 m·s⁻¹ (✓)"
                 )
             ]
+        },
+        {
+            "paper_id": "g10_phys_wav_2023",
+            "title": "Grade 10 Paper 1 (Q6 - Transverse Wave f = 30 Hz, 4 m & 2,25 m [12 Marks])",
+            "image_url": "/static/papers/g10_phys_wav_2023.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q6.1] Define the term 'transverse wave'.",
+                    "text",
+                    "perpendicular",
+                    [
+                        "Compare particle vibration direction to the direction of wave propagation.",
+                        "Include 'perpendicular'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: A wave in which the particles of the medium vibrate at right angles (perpendicular) to the direction of propagation of the wave. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q6.2] Label points A, B, and C in order (separate with commas).",
+                    "text",
+                    "trough, wavelength, crest",
+                    [
+                        "A is at the bottom of a wave; B spans between two consecutive crests; C is at the top peak.",
+                        "Trough, wavelength, crest."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• A: Trough (✓)\n"
+                    "• B: Wavelength (✓)\n"
+                    "• C: Crest (✓)"
+                ),
+                (
+                    2,
+                    "[Q6.3] How much time (in s) has lapsed while the wave moved from R to T (f = 30 Hz)? (Round to 3 decimal places).",
+                    "numeric",
+                    "0.033",
+                    [
+                        "From R to T is 1 complete wavelength, so the time taken equals 1 period (T = 1 / f).",
+                        "T = 1 / 30 = 0,033 s."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• R to T is 1 complete wave, so Δt = T = 1 / f (✓)\n"
+                    "• Δt = 1 / 30 = 0,033 s (0,03 s) (✓)"
+                ),
+                (
+                    2,
+                    "[Q6.4] Are points R and S on the wave in phase? Answer YES or NO.",
+                    "text",
+                    "no",
+                    [
+                        "At R the wave is moving upwards into a crest; at S the wave is moving downwards into a trough.",
+                        "No — they are moving in opposite directions (180° out of phase)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• No (✓) — Reason: Although both are on the rest position, R is moving upwards while S is moving downwards (they are not moving in the same direction / separated by ½λ). (✓)"
+                ),
+                (
+                    3,
+                    "[Q6.5] Calculate the speed (in m·s⁻¹) of the wave (f = 30 Hz, wavelength = 4 m).",
+                    "numeric",
+                    "120",
+                    [
+                        "From the diagram, the distance between two consecutive troughs is λ = 4 m.",
+                        "Use v = f · λ = 30 × 4 = 120 m·s⁻¹."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• v = f · λ (✓)\n"
+                    "• v = (30)(4) (✓)\n"
+                    "• v = 120 m·s⁻¹ (✓)"
+                )
+            ]
         }
     ],
 
-    "3. Electromagnetic Radiation": [
+            "3. Electromagnetic Radiation": [
         {
             "paper_id": "g10_phys_em_2021",
             "title": "Grade 10 Paper 1 (Q3 - Electromagnetic Spectrum & 700 nm Photon [11 Marks])",
             "image_url": "/static/papers/g10_phys_em_2021.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                {
-                    "paper_id": "g10_phys_em_2022",
-                    "title": "Grade 10 Paper 1 (Q5 - Electromagnetic Spectrum Table A–D & Microwaves [13 Marks])",
-                    "image_url": "/static/papers/g10_phys_em_2022.png",
-                    "youtube_url": "https://youtube.com",
-                    "questions": [
-                        (
-                            2,
-                            "[Q5.1] Define the term 'photon'.",
-                            "text",
-                            "packet of energy",
-                            [
-                                "Think about light/EM radiation behaving as discrete particles.",
-                                "Include 'a packet of energy found in light / electromagnetic radiation'."
-                            ],
-                            "STEP-BY-STEP MEMO [2 marks]:\n"
-                            "• Definition: A photon is a packet of energy (quantum of electromagnetic energy). (✓✓)"
-                        ),
-                        (
-                            4,
-                            "[Q5.2] Identify the four types of electromagnetic waves represented by A, B, C, and D in order (separate with commas).",
-                            "text",
-                            "microwaves, visible light, ultraviolet, gamma rays",
-                            [
-                                "A is between Radio waves and Infrared; B and C are between Infrared and X-rays; D is above X-rays.",
-                                "Microwaves, visible light, ultraviolet, gamma rays."
-                            ],
-                            "STEP-BY-STEP MEMO [4 marks]:\n"
-                            "• A: Microwaves (✓)\n"
-                            "• B: Visible light (✓)\n"
-                            "• C: Ultraviolet (UV) rays (✓)\n"
-                            "• D: Gamma rays (✓)"
-                        ),
-                        (
-                            1,
-                            "[Q5.3] Give ONE medical use of X-rays.",
-                            "text",
-                            "imaging broken bones",
-                            [
-                                "Think of hospital scans used to inspect fractures or teeth.",
-                                "Imaging broken bones / checking for bone fractures / dental X-rays."
-                            ],
-                            "STEP-BY-STEP MEMO [1 mark]:\n"
-                            "• To take images of broken bones / skeletal fractures (or dental imaging / detecting lung diseases). (✓)"
-                        ),
-                        (
-                            3,
-                            "[Q5.4] Which has a greater penetrating ability: RADIO WAVES or INFRARED RAYS?",
-                            "text",
-                            "infrared rays",
-                            [
-                                "Higher frequency means higher photon energy (E = h·f) and greater penetrating ability.",
-                                "Infrared rays have a higher frequency than radio waves."
-                            ],
-                            "STEP-BY-STEP MEMO [3 marks]:\n"
-                            "• Infrared rays (✓)\n"
-                            "• Reason: Infrared rays have a higher frequency (shorter wavelength) than radio waves, so their photons carry more energy (E = h·f). (✓✓)"
-                        ),
-                        (
-                            3,
-                            "[Q5.5] Calculate the energy (in J) of a photon of microwaves with a frequency of 3,2 × 10¹⁰ Hz (enter like 2.12e-23).",
-                            "numeric",
-                            "2.12e-23",
-                            [
-                                "Use E = h · f with h = 6,63 × 10⁻³⁴ J·s and f = 3,2 × 10¹⁰ Hz.",
-                                "E = (6,63 × 10⁻³⁴)(3,2 × 10¹⁰) = 2,12 × 10⁻²³ J."
-                            ],
-                            "STEP-BY-STEP MEMO [3 marks]:\n"
-                            "• E = h · f (✓)\n"
-                            "• E = (6,63 × 10⁻³⁴)(3,2 × 10¹⁰) (✓)\n"
-                            "• E = 2,12 × 10⁻²³ J (✓)"
-                        )
-                    ]
-                }
-
                 (
                     1,
                     "[Q3.1] How is an electromagnetic wave created?",
@@ -430,90 +354,91 @@ EXAM_PAPERS_G10 = {
                     "• f = 4,29 × 10¹⁴ Hz (✓)"
                 )
             ]
+        },
+        {
+            "paper_id": "g10_phys_em_2022",
+            "title": "Grade 10 Paper 1 (Q5 - Electromagnetic Spectrum Table A–D & Microwaves [13 Marks])",
+            "image_url": "/static/papers/g10_phys_em_2022.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q5.1] Define the term 'photon'.",
+                    "text",
+                    "packet of energy",
+                    [
+                        "Think about light/EM radiation behaving as discrete particles.",
+                        "Include 'a packet of energy found in light / electromagnetic radiation'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: A photon is a packet of energy (quantum of electromagnetic energy). (✓✓)"
+                ),
+                (
+                    4,
+                    "[Q5.2] Identify the four types of electromagnetic waves represented by A, B, C, and D in order (separate with commas).",
+                    "text",
+                    "microwaves, visible light, ultraviolet, gamma rays",
+                    [
+                        "A is between Radio waves and Infrared; B and C are between Infrared and X-rays; D is above X-rays.",
+                        "Microwaves, visible light, ultraviolet, gamma rays."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• A: Microwaves (✓)\n"
+                    "• B: Visible light (✓)\n"
+                    "• C: Ultraviolet (UV) rays (✓)\n"
+                    "• D: Gamma rays (✓)"
+                ),
+                (
+                    1,
+                    "[Q5.3] Give ONE medical use of X-rays.",
+                    "text",
+                    "imaging broken bones",
+                    [
+                        "Think of hospital scans used to inspect fractures or teeth.",
+                        "Imaging broken bones / checking for bone fractures / dental X-rays."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• To take images of broken bones / skeletal fractures (or dental imaging / detecting lung diseases). (✓)"
+                ),
+                (
+                    3,
+                    "[Q5.4] Which has a greater penetrating ability: RADIO WAVES or INFRARED RAYS?",
+                    "text",
+                    "infrared rays",
+                    [
+                        "Higher frequency means higher photon energy (E = h·f) and greater penetrating ability.",
+                        "Infrared rays have a higher frequency than radio waves."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Infrared rays (✓)\n"
+                    "• Reason: Infrared rays have a higher frequency (shorter wavelength) than radio waves, so their photons carry more energy (E = h·f). (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q5.5] Calculate the energy (in J) of a photon of microwaves with a frequency of 3,2 × 10¹⁰ Hz (enter like 2.12e-23).",
+                    "numeric",
+                    "2.12e-23",
+                    [
+                        "Use E = h · f with h = 6,63 × 10⁻³⁴ J·s and f = 3,2 × 10¹⁰ Hz.",
+                        "E = (6,63 × 10⁻³⁴)(3,2 × 10¹⁰) = 2,12 × 10⁻²³ J."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• E = h · f (✓)\n"
+                    "• E = (6,63 × 10⁻³⁴)(3,2 × 10¹⁰) (✓)\n"
+                    "• E = 2,12 × 10⁻²³ J (✓)"
+                )
+            ]
         }
     ],
 
-    "4. Magnetism & Electrostatics": [
+
+        "4. Magnetism & Electrostatics": [
         {
             "paper_id": "g10_phys_elec_2021",
             "title": "Grade 10 Paper 1 (Q3 - Spheres P [-4 nC] & T [+6 nC] Contact [16 Marks])",
             "image_url": "/static/papers/g10_phys_elec_2021.png",
             "youtube_url": "https://youtube.com",
             "questions": [
-                {
-                    "paper_id": "g10_phys_elec_2022",
-                    "title": "Grade 10 Paper 1 (Q6 - Spheres A [+5 × 10⁻⁹ C] & B [-2 × 10⁻⁹ C] Contact [13 Marks])",
-                    "image_url": "/static/papers/g10_phys_elec_2022.png",
-                    "youtube_url": "https://youtube.com",
-                    "questions": [
-                        (
-                            2,
-                            "[Q6.1] State the Principle of Conservation of Charge in words.",
-                            "text",
-                            "net charge of an isolated system remains constant",
-                            [
-                                "Describe what happens to the total/net charge in an isolated system.",
-                                "Include 'net charge of an isolated system remains constant'."
-                            ],
-                            "STEP-BY-STEP MEMO [2 marks]:\n"
-                            "• Principle of Conservation of Charge: The net charge of an isolated system remains constant during any physical process. (✓✓)"
-                        ),
-                        (
-                            2,
-                            "[Q6.2] Which sphere, A or B, will gain electrons when they touch?",
-                            "text",
-                            "a",
-                            [
-                                "Sphere A is positively charged (electron-deficient), while Sphere B has excess electrons.",
-                                "Sphere A gains electrons from negatively charged Sphere B."
-                            ],
-                            "STEP-BY-STEP MEMO [2 marks]:\n"
-                            "• Sphere A (✓) — Motivation: Sphere A is positively charged (has a shortage/deficiency of electrons), so electrons flow from negatively charged Sphere B onto Sphere A. (✓)"
-                        ),
-                        (
-                            2,
-                            "[Q6.3.1] Calculate the net charge (in C) of the two spheres during contact (enter like 3e-9).",
-                            "numeric",
-                            "3e-9",
-                            [
-                                "Add the charges: Q_net = Q_A + Q_B = (+5 × 10⁻⁹) + (-2 × 10⁻⁹).",
-                                "3 × 10⁻⁹ C."
-                            ],
-                            "STEP-BY-STEP MEMO [2 marks]:\n"
-                            "• Q_net = Q_A + Q_B = (+5 × 10⁻⁹) + (-2 × 10⁻⁹) (✓)\n"
-                            "• = +3 × 10⁻⁹ C (✓)"
-                        ),
-                        (
-                            3,
-                            "[Q6.3.2] Calculate the charge (in C) on each sphere after they have separated again (enter like 1.5e-9).",
-                            "numeric",
-                            "1.5e-9",
-                            [
-                                "Use Q_new = (Q_A + Q_B) / 2 = (3 × 10⁻⁹) / 2.",
-                                "1,5 × 10⁻⁹ C."
-                            ],
-                            "STEP-BY-STEP MEMO [3 marks]:\n"
-                            "• Q_new = (Q_A + Q_B) / 2 (✓)\n"
-                            "• = (3 × 10⁻⁹) / 2 (✓)\n"
-                            "• = +1,5 × 10⁻⁹ C (✓)"
-                        ),
-                        (
-                            4,
-                            "[Q6.3.3] Calculate the number of electrons transferred during contact (enter like 2.19e10).",
-                            "numeric",
-                            "2.19e10",
-                            [
-                                "Find ΔQ = |Q_final - Q_initial| = |1,5 × 10⁻⁹ - (-2 × 10⁻⁹)| = 3,5 × 10⁻⁹ C.",
-                                "Divide by qe: n = (3,5 × 10⁻⁹) / (1,6 × 10⁻¹⁹) = 2,19 × 10¹⁰ electrons."
-                            ],
-                            "STEP-BY-STEP MEMO [4 marks]:\n"
-                            "• ΔQ = Q_f - Q_i = 1,5 × 10⁻⁹ - (-2 × 10⁻⁹) = 3,5 × 10⁻⁹ C (✓)\n"
-                            "• n = ΔQ / qe = (3,5 × 10⁻⁹) / (1,6 × 10⁻¹⁹) (✓✓)\n"
-                            "• n = 2,19 × 10¹⁰ electrons (✓)"
-                        )
-                    ]
-                }
-
                 (
                     2,
                     "[Q3.1] State the principle of conservation of charge in words.",
@@ -594,8 +519,156 @@ EXAM_PAPERS_G10 = {
                     "• Reason: Sphere P was negatively charged (had an excess of electrons) and became less negative/positive by losing electrons to positively charged Sphere T. (✓✓)"
                 )
             ]
-        }
-    ],
+        },
+        {
+            "paper_id": "g10_phys_elec_2022",
+            "title": "Grade 10 Paper 1 (Q6 - Spheres A [+5 × 10⁻⁹ C] & B [-2 × 10⁻⁹ C] Contact [13 Marks])",
+            "image_url": "/static/papers/g10_phys_elec_2022.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q6.1] State the Principle of Conservation of Charge in words.",
+                    "text",
+                    "net charge of an isolated system remains constant",
+                    [
+                        "Describe what happens to the total/net charge in an isolated system.",
+                        "Include 'net charge of an isolated system remains constant'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Principle of Conservation of Charge: The net charge of an isolated system remains constant during any physical process. (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q6.2] Which sphere, A or B, will gain electrons when they touch?",
+                    "text",
+                    "a",
+                    [
+                        "Sphere A is positively charged (electron-deficient), while Sphere B has excess electrons.",
+                        "Sphere A gains electrons from negatively charged Sphere B."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Sphere A (✓) — Motivation: Sphere A is positively charged (has a shortage/deficiency of electrons), so electrons flow from negatively charged Sphere B onto Sphere A. (✓)"
+                ),
+                (
+                    2,
+                    "[Q6.3.1] Calculate the net charge (in C) of the two spheres during contact (enter like 3e-9).",
+                    "numeric",
+                    "3e-9",
+                    [
+                        "Add the charges: Q_net = Q_A + Q_B = (+5 × 10⁻⁹) + (-2 × 10⁻⁹).",
+                        "3 × 10⁻⁹ C."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Q_net = Q_A + Q_B = (+5 × 10⁻⁹) + (-2 × 10⁻⁹) (✓)\n"
+                    "• = +3 × 10⁻⁹ C (✓)"
+                ),
+                (
+                    3,
+                    "[Q6.3.2] Calculate the charge (in C) on each sphere after they have separated again (enter like 1.5e-9).",
+                    "numeric",
+                    "1.5e-9",
+                    [
+                        "Use Q_new = (Q_A + Q_B) / 2 = (3 × 10⁻⁹) / 2.",
+                        "1,5 × 10⁻⁹ C."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Q_new = (Q_A + Q_B) / 2 (✓)\n"
+                    "• = (3 × 10⁻⁹) / 2 (✓)\n"
+                    "• = +1,5 × 10⁻⁹ C (✓)"
+                ),
+                (
+                    4,
+                    "[Q6.3.3] Calculate the number of electrons transferred during contact (enter like 2.19e10).",
+                    "numeric",
+                    "2.19e10",
+                    [
+                        "Find ΔQ = |Q_final - Q_initial| = |1,5 × 10⁻⁹ - (-2 × 10⁻⁹)| = 3,5 × 10⁻⁹ C.",
+                        "Divide by qe: n = (3,5 × 10⁻⁹) / (1,6 × 10⁻¹⁹) = 2,19 × 10¹⁰ electrons."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• ΔQ = Q_f - Q_i = 1,5 × 10⁻⁹ - (-2 × 10⁻⁹) = 3,5 × 10⁻⁹ C (✓)\n"
+                    "• n = ΔQ / qe = (3,5 × 10⁻⁹) / (1,6 × 10⁻¹⁹) (✓✓)\n"
+                    "• n = 2,19 × 10¹⁰ electrons (✓)"
+                )
+            ]
+        },
+            {
+                "paper_id": "g10_phys_elec_2023",
+                "title": "Grade 10 Paper 1 (Q7 - Suspended Spheres A [+2 nC] & B [Neutral] [12 Marks])",
+                "image_url": "/static/papers/g10_phys_elec_2023.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q7.1] Explain what is meant by 'neutral charge'.",
+                        "text",
+                        "equal number of protons and electrons",
+                        [
+                            "Compare the number of positive charges (protons) and negative charges (electrons).",
+                            "Include 'equal number of protons and electrons'."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Explanation: An object is electrically neutral when it has an equal number of protons (positive charges) and electrons (negative charges), so its net charge is zero. (✓✓)"
+                    ),
+                    (
+                        2,
+                        "[Q7.2] State the principle of conservation of charge in words.",
+                        "text",
+                        "net charge of an isolated system remains constant",
+                        [
+                            "Describe what happens to the net charge in an isolated system.",
+                            "Include 'net charge of an isolated system remains constant'."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Principle of Conservation of Charge: The net charge of an isolated system remains constant during any physical process. (✓✓)"
+                    ),
+                    (
+                        2,
+                        "[Q7.3] Briefly explain how the neutral sphere B is attracted to positively charged sphere A (mention polarisation).",
+                        "text",
+                        "polarisation",
+                        [
+                            "Positive sphere A attracts the free electrons in B toward the near side, leaving the far side positive.",
+                            "This charge separation is called polarisation."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Polarisation occurs: electrons in neutral sphere B are attracted towards positively charged sphere A, making the side of B closest to A negatively charged and the far side positively charged. (✓)\n"
+                        "• Because the negative side of B is closer to A than the positive side, the attractive force is stronger than the repulsive force, pulling B towards A. (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q7.4] Sphere B ends up with an excess of 20 electrons. Calculate the magnitude of the charge (in C) on sphere B (enter like 3.2e-18).",
+                        "numeric",
+                        "3.2e-18",
+                        [
+                            "Use Q = n · qe with n = 20 and qe = 1,6 × 10⁻¹⁹ C.",
+                            "20 × (1,6 × 10⁻¹⁹) = 3,2 × 10⁻¹⁸ C."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• Q = n · qe (✓)\n"
+                        "• Q = (20)(1,6 × 10⁻¹⁹) (✓)\n"
+                        "• Q = 3,2 × 10⁻¹⁸ C (magnitude; actual charge is -3,2 × 10⁻¹⁸ C) (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q7.5] Calculate the charge (in C) on each sphere after they have separated (using A = +2 nC and B = 0 C before contact; enter like 1e-9).",
+                        "numeric",
+                        "1e-9",
+                        [
+                            "Using conservation of charge for identical spheres initially at +2 nC and 0 C: Q_new = (+2 × 10⁻⁹ + 0) / 2.",
+                            "Note: If using Q_B = -3,2 × 10⁻¹⁸ C after contact, each sphere carries -3,2 × 10⁻¹⁸ C (since identical spheres share charge equally)."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• Method 1 (from initial values Q_A = +2 × 10⁻⁹ C, Q_B = 0 C):\n"
+                        "  Q_new = (Q_A + Q_B) / 2 = (+2 × 10⁻⁹ + 0) / 2 = +1 × 10⁻⁹ C (+1 nC) (✓✓✓)\n"
+                        "• Method 2 (using Q7.4 excess 20 electrons on B after separation): Since identical spheres share charge equally upon separation, both sphere A and sphere B carry -3,2 × 10⁻¹⁸ C."
+                    )
+                ]
+            }
+
+        ],
+
 
         "5. Electric Circuits": [
         {
@@ -659,8 +732,129 @@ EXAM_PAPERS_G10 = {
                     "• V_parallel = 18 V (✓)"
                 )
             ]
-        }
-    ],
+        },
+            {
+                "paper_id": "g10_phys_circ_2022",
+                "title": "Grade 10 Paper 1 (Q7 - 12 V Battery, 3 Ω Series & 5 Ω Parallel Circuit)",
+                "image_url": "/static/papers/g10_phys_circ_2022.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q7.1] Define the term 'potential difference'.",
+                        "text",
+                        "work done per unit positive charge",
+                        [
+                            "Use V = W / Q as a guide.",
+                            "Include 'work done per unit positive charge'."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Definition: Potential difference across the ends of a conductor is the work done per unit positive charge moving between the two points (V = W / Q). (✓✓)"
+                    ),
+                    (
+                        3,
+                        "[Q7.2] Calculate the reading on voltmeter V1 (in V) across the 3 Ω series resistor if ammeter A1 reads 1 A.",
+                        "numeric",
+                        "3",
+                        [
+                            "Use Ohm's Law: V1 = I · R.",
+                            "V1 = (1 A)(3 Ω) = 3 V."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• V1 = I · R (✓)\n"
+                        "• V1 = (1)(3) (✓)\n"
+                        "• V1 = 3 V (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q7.3] Calculate the reading on voltmeter V2 (in V) across the parallel branch (battery = 12 V, V1 = 3 V).",
+                        "numeric",
+                        "9",
+                        [
+                            "In a series combination, V_total = V1 + V2.",
+                            "V2 = 12 V - 3 V = 9 V."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• V_total = V1 + V2 (✓)\n"
+                        "• 12 = 3 + V2 (✓)\n"
+                        "• V2 = 9 V (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q7.4] Calculate the current (in A) passing through the 5 Ω resistor in the parallel branch.",
+                        "numeric",
+                        "1.8",
+                        [
+                            "The potential difference across the 5 Ω parallel resistor is V2 = 9 V.",
+                            "Use I = V2 / R = 9 / 5 = 1,8 A."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• V_5Ω = V2 = 9 V (✓)\n"
+                        "• I = V / R = 9 / 5 (✓✓)\n"
+                        "• I = 1,8 A (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "g10_phys_circ_2023",
+                "title": "Grade 10 Paper 1 (Q8 - 12 V Battery, 4 Ω Series & 6 Ω || 3 Ω Parallel)",
+                "image_url": "/static/papers/g10_phys_circ_2023.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q8.1] State Ohm's Law in words (or define resistance R = V / I).",
+                        "text",
+                        "directly proportional to the potential difference",
+                        [
+                            "Relate current and potential difference at constant temperature.",
+                            "Include 'directly proportional to the potential difference'."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Ohm's Law: The potential difference across a conductor is directly proportional to the current in the conductor at constant temperature. (✓✓)"
+                    ),
+                    (
+                        3,
+                        "[Q8.2] Calculate the effective resistance (in Ω) of the parallel combination (6 Ω and 3 Ω).",
+                        "numeric",
+                        "2",
+                        [
+                            "Use 1/Rp = 1/6 + 1/3 = 3/6.",
+                            "Rp = 6 / 3 = 2 Ω."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• 1/Rp = 1/R1 + 1/R2 = 1/6 + 1/3 = 3/6 (✓)\n"
+                        "• Rp = 6 / 3 = 2 Ω (✓✓)"
+                    ),
+                    (
+                        2,
+                        "[Q8.3] Calculate the total resistance (in Ω) of the circuit (4 Ω in series with Rp = 2 Ω).",
+                        "numeric",
+                        "6",
+                        [
+                            "Add the series resistor and the parallel resistance: R_total = 4 + 2.",
+                            "6 Ω."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• R_total = R_series + Rp = 4 + 2 = 6 Ω (✓✓)"
+                    ),
+                    (
+                        3,
+                        "[Q8.4] Calculate the total current (in A) in the circuit (V_total = 12 V, R_total = 6 Ω).",
+                        "numeric",
+                        "2",
+                        [
+                            "Use I = V_total / R_total.",
+                            "I = 12 / 6 = 2 A."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• I = V / R_total (✓)\n"
+                        "• I = 12 / 6 = 2 A (✓✓)"
+                    )
+                ]
+            }
+
+        ],
 
         "6. Vectors, Scalars & Motion in 1D": [
 
@@ -1054,7 +1248,8 @@ EXAM_PAPERS_G10 = {
     ],
 
         "7. Mechanical Energy": [
-        {
+
+            {
             "paper_id": "g10_phys_eng_2021",
             "title": "Grade 10 Paper 1 (Q5 - 2 kg Rollercoaster Cart at A [30 m], B [10 m], C [25 m] [13 Marks])",
             "image_url": "/static/papers/g10_phys_eng_2021.png",
@@ -1125,8 +1320,134 @@ EXAM_PAPERS_G10 = {
                     "• EQUAL TO (✓) — Reason: The surface is frictionless (isolated system), so total mechanical energy is conserved. (✓)"
                 )
             ]
-        }
-    ],
+        },
+            {
+                "paper_id": "g10_phys_eng_2022",
+                "title": "Grade 10 Paper 1 (Q7 - 30 kg Boy & 15 kg Trolley on 25° Ramp [17 Marks])",
+                "image_url": "/static/papers/g10_phys_eng_2022.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q7.1] Define the term 'gravitational potential energy'.",
+                        "text",
+                        "energy an object has because of its position",
+                        [
+                            "Relate Ep = m·g·h to an object's position/height above a reference point.",
+                            "Include 'energy an object possesses due to its position in the gravitational field'."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Definition: The energy an object possesses due to its position in a gravitational field relative to a reference point (Ep = m·g·h). (✓✓)"
+                    ),
+                    (
+                        4,
+                        "[Q7.2] Prove with necessary calculations that the mechanical energy (in J) of the system at point A is 88,2 J (m_total = 45 kg, h = 20 cm = 0,2 m).",
+                        "numeric",
+                        "88.2",
+                        [
+                            "Total mass m = 30 kg + 15 kg = 45 kg; height h = 20 cm = 0,20 m; at rest at A so v = 0.",
+                            "E_mech = Ep + Ek = (45)(9,8)(0,20) + 0 = 88,2 J."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• Total mass = 30 + 15 = 45 kg and height h = 20 / 100 = 0,2 m (✓)\n"
+                        "• E_mech = Ep + Ek = m·g·h + ½·m·v² (✓)\n"
+                        "• = (45)(9,8)(0,2) + 0 (✓)\n"
+                        "• = 88,2 J (✓)"
+                    ),
+                    (
+                        5,
+                        "[Q7.3] Calculate the velocity (in m·s⁻¹) of the boy and trolley system upon reaching point B (round to 2 decimal places).",
+                        "numeric",
+                        "1.98",
+                        [
+                            "By conservation of mechanical energy, E_mech(B) = 88,2 J = 0 + ½(45)v_B².",
+                            "v_B² = (2 × 88,2) / 45 = 3,92 → v_B = √3,92 = 1,98 m·s⁻¹."
+                        ],
+                        "STEP-BY-STEP MEMO [5 marks]:\n"
+                        "• (Ep + Ek)_A = (Ep + Ek)_B (✓)\n"
+                        "• 88,2 = 0 + ½(45)v_B² (✓✓)\n"
+                        "• v_B² = 3,92 → v_B = √3,92 (✓)\n"
+                        "• v_B = 1,98 m·s⁻¹ (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q7.4] Name the energy principle used in QUESTION 7.3.",
+                        "text",
+                        "conservation of mechanical energy",
+                        [
+                            "Total mechanical energy remains constant in an isolated/frictionless system.",
+                            "Principle of conservation of mechanical energy."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• Principle of Conservation of Mechanical Energy (✓)\n"
+                        "• Statement: The total mechanical energy (sum of gravitational potential energy and kinetic energy) in an isolated system remains constant in the absence of friction. (✓✓)"
+                    ),
+                    (
+                        3,
+                        "[Q7.5] Determine the length (in m) of the ramp A–B (h = 0,2 m, angle = 25°; round to 2 decimal places).",
+                        "numeric",
+                        "0.47",
+                        [
+                            "In the right-angled triangle, sin(25°) = Opposite / Hypotenuse = 0,2 / AB.",
+                            "AB = 0,2 / sin(25°) = 0,47 m."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• sin(25°) = Opposite / Hypotenuse = 0,2 / AB (✓)\n"
+                        "• AB = 0,2 / sin(25°) (✓)\n"
+                        "• AB = 0,47 m (or 47,32 cm) (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "g10_phys_eng_2023",
+                "title": "Grade 10 Paper 1 (Q9 - 40 kg Girl on 5 m Frictionless Water Slide)",
+                "image_url": "/static/papers/g10_phys_eng_2023.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q9.1] State the Principle of Conservation of Mechanical Energy in words.",
+                        "text",
+                        "isolated system remains constant",
+                        [
+                            "Total mechanical energy in an isolated system...",
+                            "...remains constant in the absence of friction."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Principle of Conservation of Mechanical Energy: The total mechanical energy (sum of gravitational potential energy and kinetic energy) in an isolated system remains constant. (✓✓)"
+                    ),
+                    (
+                        3,
+                        "[Q9.2] Calculate the gravitational potential energy (in J) of the 40 kg girl at the top of the 5 m slide (g = 9,8 m·s⁻²).",
+                        "numeric",
+                        "1960",
+                        [
+                            "Use Ep = m · g · h with m = 40 kg, g = 9,8 m·s⁻², h = 5 m.",
+                            "Ep = (40)(9,8)(5) = 1 960 J."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• Ep = m · g · h (✓)\n"
+                        "• Ep = (40)(9,8)(5) (✓)\n"
+                        "• Ep = 1 960 J (✓)"
+                    ),
+                    (
+                        4,
+                        "[Q9.3] Calculate the speed (in m·s⁻¹) of the 40 kg girl when she reaches the bottom of the frictionless slide (h = 0 m; round to 2 decimal places).",
+                        "numeric",
+                        "9.90",
+                        [
+                            "At the top (from rest), E_mech = 1 960 J. At the bottom (h = 0), Ep = 0 and Ek = ½·m·v² = 1 960 J.",
+                            "1 960 = ½(40)v² → 20v² = 1 960 → v² = 98 → v = √98 = 9,90 m·s⁻¹."
+                        ],
+                        "STEP-BY-STEP MEMO [4 marks]:\n"
+                        "• (Ep + Ek)_top = (Ep + Ek)_bottom (✓)\n"
+                        "• 1 960 + 0 = 0 + ½(40)v² (✓✓)\n"
+                        "• v² = 98 → v = √98 = 9,90 m·s⁻¹ (✓)"
+                    )
+                ]
+            }
+
+        ],
 
     # ==================== CHEMISTRY (PAPER 2) ====================
     "2. States of Matter & Kinetic Theory": [
