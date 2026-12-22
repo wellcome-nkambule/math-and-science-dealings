@@ -1450,76 +1450,828 @@ EXAM_PAPERS_G10 = {
         ],
 
     # ==================== CHEMISTRY (PAPER 2) ====================
-    "2. States of Matter & Kinetic Theory": [
+    "1. Matter & Classification": [
         {
-            "paper_id": "g10_chem_heat1",
-            "title": "Grade 10 Paper 2 (Q2 - Heating Curve of Water)",
-            "image_url": "/static/papers/g10_chem_heating_curve.png",
+            "paper_id": "g10_chem_matter_2021",
+            "title": "Grade 10 Paper 2 (Q2 - Heating KClO₃ to Prepare Oxygen [11 Marks])",
+            "image_url": "/static/papers/g10_chem_matter_2021.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
-                    2,
-                    "[Q2.1] Define the term 'boiling point'.",
+                    1,
+                    "[Q2.1] Balance the equation: KClO₃(s) → KCl(s) + O₂(g) (enter the balanced equation, e.g. 2KClO3 -> 2KCl + 3O2).",
                     "text",
-                    "vapour pressure equals atmospheric pressure",
+                    "2kclo3 -> 2kcl + 3o2",
                     [
-                        "Relate vapour pressure of the liquid to atmospheric/external pressure.",
-                        "Include 'temperature at which the vapour pressure of a substance equals atmospheric pressure'."
+                        "Count oxygen atoms: 3 on the left and 2 on the right — find the lowest common multiple (6).",
+                        "Put 2 in front of KClO₃, 2 in front of KCl, and 3 in front of O₂."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• 2KClO₃(s) → 2KCl(s) + 3O₂(g) (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.2] Give the empirical formula for potassium chlorate.",
+                    "text",
+                    "kclo3",
+                    [
+                        "Look at the ratio of K : Cl : O atoms in KClO₃ (1 : 1 : 3).",
+                        "1 : 1 : 3 is already the simplest whole-number ratio."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• KClO₃ (ratio 1 : 1 : 3 is already in simplest whole-number form) (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.3] What is the chemical name of the product 'KCl'?",
+                    "text",
+                    "potassium chloride",
+                    [
+                        "K is potassium and Cl⁻ is the chloride ion.",
+                        "Potassium chloride."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Potassium chloride (✓)"
+                ),
+                (
+                    2,
+                    "[Q2.4] Is potassium chlorate a PURE or IMPURE substance? (Review the explanation in the memo after submitting).",
+                    "text",
+                    "pure",
+                    [
+                        "Potassium chlorate (KClO₃) is a single chemical compound with a fixed ratio of elements.",
+                        "Pure substance."
                     ],
                     "STEP-BY-STEP MEMO [2 marks]:\n"
-                    "• Definition: The temperature at which the vapour pressure of a substance equals atmospheric (external) pressure. (✓✓)"
+                    "• Pure substance (✓)\n"
+                    "• Explanation: Potassium chlorate is a compound made up of K, Cl, and O chemically bonded in a fixed ratio (1 : 1 : 3) with uniform properties throughout. (✓)"
                 ),
                 (
                     3,
-                    "[Q2.2] On a standard heating curve of pure ice starting at -10 °C and heated to 120 °C, at which temperature (in °C) does the first horizontal phase-change plateau occur?",
+                    "[Q2.5 & Q2.6] How many valence electrons does an oxygen atom (Z = 8) have in its Aufbau/Lewis diagram?",
                     "numeric",
-                    "0",
+                    "6",
                     [
-                        "Pure ice melts into liquid water at standard pressure at 0 °C.",
-                        "The second horizontal plateau (boiling) occurs at 100 °C."
+                        "Oxygen has 8 electrons total: 1s² 2s² 2p⁴ (2 inner electrons and 6 valence electrons in energy level 2).",
+                        "Check both the Aufbau diagram (Q2.5) and Lewis diagram of O₂ (Q2.6) in the memo."
                     ],
-                    "STEP-BY-STEP MEMO [3 marks]:\n"
-                    "• First plateau (melting / fusion): 0 °C (solid + liquid phase in equilibrium). (✓✓✓)"
+                    "STEP-BY-STEP MEMO [Q2.5 (3 marks) + Q2.6 (2 marks)]:\n"
+                    "• [Q2.5 Aufbau Diagram of Oxygen (Z = 8) - 3 marks]:\n"
+                    "  - 1s orbital: 2 electrons with opposite spins (↑↓) (✓)\n"
+                    "  - 2s orbital: 2 electrons with opposite spins (↑↓) (✓)\n"
+                    "  - 2p orbitals (2px, 2py, 2pz): 4 electrons following Hund's rule (↑↓  ↑  ↑) (✓)\n\n"
+                    "• [Q2.6 Lewis Diagram of O₂ Molecule - 2 marks]:\n"
+                    "  - Two oxygen atoms sharing TWO pairs of electrons (double covalent bond) in the centre (✓)\n"
+                    "  - Each oxygen atom also has TWO lone pairs (4 non-bonding dots) so each O has 8 valence electrons (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.7] Name the apparatus labelled A (holding the KClO₃ being heated).",
+                    "text",
+                    "test tube",
+                    [
+                        "It is a cylindrical glass tube clamped horizontally over the burner.",
+                        "Test tube (or boiling tube)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Test tube (or boiling tube) (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "g10_chem_matter_2023",
+            "title": "Grade 10 Paper 2 (Q2 - Table of Substances & Drying CuSO₄·xH₂O [16 Marks])",
+            "image_url": "/static/papers/g10_chem_matter_2023.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    1,
+                    "[Q2.1.1] From the table, write down a substance that is an ANION.",
+                    "text",
+                    "oh-",
+                    [
+                        "An anion is a negatively charged ion (look for a minus sign).",
+                        "OH⁻ (hydroxide ion)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• OH⁻ (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.1.2] From the table, write down a substance that is a METALLOID.",
+                    "text",
+                    "si",
+                    [
+                        "Look along the zigzag staircase line on the Periodic Table.",
+                        "Si (silicon)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Si (silicon) (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.1.3] From the table, write down a MAGNETIC substance.",
+                    "text",
+                    "ni",
+                    [
+                        "The three ferromagnetic elements are Iron (Fe), Cobalt (Co), and Nickel (Ni).",
+                        "Ni (nickel)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Ni (nickel) (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.1.4] From the table, write down a NON-METAL that is a conductor of electricity.",
+                    "text",
+                    "c",
+                    [
+                        "Carbon in the form of graphite conducts electricity due to delocalised electrons.",
+                        "C (carbon / graphite)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• C (carbon / graphite) (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.1.5] From the table, write down an ALLOY.",
+                    "text",
+                    "brass",
+                    [
+                        "An alloy is a solid homogeneous mixture of two or more metals (copper + zinc).",
+                        "Brass."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Brass (mixture of copper and zinc) (✓)"
+                ),
+                (
+                    1,
+                    "[Q2.1.6] From the table, write down a DIATOMIC MOLECULE.",
+                    "text",
+                    "br2",
+                    [
+                        "Look for a molecule consisting of two atoms bonded together (subscript 2).",
+                        "Br₂ (bromine)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Br₂ (✓)"
+                ),
+                (
+                    4,
+                    "[Q2.2 & Q2.3] Which element has a HIGHER first ionisation energy: C or Si?",
+                    "text",
+                    "c",
+                    [
+                        "Ionisation energy decreases down a group because atomic radius increases and valence electrons are further from the nucleus.",
+                        "Also check the Aufbau diagram of Sulphur (Z = 16) for Q2.3 in the memo."
+                    ],
+                    "STEP-BY-STEP MEMO [Q2.2 (1 mark) + Q2.3 (3 marks)]:\n"
+                    "• [Q2.2 First Ionisation Energy - 1 mark]: C (carbon) has a higher first ionisation energy than Si (silicon) (C is higher up in Group 14 with a smaller atomic radius and stronger attraction to valence electrons). (✓)\n\n"
+                    "• [Q2.3 Aufbau Diagram of Sulphur, S (Z = 16) - 3 marks]:\n"
+                    "  - 1s² (↑↓), 2s² (↑↓), 2p⁶ (↑↓ ↑↓ ↑↓) (✓)\n"
+                    "  - 3s² (↑↓) (✓)\n"
+                    "  - 3p⁴: 4 electrons across 3px, 3py, 3pz following Hund's rule (↑↓  ↑  ↑) (✓)"
+                ),
+                (
+                    2,
+                    "[Q2.4.1] Define the term 'anhydrous'.",
+                    "text",
+                    "without water",
+                    [
+                        "Compare 'hydrated' (contains water of crystallisation) with 'anhydrous'.",
+                        "Include 'without water' / 'contains no water of crystallisation'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: A substance that is dry / contains NO water of crystallisation (without water). (✓✓)"
+                ),
+                (
+                    4,
+                    "[Q2.4.2] Determine the number of moles, X, of water of crystallisation when 10 g of CuSO₄·xH₂O is dried to form 6,4 g of anhydrous CuSO₄ (M(CuSO₄) = 159,5 g·mol⁻¹, M(H₂O) = 18 g·mol⁻¹).",
+                    "numeric",
+                    "5",
+                    [
+                        "Mass of water driven off = 10 g - 6,4 g = 3,6 g → n(H₂O) = 3,6 / 18 = 0,2 mol.",
+                        "n(CuSO₄) = 6,4 / 159,5 = 0,0401 mol → X = 0,2 / 0,0401 = 5."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "1. Mass and moles of anhydrous CuSO₄ (M = 63,5 + 32 + 64 = 159,5 g·mol⁻¹):\n"
+                    "   • n(CuSO₄) = m / M = 6,4 / 159,5 = 0,0401 mol (0,04 mol) (✓)\n\n"
+                    "2. Mass and moles of H₂O driven off (M = 18 g·mol⁻¹):\n"
+                    "   • m(H₂O) = 10 - 6,4 = 3,6 g (✓)\n"
+                    "   • n(H₂O) = 3,6 / 18 = 0,2 mol (✓)\n\n"
+                    "3. Mole ratio CuSO₄ : H₂O:\n"
+                    "   • X = 0,2 / 0,0401 = 4,98 ≈ 5 (formula: CuSO₄·5H₂O) (✓)"
                 )
             ]
         }
     ],
-    "3. The Atom & Periodic Table": [
+
+     "2. States of Matter & Kinetic Theory": [
+    {
+        "paper_id": "g10_chem_states_2021",
+        "title": "Grade 10 Paper 2 (Q3 - Heating Curve of Ice from -10 °C to 100 °C [9 Marks])",
+        "image_url": "/static/papers/g10_chem_states_2021.png",
+        "youtube_url": "https://youtube.com",
+        "questions": [
+            (
+                1,
+                "[Q3.1] Write down the chemical formula of ice.",
+                "text",
+                "h2o",
+                [
+                    "Ice is simply water in the solid state.",
+                    "H₂O."
+                ],
+                "STEP-BY-STEP MEMO [1 mark]:\n"
+                "• H₂O (✓)"
+            ),
+            (
+                1,
+                "[Q3.2] What phase(s) are present during interval A (0 – 5 min)?",
+                "text",
+                "solid",
+                [
+                    "Between -10 °C and 0 °C, the ice has not started melting yet.",
+                    "Solid phase only."
+                ],
+                "STEP-BY-STEP MEMO [1 mark]:\n"
+                "• Solid (phase) (✓)"
+            ),
+            (
+                2,
+                "[Q3.3] Name/define the phase change occurring during interval B (5 – 20 min) at 0 °C.",
+                "text",
+                "melting",
+                [
+                    "Solid ice turns into liquid water at constant temperature (0 °C).",
+                    "Melting (fusion): the process during which a solid changes to a liquid by the application of heat."
+                ],
+                "STEP-BY-STEP MEMO [2 marks]:\n"
+                "• Melting (fusion): The process during which a solid changes to a liquid by the application of heat (at constant temperature of 0 °C). (✓✓)"
+            ),
+            (
+                2,
+                "[Q3.4] During interval C (20 – 80 min), does the AVERAGE KINETIC ENERGY of the water molecules INCREASE, DECREASE, or REMAIN THE SAME?",
+                "text",
+                "increase",
+                [
+                    "Temperature rises steadily from 0 °C to 100 °C during interval C.",
+                    "Review both kinetic and potential energy changes in the memo after submitting."
+                ],
+                "STEP-BY-STEP MEMO [2 marks]:\n"
+                "• Average kinetic energy INCREASES (temperature rises from 0 °C to 100 °C, so molecules move faster). (✓)\n"
+                "• Potential energy REMAINS CONSTANT / shows negligible change (since no phase change occurs). (✓)"
+            ),
+            (
+                1,
+                "[Q3.5] What is the significance of the temperature (100 °C) reached at 80 minutes?",
+                "text",
+                "boiling point",
+                [
+                    "At 80 minutes (100 °C), the liquid water starts changing into gas (steam).",
+                    "Boiling point of water."
+                ],
+                "STEP-BY-STEP MEMO [1 mark]:\n"
+                "• It is the boiling point of water (100 °C at standard atmospheric pressure). (✓)"
+            ),
+            (
+                2,
+                "[Q3.6] If heating continues after 100 minutes (once all liquid water has boiled into steam), what happens to the TEMPERATURE of the gas?",
+                "text",
+                "increases",
+                [
+                    "After 100 minutes, the phase change (boiling) is complete and only water vapour (gas) is present.",
+                    "The temperature of the water vapour (steam) increases above 100 °C."
+                ],
+                "STEP-BY-STEP MEMO [2 marks]:\n"
+                "• All the liquid water has evaporated into gas (steam), so the temperature of the water vapour will INCREASE above 100 °C (the graph will slope upwards again) as the average kinetic energy of the gas particles increases. (✓✓)"
+            )
+        ]
+    },
+    {
+        "paper_id": "g10_chem_states_2023",
+        "title": "Grade 10 Paper 2 (Q3 - Water Bath & Heating Curve of Ethanol [11 Marks])",
+        "image_url": "/static/papers/g10_chem_states_2023.png",
+        "youtube_url": "https://youtube.com",
+        "questions": [
+            (
+                2,
+                "[Q3.1] Define the term 'melting point'.",
+                "text",
+                "solid changes to a liquid",
+                [
+                    "Relate the temperature to the phase change from solid to liquid.",
+                    "Include 'temperature at which a solid changes to a liquid'."
+                ],
+                "STEP-BY-STEP MEMO [2 marks]:\n"
+                "• Definition: The temperature at which a solid changes to a liquid (solid and liquid phases are in equilibrium). (✓✓)"
+            ),
+            (
+                1,
+                "[Q3.2] Write down the value of standard pressure in kPa (enter just the number, e.g. 101.3).",
+                "numeric",
+                "101.3",
+                [
+                    "Standard atmospheric pressure at sea level is 101,3 kPa (or 1,013 × 10⁵ Pa / 1 atm).",
+                    "Enter 101.3."
+                ],
+                "STEP-BY-STEP MEMO [1 mark]:\n"
+                "• 101,3 kPa (or 1,013 × 10⁵ Pa / 1 atm) (✓)"
+            ),
+            (
+                1,
+                "[Q3.3] Give the name of apparatus X (placed inside the test tube with ethanol).",
+                "text",
+                "thermometer",
+                [
+                    "It measures the temperature of the ethanol as it is heated.",
+                    "Thermometer."
+                ],
+                "STEP-BY-STEP MEMO [1 mark]:\n"
+                "• Thermometer (✓)"
+            ),
+            (
+                1,
+                "[Q3.4] In what phase is ethanol at 0 °C?",
+                "text",
+                "liquid",
+                [
+                    "Look at the y-axis: 0 °C lies between the melting point (-115 °C) and boiling point (78 °C) along section C.",
+                    "Liquid phase."
+                ],
+                "STEP-BY-STEP MEMO [1 mark]:\n"
+                "• Liquid (phase) (✓)"
+            ),
+            (
+                3,
+                "[Q3.5] At section D (78 °C), does the AVERAGE KINETIC ENERGY of the ethanol particles INCREASE, DECREASE, or REMAIN CONSTANT?",
+                "text",
+                "remain constant",
+                [
+                    "Temperature stays constant at 78 °C during boiling (section D).",
+                    "Review the full 3-mark Kinetic Molecular Theory explanation in the memo after submitting."
+                ],
+                "STEP-BY-STEP MEMO [3 marks]:\n"
+                "• Temperature remains constant at 78 °C, so the average kinetic energy of the ethanol molecules REMAINS CONSTANT. (✓)\n"
+                "• The absorbed heat energy increases the potential energy of the molecules. (✓)\n"
+                "• This energy is used to overcome the intermolecular forces between the liquid molecules so they can escape into the gas phase (boil). (✓)"
+            ),
+            (
+                3,
+                "[Q3.6] Will WATER or ETHANOL boil first at standard pressure?",
+                "text",
+                "ethanol",
+                [
+                    "Compare the boiling points: ethanol boils at 78 °C, while water boils at 100 °C.",
+                    "Ethanol boils first (lower boiling point / weaker intermolecular forces)."
+                ],
+                "STEP-BY-STEP MEMO [3 marks]:\n"
+                "• Ethanol (✓)\n"
+                "• Explanation:\n"
+                "  - Ethanol has a lower boiling point (78 °C) than water (100 °C). (✓)\n"
+                "  - Ethanol has weaker intermolecular forces than water, so less heat energy is needed to overcome them and reach boiling point first. (✓)"
+            )
+        ]
+    }
+],
+
+        "3. The Atom & Periodic Table": [
         {
-            "paper_id": "g10_chem_atom1",
-            "title": "Grade 10 Paper 2 (Q3 - Isotopes, Aufbau & Periodic Trends)",
-            "image_url": "/static/papers/g10_chem_atom_isotopes.png",
+            "paper_id": "g10_chem_atom_2021",
+            "title": "Grade 10 Paper 2 (Q4 - Nitrogen Isotopes & Ammonium Phosphate Fertiliser [15 Marks])",
+            "image_url": "/static/papers/g10_chem_atom_2021.png",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (
                     2,
-                    "[Q3.1] Define the term 'isotopes'.",
+                    "[Q4.1] Define the term 'isotope'.",
                     "text",
                     "same number of protons",
                     [
-                        "Isotopes belong to the same element, so they have the same atomic number (protons)...",
-                        "...but different mass numbers (different numbers of neutrons)."
+                        "Isotopes belong to the same element, so they have the same number of protons...",
+                        "...but different numbers of neutrons (different mass numbers)."
                     ],
                     "STEP-BY-STEP MEMO [2 marks]:\n"
                     "• Definition: Isotopes are atoms of the same element having the same number of protons, but different numbers of neutrons. (✓✓)"
                 ),
                 (
-                    4,
-                    "[Q3.2] Naturally occurring chlorine consists of 75% chlorine-35 and 25% chlorine-37. Calculate the relative atomic mass (Ar) of chlorine.",
-                    "numeric",
-                    "35.5",
+                    1,
+                    "[Q4.2] Write down the name of the particles that represent the 7 in natural nitrogen (₇N).",
+                    "text",
+                    "protons",
                     [
-                        "Multiply each isotope's mass by its percentage abundance and divide by 100.",
-                        "Ar = [(75 × 35) + (25 × 37)] / 100."
+                        "The subscript 7 is the atomic number (Z) of nitrogen.",
+                        "Protons."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Protons (✓)"
+                ),
+                (
+                    3,
+                    "[Q4.3] Natural nitrogen consists of 99,6% nitrogen-14 and the remainder (0,4%) nitrogen-15. Calculate the relative atomic mass of nitrogen (round to 2 decimal places).",
+                    "numeric",
+                    "14.00",
+                    [
+                        "Remainder abundance = 100% - 99,6% = 0,4%.",
+                        "Ar = [(99,6 × 14) + (0,4 × 15)] / 100 = (1394,4 + 6,0) / 100 = 14,004."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Ar = [(99,6 × 14) + (0,4 × 15)] / 100 (✓✓)\n"
+                    "• Ar = (1 394,4 + 6,0) / 100 = 14,004 ≈ 14,00 (✓)"
+                ),
+                (
+                    3,
+                    "[Q4.4] Calculate the percentage of nitrogen (in %) in ammonium phosphate, (NH₄)₃PO₄ (N = 14, H = 1, P = 31, O = 16; round to 2 decimal places).",
+                    "numeric",
+                    "28.19",
+                    [
+                        "M((NH₄)₃PO₄) = 3(14 + 4) + 31 + 4(16) = 54 + 31 + 64 = 149 g·mol⁻¹; total mass of N = 3 × 14 = 42 g·mol⁻¹.",
+                        "% N = (42 / 149) × 100 = 28,19%."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• M((NH₄)₃PO₄) = 3(14 + 4×1) + 31 + 4(16) = 149 g·mol⁻¹ (✓)\n"
+                    "• % N = [(3 × 14) / 149] × 100 = (42 / 149) × 100 (✓)\n"
+                    "• % N = 28,19% (✓)"
+                ),
+                (
+                    6,
+                    "[Q4.5] A compound contains 82,24% nitrogen and 17,76% hydrogen. Name this compound by using a calculation.",
+                    "text",
+                    "ammonia",
+                    [
+                        "Divide each % by molar mass: n(N) = 82,24 / 14 = 5,874 mol; n(H) = 17,76 / 1 = 17,76 mol.",
+                        "Divide by smallest (5,874): N : H = 1 : 3,02 → NH₃ (ammonia)."
+                    ],
+                    "STEP-BY-STEP MEMO [6 marks]:\n"
+                    "1. Moles in 100 g sample:\n"
+                    "   • n(N) = 82,24 / 14 = 5,87 mol (5,874 mol) (✓)\n"
+                    "   • n(H) = 17,76 / 1 = 17,76 mol (✓)\n"
+                    "2. Simplest whole-number ratio (divide by 5,874):\n"
+                    "   • N : H = 1 : 3,02 ≈ 1 : 3 (✓✓)\n"
+                    "3. Formula & Name:\n"
+                    "   • Empirical formula: NH₃ (✓)\n"
+                    "   • Name: Ammonia (✓)"
+                )
+            ]
+        },
+            {
+                "paper_id": "g10_chem_atom_2023",
+                "title": "Grade 10 Paper 2 (Q4 - Strontium Fireworks & Relative Atomic Mass [9 Marks])",
+                "image_url": "/static/papers/g10_chem_atom_2023.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q4.1] Define the term 'isotope'.",
+                        "text",
+                        "same number of protons",
+                        [
+                            "Atoms of the same element have the same number of protons...",
+                            "...but different numbers of neutrons."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Definition: Isotopes are atoms of the same element having the same number of protons, but different numbers of neutrons. (✓✓)"
+                    ),
+                    (
+                        1,
+                        "[Q4.2] Write down the chemical symbol of strontium.",
+                        "text",
+                        "sr",
+                        [
+                            "Strontium is in Period 5, Group 2 (below Calcium).",
+                            "Sr."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• Sr (✓)"
+                    ),
+                    (
+                        1,
+                        "[Q4.3] How many valence electrons does strontium have? (It is in Group 2).",
+                        "numeric",
+                        "2",
+                        [
+                            "For main-group elements, the group number (Group 2) tells you the number of valence electrons.",
+                            "2."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• 2 (valence electrons) (✓)"
+                    ),
+                    (
+                        2,
+                        "[Q4.4] Compare the atomic radius of strontium (Sr) and magnesium (Mg): is the atomic radius of Sr GREATER THAN or LESS THAN that of Mg?",
+                        "text",
+                        "greater than",
+                        [
+                            "Both Sr (Period 5) and Mg (Period 3) are in Group 2, and atomic radius increases down a group.",
+                            "Sr has more occupied energy levels (5 shells vs 3 shells), so its atomic radius is greater than Mg."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Strontium (Sr) has a GREATER atomic radius than magnesium (Mg). (✓)\n"
+                        "• Reason: Strontium is lower down in Group 2 (Period 5 vs Period 3) and has more occupied energy levels/electron shells (5 shells vs 3 shells). (✓)"
+                    ),
+                    (
+                        3,
+                        "[Q4.5] Strontium has four isotopes: 84 (0,56%), 86 (9,86%), 87 (7%) and 88 (82,58%). Calculate the relative atomic mass of strontium (round to 2 decimal places).",
+                        "numeric",
+                        "87.71",
+                        [
+                            "Multiply each isotope mass by its % abundance, add them up, and divide by 100.",
+                            "Ar = [(84×0,56) + (86×9,86) + (87×7) + (88×82,58)] / 100 = (47,04 + 847,96 + 609 + 7267,04) / 100."
+                        ],
+                        "STEP-BY-STEP MEMO [3 marks]:\n"
+                        "• Ar = [(84 × 0,56) + (86 × 9,86) + (87 × 7) + (88 × 82,58)] / 100 (✓✓)\n"
+                        "• Ar = (47,04 + 847,96 + 609 + 7 267,04) / 100 = 8 771,04 / 100\n"
+                        "• Ar = 87,71 (✓)"
+                    )
+                ]
+            },
+            {
+                "paper_id": "g10_chem_periodic_2021",
+                "title": "Grade 10 Paper 2 (Q7 - Periodic Table Trends & Ionisation Energy [16 Marks])",
+                "image_url": "/static/papers/g10_chem_periodic_2021.png",
+                "youtube_url": "https://youtube.com",
+                "questions": [
+                    (
+                        2,
+                        "[Q7.1] Define the term 'atomic number' of an element.",
+                        "text",
+                        "number of protons",
+                        [
+                            "Atomic number (Z) identifies the element in the nucleus.",
+                            "Include 'number of protons in the nucleus of an atom'."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• Definition: The number of protons in the nucleus of an atom. (✓✓)"
+                    ),
+                    (
+                        2,
+                        "[Q7.2] Where would you find the non-metals on the periodic table? (Write LEFT or RIGHT of the zigzag line).",
+                        "text",
+                        "right",
+                        [
+                            "Metals are on the left and centre; metalloids lie along the staircase.",
+                            "On the right-hand side (upper right) of the zigzag/staircase line (plus Hydrogen)."
+                        ],
+                        "STEP-BY-STEP MEMO [2 marks]:\n"
+                        "• On the right-hand side (to the right of the zigzag/metalloid staircase line, except for Hydrogen at the top left). (✓✓)"
+                    ),
+                    (
+                        1,
+                        "[Q7.3] Give ONE word for: 'An atom or molecule with a net electric charge due to the loss or gain of one or more electrons.'",
+                        "text",
+                        "ion",
+                        [
+                            "3-letter word (cations are positive, anions are negative).",
+                            "Ion."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• Ion (✓)"
+                    ),
+                    (
+                        1,
+                        "[Q7.4] What is the name of Group 2 elements?",
+                        "text",
+                        "alkaline earth metals",
+                        [
+                            "Group 1 = alkali metals; Group 2 = alkaline...",
+                            "Alkaline earth metals."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• Alkaline earth metals (✓)"
+                    ),
+                    (
+                        1,
+                        "[Q7.5] How many valency (valence) electrons do elements have in Group 2?",
+                        "numeric",
+                        "2",
+                        [
+                            "The group number for Groups 1 and 2 equals the number of valence electrons.",
+                            "2."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• 2 (✓)"
+                    ),
+                    (
+                        1,
+                        "[Q7.6] Write down the NAME of the element in Group 2 and Period 3.",
+                        "text",
+                        "magnesium",
+                        [
+                            "Group 2 elements from top to bottom: Be (Period 2), Mg (Period 3), Ca (Period 4).",
+                            "Magnesium."
+                        ],
+                        "STEP-BY-STEP MEMO [1 mark]:\n"
+                        "• Magnesium (✓)"
+                    ),
+                    (
+                        8,
+                        "[Q7.7.1 – Q7.7.3] Going DOWN Group 2, does the first ionisation energy INCREASE or DECREASE?",
+                        "text",
+                        "decrease",
+                        [
+                            "Down a group, atomic radius increases and outer electrons are further from the nucleus, so less energy is needed to remove an electron.",
+                            "Review Q7.7.1 (definition), Q7.7.2 (Group 2 trend), and Q7.7.3 (Sulphur vs Phosphorus electron pairing) in the memo."
+                        ],
+                        "STEP-BY-STEP MEMO [Q7.7.1 (2) + Q7.7.2 (2) + Q7.7.3 (4) = 8 marks]:\n"
+                        "• [Q7.7.1 Definition of Ionisation Energy - 2 marks]:\n"
+                        "  Energy needed per mole to remove an electron(s) from an atom in the gaseous phase. (✓✓)\n\n"
+                        "• [Q7.7.2 First Ionisation Energy in Group 2 - 2 marks]:\n"
+                        "  First ionisation energy DECREASES down Group 2 because atomic radius (number of energy levels) increases, increasing shielding and weakening nuclear attraction on the outer valence electrons. (✓✓)\n\n"
+                        "• [Q7.7.3 Why First Ionisation Energy of Sulphur (S) < Phosphorus (P) - 4 marks]:\n"
+                        "  - Phosphorus (1s² 2s² 2p⁶ 3s² 3p³) has a stable half-filled 3p subshell with one unpaired electron in each 3p orbital. (✓)\n"
+                        "  - Sulphur (1s² 2s² 2p⁶ 3s² 3p⁴) has two paired electrons sharing one 3p orbital. (✓)\n"
+                        "  - The electron-electron repulsion between the paired electrons in sulphur's 3p orbital makes it easier to remove one electron, requiring less energy than in phosphorus. (✓✓)"
+                    )
+                ]
+            }
+
+        ],
+    "4. Chemical Bonding": [
+        {
+            "paper_id": "g10_chem_bond_2021",
+            "title": "Grade 10 Paper 2 (Q6 - Aluminium + Iodine Reaction & Stoichiometry [18 Marks])",
+            "image_url": "/static/papers/g10_chem_bond_2021.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    4,
+                    "[Q6.1.1 – Q6.1.4] Name the type of chemical bonding found in: Aluminium, Iodine, Water, and Aluminium iodide in order (separate with commas).",
+                    "text",
+                    "metallic, covalent, covalent, ionic",
+                    [
+                        "Metal alone = metallic; non-metal + non-metal = covalent; metal + non-metal = ionic.",
+                        "Metallic, covalent, covalent, ionic."
                     ],
                     "STEP-BY-STEP MEMO [4 marks]:\n"
-                    "• Ar = [(75 × 35) + (25 × 37)] / 100 (✓✓)\n"
-                    "• Ar = (2 625 + 925) / 100 = 3 550 / 100 (✓)\n"
-                    "• Ar = 35,5 (✓)"
+                    "• [Q6.1.1] Aluminium (Al): Metallic bond (✓)\n"
+                    "• [Q6.1.2] Iodine (I₂): Covalent bond (✓)\n"
+                    "• [Q6.1.3] Water (H₂O): Covalent bond (✓)\n"
+                    "• [Q6.1.4] Aluminium iodide (AlI₃): Ionic bond (✓)"
+                ),
+                (
+                    2,
+                    "[Q6.2] Define the term 'mole'.",
+                    "text",
+                    "same number of particles as there are atoms in 12 g of carbon-12",
+                    [
+                        "Relate one mole to the number of particles in 12 g of carbon-12.",
+                        "Include 'same number of particles as there are atoms in 12 g of carbon-12'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: One mole is the amount of substance having the same number of particles as there are atoms in 12 g of carbon-12. (✓✓)"
+                ),
+                (
+                    3,
+                    "[Q6.3.1] 317,5 g of iodine (I₂) reacts completely. Calculate the number of moles of iodine reacting (M(I) = 127 g·mol⁻¹).",
+                    "numeric",
+                    "1.25",
+                    [
+                        "Iodine is diatomic (I₂), so M(I₂) = 2 × 127 = 254 g·mol⁻¹.",
+                        "n(I₂) = m / M = 317,5 / 254 = 1,25 mol."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• M(I₂) = 2 × 127 = 254 g·mol⁻¹ (✓)\n"
+                    "• n(I₂) = m / M = 317,5 / 254 (✓)\n"
+                    "• n(I₂) = 1,25 mol (✓)"
+                ),
+                (
+                    3,
+                    "[Q6.3.2] Calculate the number of aluminium (Al) atoms used to produce aluminium iodide (enter in scientific notation like 5.02e23).",
+                    "numeric",
+                    "5.02e23",
+                    [
+                        "From 2Al + 3I₂ → 2AlI₃, mole ratio I₂ : Al = 3 : 2 → n(Al) = (2/3) × 1,25 = 0,8333 mol.",
+                        "Multiply by Avogadro's number: N = 0,8333 × (6,02 × 10²³) = 5,02 × 10²³ atoms."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• Mole ratio I₂ : Al = 3 : 2 → n(Al) = (2/3) × 1,25 = 0,833 mol (0,83 mol) (✓)\n"
+                    "• N = n · NA = (0,8333)(6,02 × 10²³) (✓)\n"
+                    "• N = 5,02 × 10²³ atoms (or 5,00 × 10²³ using 0,83 mol) (✓)"
+                ),
+                (
+                    6,
+                    "[Q6.4] Calculate the mass of aluminium (in g) required to yield 20,4 g of aluminium iodide (AlI₃) (M(Al) = 27 g·mol⁻¹, M(I) = 127 g·mol⁻¹).",
+                    "numeric",
+                    "1.35",
+                    [
+                        "M(AlI₃) = 27 + 3(127) = 408 g·mol⁻¹ → n(AlI₃) = 20,4 / 408 = 0,05 mol.",
+                        "Mole ratio AlI₃ : Al = 2 : 2 (1 : 1) → n(Al) = 0,05 mol → m(Al) = 0,05 × 27 = 1,35 g."
+                    ],
+                    "STEP-BY-STEP MEMO [6 marks]:\n"
+                    "1. Molar mass and moles of AlI₃:\n"
+                    "   • M(AlI₃) = 27 + 3(127) = 408 g·mol⁻¹ (✓)\n"
+                    "   • n(AlI₃) = m / M = 20,4 / 408 = 0,05 mol (✓)\n"
+                    "2. Moles of Al (ratio AlI₃ : Al = 2 : 2 = 1 : 1):\n"
+                    "   • n(Al) = 0,05 mol (✓)\n"
+                    "3. Mass of Al required:\n"
+                    "   • m(Al) = n · M = (0,05)(27) (✓✓)\n"
+                    "   • m(Al) = 1,35 g (✓)"
                 )
             ]
         }
     ],
+
+    "5. Physical & Chemical Change": [
+        {
+            "paper_id": "g10_chem_change_2021",
+            "title": "Grade 10 Paper 2 (Q5 - Sodium + HCl & NaCl Dissociation [11 Marks])",
+            "image_url": "/static/papers/g10_chem_change_2021.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    1,
+                    "[Q5.1] Give ONE everyday use of sodium chloride (table salt).",
+                    "text",
+                    "seasoning food",
+                    [
+                        "Think about common kitchen or household uses of table salt (NaCl).",
+                        "Seasoning/flavouring food or preserving food."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Seasoning / flavouring food (or food preservation / de-icing roads). (✓)"
+                ),
+                (
+                    2,
+                    "[Q5.2] What is a positive test for the hydrogen gas (H₂) produced in Reaction A?",
+                    "text",
+                    "pop sound",
+                    [
+                        "Bring a burning splint near the mouth of the test tube containing hydrogen gas.",
+                        "A burning splint produces a characteristic 'pop' sound."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Bring a burning (lit) splint to the gas: it burns with a characteristic 'pop' sound. (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q5.3] Give ONE reason why performing this reaction practically is dangerous (look at the hazard symbols C and F).",
+                    "text",
+                    "explosive",
+                    [
+                        "Look at hazard symbols C (corrosive acid) and F (flammable/explosive hydrogen gas produced rapidly with heat).",
+                        "Hydrogen gas is flammable/explosive (or the reaction is violently exothermic / HCl is corrosive)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Sodium reacts violently/exothermically with acid and produces flammable hydrogen gas (risk of explosion/fire) / HCl is corrosive. (✓)"
+                ),
+                (
+                    1,
+                    "[Q5.4] Balance Reaction A: Na + HCl → NaCl + H₂ (enter e.g. 2Na + 2HCl -> 2NaCl + H2).",
+                    "text",
+                    "2na + 2hcl -> 2nacl + h2",
+                    [
+                        "There are 2 H atoms on the right in H₂, so put 2 in front of HCl.",
+                        "2Na + 2HCl → 2NaCl + H₂."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• 2Na + 2HCl → 2NaCl + H₂ (✓)"
+                ),
+                (
+                    1,
+                    "[Q5.5.1] Which reaction represents a PHYSICAL change: Reaction A or Reaction B?",
+                    "text",
+                    "reaction b",
+                    [
+                        "Dissolving NaCl in water (Reaction B) is easily reversible by evaporating the water.",
+                        "Reaction B."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Reaction B (dissolving/dissociation of NaCl in water) (✓)"
+                ),
+                (
+                    1,
+                    "[Q5.5.2] Which reaction represents a CHEMICAL change: Reaction A or Reaction B?",
+                    "text",
+                    "reaction a",
+                    [
+                        "In Reaction A, new substances (NaCl and H₂ gas) are formed from Na and HCl.",
+                        "Reaction A."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Reaction A (✓)"
+                ),
+                (
+                    4,
+                    "[Q5.6] 25 g of sodium chloride (NaCl) is dissolved in 250 ml of water. Calculate the concentration (in mol·dm⁻³) of the solution (M(NaCl) = 58,5 g·mol⁻¹; round to 2 decimal places).",
+                    "numeric",
+                    "1.71",
+                    [
+                        "Find moles: n = m / M = 25 / 58,5 = 0,4274 mol, and convert 250 ml to dm³: V = 250 / 1000 = 0,25 dm³.",
+                        "Use c = n / V = 0,4274 / 0,25 = 1,71 mol·dm⁻³."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "1. Moles of NaCl (M = 23 + 35,5 = 58,5 g·mol⁻¹):\n"
+                    "   • n = m / M = 25 / 58,5 = 0,4274 mol (0,43 mol) (✓)\n"
+                    "2. Convert volume to dm³:\n"
+                    "   • V = 250 / 1 000 = 0,25 dm³ (✓)\n"
+                    "3. Concentration:\n"
+                    "   • c = n / V = 0,4274 / 0,25 (✓)\n"
+                    "   • c = 1,71 mol·dm⁻³ (or 1,72 mol·dm⁻³ if using 0,43 mol) (✓)"
+                )
+            ]
+        }
+    ],
+
     "6. Quantitative Aspects (Moles G10)": [
         {
             "paper_id": "g10_chem_mol1",
@@ -1569,8 +2321,237 @@ EXAM_PAPERS_G10 = {
                     "• x = 5 (formula: CuSO₄·5H₂O) (✓)"
                 )
             ]
+        },
+        {
+            "paper_id": "g10_chem_moles_2023",
+            "title": "Grade 10 Paper 2 (Q5 - Empirical & Molecular Formula of CₓHᵧO₂ [12 Marks])",
+            "image_url": "/static/papers/g10_chem_moles_2023.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q5.1] Define the term 'empirical formula'.",
+                    "text",
+                    "simplest whole-number ratio",
+                    [
+                        "Relate it to the ratio of atoms of each element in a compound.",
+                        "Include 'simplest whole-number ratio of atoms'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: The simplest whole-number ratio of atoms of each element in a compound. (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q5.2.1] A 2 g sample of CₓHᵧO₂ contains 1,09 g carbon and 0,18 g hydrogen. Calculate the mass (in g) of oxygen in this sample.",
+                    "numeric",
+                    "0.73",
+                    [
+                        "Subtract the masses of C and H from the 2 g total sample mass.",
+                        "m(O) = 2 - (1,09 + 0,18) = 0,73 g."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• m(O) = 2 - (1,09 + 0,18) = 0,73 g (✓)"
+                ),
+                (
+                    6,
+                    "[Q5.2.2] Determine the empirical formula of this compound (enter e.g. C2H4O).",
+                    "text",
+                    "c2h4o",
+                    [
+                        "Find moles of each: n(C) = 1,09/12 = 0,0908; n(H) = 0,18/1 = 0,18; n(O) = 0,73/16 = 0,0456.",
+                        "Divide all three by the smallest (0,0456): C = 1,99 ≈ 2, H = 3,95 ≈ 4, O = 1 → C₂H₄O."
+                    ],
+                    "STEP-BY-STEP MEMO [6 marks]:\n"
+                    "1. Moles of each element:\n"
+                    "   • n(C) = 1,09 / 12 = 0,0908 mol (✓)\n"
+                    "   • n(H) = 0,18 / 1 = 0,18 mol (✓)\n"
+                    "   • n(O) = 0,73 / 16 = 0,0456 mol (✓)\n"
+                    "2. Divide by smallest mole value (0,0456):\n"
+                    "   • C : H : O = (0,0908 / 0,0456) : (0,18 / 0,0456) : (0,0456 / 0,0456) (✓)\n"
+                    "   • = 1,99 : 3,95 : 1 ≈ 2 : 4 : 1 (✓)\n"
+                    "3. Empirical formula: C₂H₄O (✓)"
+                ),
+                (
+                    3,
+                    "[Q5.3] The true molar mass of this compound is 88 g·mol⁻¹. Determine its molecular formula (enter e.g. C4H8O2).",
+                    "text",
+                    "c4h8o2",
+                    [
+                        "Calculate empirical formula mass: M(C₂H₄O) = 2(12) + 4(1) + 16 = 44 g·mol⁻¹.",
+                        "Multiplier n = 88 / 44 = 2 → multiply all subscripts in C₂H₄O by 2."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• M(C₂H₄O) = 2(12) + 4(1) + 16 = 44 g·mol⁻¹ (✓)\n"
+                    "• Multiplier = 88 / 44 = 2 (✓)\n"
+                    "• Molecular formula = 2 × (C₂H₄O) = C₄H₈O₂ (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "g10_chem_moles_2021",
+            "title": "Grade 10 Paper 2 (Q6 - 3 g Na₂CO₃ + HCl Effervescence & Oxygen Atoms [21 Marks])",
+            "image_url": "/static/papers/g10_chem_moles_2021.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q6.1] Balance the chemical equation: Na₂CO₃ + HCl → NaCl + CO₂ + H₂O (enter e.g. Na2CO3 + 2HCl -> 2NaCl + CO2 + H2O).",
+                    "text",
+                    "na2co3 + 2hcl -> 2nacl + co2 + h2o",
+                    [
+                        "There are 2 Na atoms on the left in Na₂CO₃, so put 2 in front of NaCl, then 2 in front of HCl.",
+                        "Na₂CO₃ + 2HCl → 2NaCl + CO₂ + H₂O."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Na₂CO₃ + 2HCl → 2NaCl + CO₂ + H₂O (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q6.2] Write the NAME and FORMULA of the substance that caused the effervescence (enter e.g. carbon dioxide, CO2).",
+                    "text",
+                    "carbon dioxide, co2",
+                    [
+                        "Effervescence (fizzing/bubbling) is caused by the gas produced.",
+                        "Carbon dioxide, CO₂."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Name: Carbon dioxide (✓)\n"
+                    "• Formula: CO₂ (✓)"
+                ),
+                (
+                    4,
+                    "[Q6.3.1 & Q6.3.2] From the equation, write the TWO covalent compounds (first) and the TWO ionic compounds (second) (enter the two covalent formulas separated by a comma, e.g. CO2, H2O).",
+                    "text",
+                    "co2, h2o",
+                    [
+                        "Non-metal + non-metal = covalent (CO₂ and H₂O); metal + non-metal/polyatomic = ionic (Na₂CO₃ and NaCl).",
+                        "Review both Q6.3.1 and Q6.3.2 plus the Q6.4 Lewis diagrams in the memo after submitting."
+                    ],
+                    "STEP-BY-STEP MEMO [Q6.3.1 (2) + Q6.3.2 (2) + Q6.4.1 (2) + Q6.4.2 (2) = 8 marks]:\n"
+                    "• [Q6.3.1 Two covalent compounds - 2 marks]: CO₂ and H₂O (or HCl) (✓✓)\n"
+                    "• [Q6.3.2 Two ionic compounds - 2 marks]: Na₂CO₃ and NaCl (✓✓)\n\n"
+                    "• [Q6.4.1 Lewis Diagram of CO₂ - 2 marks]: O=C=O with TWO shared electron pairs on each side of central C, and TWO lone pairs on each O atom. (✓✓)\n"
+                    "• [Q6.4.2 Lewis Diagram of H₂O - 2 marks]: Central O atom sharing ONE electron pair with each H atom (bent shape), plus TWO lone pairs on O. (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q6.5] Calculate the molar mass (in g·mol⁻¹) of Na₂CO₃ (Na = 23, C = 12, O = 16).",
+                    "numeric",
+                    "106",
+                    [
+                        "Add the atomic masses: M(Na₂CO₃) = 2(23) + 12 + 3(16).",
+                        "46 + 12 + 48 = 106 g·mol⁻¹."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• M(Na₂CO₃) = 2(23) + 12 + 3(16) (✓)\n"
+                    "• = 106 g·mol⁻¹ (✓)"
+                ),
+                (
+                    3,
+                    "[Q6.6] Calculate the number of moles in 3 g of Na₂CO₃ used (round to 3 decimal places).",
+                    "numeric",
+                    "0.028",
+                    [
+                        "Use n = m / M = 3 / 106.",
+                        "0,028 mol (0,0283 mol)."
+                    ],
+                    "STEP-BY-STEP MEMO [3 marks]:\n"
+                    "• n = m / M (✓)\n"
+                    "• n = 3 / 106 (✓)\n"
+                    "• n = 0,028 mol (0,0283 mol) (✓)"
+                ),
+                (
+                    4,
+                    "[Q6.7] Determine the number of OXYGEN atoms present in the 3 g of Na₂CO₃ used (enter in scientific notation like 5.11e22).",
+                    "numeric",
+                    "5.11e22",
+                    [
+                        "Each formula unit of Na₂CO₃ contains 3 oxygen atoms → n(O) = 3 × 0,0283 = 0,0849 mol.",
+                        "Multiply by Avogadro's number: N(O) = 0,0849 × (6,02 × 10²³) = 5,11 × 10²² oxygen atoms."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• Number of formula units of Na₂CO₃: N = n · NA = (0,0283)(6,02 × 10²³) = 1,704 × 10²² (✓✓)\n"
+                    "• Since 1 formula unit of Na₂CO₃ has 3 O atoms:\n"
+                    "  N(O) = 3 × (1,704 × 10²²) (✓)\n"
+                    "  N(O) = 5,11 × 10²² oxygen atoms (or 5,06 × 10²² if rounded to 0,028 mol) (✓)"
+                )
+            ]
+        },
+        {
+            "paper_id": "g10_chem_syringe_2023",
+            "title": "Grade 10 Paper 2 (Q7 - Mg + HCl Gas Syringe at STP [13 Marks])",
+            "image_url": "/static/papers/g10_chem_syringe_2023.png",
+            "youtube_url": "https://youtube.com",
+            "questions": [
+                (
+                    2,
+                    "[Q7.1] Define 'one mole' of a substance.",
+                    "text",
+                    "same number of particles as there are atoms in 12 g of carbon-12",
+                    [
+                        "Relate one mole to the number of particles in 12 g of carbon-12.",
+                        "Include 'same number of particles as there are atoms in 12 g of carbon-12'."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Definition: One mole is the amount of substance having the same number of particles as there are atoms in 12 g of carbon-12. (✓✓)"
+                ),
+                (
+                    2,
+                    "[Q7.2] Read the volume (in cm³) of H₂ gas collected in the syringe from the diagram.",
+                    "numeric",
+                    "120",
+                    [
+                        "Look at the scale on the gas syringe: each major division is 10 cm³ (50, 60, 70, 80, 90, 100, 110, 120).",
+                        "The plunger sits at 120 cm³ (accept 115–120 cm³)."
+                    ],
+                    "STEP-BY-STEP MEMO [2 marks]:\n"
+                    "• Volume = 120 cm³ (0,12 dm³) (✓✓)"
+                ),
+                (
+                    1,
+                    "[Q7.3] Write down ONE physical observation that indicates a chemical reaction is taking place in the flask.",
+                    "text",
+                    "bubbles",
+                    [
+                        "Look inside the conical flask on the magnesium ribbon.",
+                        "Gas bubbles / effervescence / fizzing (or magnesium ribbon dissolves/disappears, or syringe plunger moves out)."
+                    ],
+                    "STEP-BY-STEP MEMO [1 mark]:\n"
+                    "• Bubbles of gas (effervescence / fizzing) form on the magnesium ribbon (or the magnesium ribbon dissolves/gets smaller, or the syringe plunger moves outwards). (✓)"
+                ),
+                (
+                    4,
+                    "[Q7.4] Calculate the number of moles of hydrogen gas (H₂) formed at STP (V = 120 cm³ = 0,12 dm³, Vm = 22,4 dm³·mol⁻¹; enter in scientific notation like 5.36e-3).",
+                    "numeric",
+                    "5.36e-3",
+                    [
+                        "Convert 120 cm³ to dm³: V = 120 / 1 000 = 0,12 dm³.",
+                        "Use n = V / Vm = 0,12 / 22,4 = 5,36 × 10⁻³ mol (0,00536 mol)."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• Convert volume to dm³: V = 120 / 1 000 = 0,12 dm³ (✓)\n"
+                    "• n(H₂) = V / Vm = 0,12 / 22,4 (✓✓)\n"
+                    "• n(H₂) = 5,36 × 10⁻³ mol (0,0054 mol) (✓)"
+                ),
+                (
+                    4,
+                    "[Q7.5] Determine the mass (in g) of the magnesium ribbon used (M(Mg) = 24 g·mol⁻¹; round to 2 decimal places).",
+                    "numeric",
+                    "0.13",
+                    [
+                        "From Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g), mole ratio H₂ : Mg = 1 : 1 → n(Mg) = 5,36 × 10⁻³ mol.",
+                        "m(Mg) = n × M = (5,36 × 10⁻³)(24) = 0,13 g."
+                    ],
+                    "STEP-BY-STEP MEMO [4 marks]:\n"
+                    "• Mole ratio H₂ : Mg = 1 : 1 → n(Mg) = 5,36 × 10⁻³ mol (✓)\n"
+                    "• m(Mg) = n · M = (5,36 × 10⁻³)(24) (✓✓)\n"
+                    "• m(Mg) = 0,13 g (0,129 g) (✓)"
+                )
+            ]
         }
-    ]
+
+    ],
+
 }
 
 PAST_PAPERS_G10 = {
