@@ -84,7 +84,7 @@ EXAM_PAPERS_MATH_G9 = {
         {
             "paper_id": "g9_math_p1_2023_q3",
             "title": "Grade 9 Paper 1 (2023 Q3 - Multiplicative Inverse & Integers [8 Marks])",
-            "image_url": "/static/papers/g9_math_p1_2023_q3.png",
+            "image_url": "",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (1, "[Q3.1] What is the multiplicative inverse of -24? (Enter as a fraction, e.g. -1/24).", "text",
@@ -107,7 +107,7 @@ EXAM_PAPERS_MATH_G9 = {
         {
             "paper_id": "g9_math_p1_2023_q4",
             "title": "Grade 9 Paper 1 (2023 Q4 - Exponents & Error Correction [7 Marks])",
-            "image_url": "/static/papers/g9_math_p1_2023_q4.png",
+            "image_url": "",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (1,
@@ -126,40 +126,6 @@ EXAM_PAPERS_MATH_G9 = {
             ],
         },
 
-        {
-            "paper_id": "g9_math_num_2023",
-            "title": "Grade 9 Paper 1 (Q1 - Integers, Scientific Notation & Exponent Laws [15 Marks])",
-            "image_url": "/static/papers/g9_math_num_2023.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q1.1] Calculate without a calculator: (-4)² - ∛(-27) + (-12) ÷ 3.", "numeric", "15",
-                 ["(-4)² = 16, ∛(-27) = -3, and (-12) ÷ 3 = -4.", "16 - (-3) + (-4) = 15."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• (-4)² = 16, ∛(-27) = -3, (-12) ÷ 3 = -4 (✓✓)\n• 16 + 3 - 4 = 15 (✓)"),
-                (3, "[Q1.2] Simplify: (3x²y³)² / (9x³y⁴) (enter e.g. x*y^2).", "algebraic", "x*y**2",
-                 ["Expand numerator: (3x²y³)² = 9x⁴y⁶.", "Divide: (9/9)x^(4-3)y^(6-4) = xy²."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• Numerator = 9x⁴y⁶ (✓)\n• = xy² (✓✓)"),
-                (3, "[Q1.3] Calculate: (2 × 10⁴) × (4,5 × 10⁻²) as a standard number.", "numeric", "900",
-                 ["2 × 4,5 = 9 and 10^(4 - 2) = 10².", "9 × 100 = 900."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 9 × 10² = 900 (✓✓✓)"),
-                (3, "[Q1.4] R4 000 is invested at 8% p.a. compound interest for 3 years. Calculate the final amount (in Rands, round to 2 decimal places).", "numeric", "5038.85",
-                 ["Use A = P(1 + i)ⁿ = 4 000(1,08)³.", "4 000 × 1,259712 = R5 038,85."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• A = 4 000(1 + 0,08)³ = R5 038,85 (✓✓✓)"),
-            ],
-        },
-        {
-            "paper_id": "g9_math_num_2022",
-            "title": "Grade 9 Paper 1 (Q1 - Ratio & Negative Exponents [14 Marks])",
-            "image_url": "/static/papers/g9_math_num_2022.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q1.1] Divide R720 in the ratio 3 : 5. Enter the LARGER share (in Rands).", "numeric", "450",
-                 ["Total parts = 3 + 5 = 8.", "(5 / 8) × 720 = R450."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• (5/8) × 720 = R450 (✓✓✓)"),
-                (3, "[Q1.2] Simplify with positive exponents: (2a⁻³b²)⁻² (enter e.g. a^6/(4*b^4)).", "algebraic", "a**6/(4*b**4)",
-                 ["2⁻² · a⁶ · b⁻⁴.", "a⁶ / (4b⁴)."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 2⁻² · a⁶ · b⁻⁴ = a⁶ / (4b⁴) (✓✓✓)"),
-            ],
-        },
     ],
     "2. Numeric & Geometric Patterns": [
         {
@@ -194,43 +160,12 @@ EXAM_PAPERS_MATH_G9 = {
             ],
         },
 
-        {
-            "paper_id": "g9_math_pat_2023",
-            "title": "Grade 9 Paper 1 (Q2 - Linear & Geometric Patterns [10 Marks])",
-            "image_url": "/static/papers/g9_math_pat_2023.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q2.1] Determine the general term Tn of the sequence: 7 ; 12 ; 17 ; 22 ; ... (enter e.g. 5n + 2).", "text", "5n + 2",
-                 ["a = 7, d = 5.", "Tn = 7 + (n - 1)(5) = 5n + 2."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• Tn = 5n + 2 (✓✓✓)"),
-                (3, "[Q2.2] Which term in the sequence 7 ; 12 ; 17 ; 22 ; ... has a value of 152?", "numeric", "30",
-                 ["5n + 2 = 152.", "5n = 150 → n = 30."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 5n + 2 = 152 → n = 30 (✓✓✓)"),
-                (2, "[Q2.3] Write down the 5th term of the geometric sequence: 3 ; 6 ; 12 ; 24 ; ...", "numeric", "48",
-                 ["Multiply by 2 each step.", "24 × 2 = 48."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• T₅ = 24 × 2 = 48 (✓✓)"),
-            ],
-        },
-        {
-            "paper_id": "g9_math_pat_2022",
-            "title": "Grade 9 Paper 1 (Q2 - Matchstick Houses & Square Numbers [11 Marks])",
-            "image_url": "/static/papers/g9_math_pat_2022.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q2.1] A matchstick pattern uses 6, 11, 16, 21 matches for Figures 1 to 4. How many matches are needed for Figure 12?", "numeric", "61",
-                 ["Tn = 5n + 1.", "5(12) + 1 = 61."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• T₁₂ = 5(12) + 1 = 61 (✓✓✓)"),
-                (3, "[Q2.2] Write down the 6th term of the square-number pattern: 1 ; 4 ; 9 ; 16 ; 25 ; ...", "numeric", "36",
-                 ["Tn = n².", "6² = 36."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• T₆ = 6² = 36 (✓✓✓)"),
-            ],
-        },
     ],
     "3. Algebraic Expressions": [
         {
             "paper_id": "g9_math_p1_2023_q6",
             "title": "Grade 9 Paper 1 (2023 Q6 - Properties, Factorisation, Substitution & Simplifying [11 Marks])",
-            "image_url": "/static/papers/g9_math_p1_2023_q6.png",
+            "image_url": "",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (1,
@@ -261,46 +196,12 @@ EXAM_PAPERS_MATH_G9 = {
             ],
         },
 
-
-        {
-            "paper_id": "g9_math_alg_2023",
-            "title": "Grade 9 Paper 1 (Q3 - Products, Factorisation & Algebraic Fractions [16 Marks])",
-            "image_url": "/static/papers/g9_math_alg_2023.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q3.1] Expand and simplify: (2x - 3)² - (x + 4)(x - 4) (enter e.g. 3x^2 - 12x + 25).", "algebraic",
-                 "3*x**2 - 12*x + 25",
-                 ["(2x - 3)² = 4x² - 12x + 9 and (x + 4)(x - 4) = x² - 16.",
-                  "4x² - 12x + 9 - (x² - 16) = 3x² - 12x + 25."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• (4x² - 12x + 9) - (x² - 16) = 3x² - 12x + 25 (✓✓✓)"),
-                (3, "[Q3.2] Factorise completely: 3x² - 75 (enter e.g. 3(x-5)(x+5)).", "text", "3(x-5)(x+5)",
-                 ["Take out HCF = 3: 3(x² - 25).", "Difference of two squares: 3(x - 5)(x + 5)."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 3(x² - 25) = 3(x - 5)(x + 5) (✓✓✓)"),
-                (3, "[Q3.3] Simplify: (x² - 9) / (x + 3) (enter e.g. x - 3).", "algebraic", "x - 3",
-                 ["Factorise numerator: (x - 3)(x + 3).", "Cancel (x + 3) → x - 3."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• [(x - 3)(x + 3)] / (x + 3) = x - 3 (✓✓✓)"),
-            ],
-        },
-        {
-            "paper_id": "g9_math_alg_2022",
-            "title": "Grade 9 Paper 1 (Q3 - Trinomial Factorisation & Division [14 Marks])",
-            "image_url": "/static/papers/g9_math_alg_2022.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q3.1] Factorise completely: 2x² + 10x - 28 (enter e.g. 2(x+7)(x-2)).", "text", "2(x+7)(x-2)",
-                 ["Take out HCF = 2: 2(x² + 5x - 14).", "2(x + 7)(x - 2)."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 2(x² + 5x - 14) = 2(x + 7)(x - 2) (✓✓✓)"),
-                (3, "[Q3.2] Simplify: (6x³ - 9x²) / (3x²) (enter e.g. 2x - 3).", "algebraic", "2*x - 3",
-                 ["Divide each term in the numerator by 3x².", "2x - 3."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 3x²(2x - 3) / (3x²) = 2x - 3 (✓✓✓)"),
-            ],
-        },
     ],
     "4. Algebraic Equations": [
         {
             "paper_id": "g9_math_p1_2023_q7",
             "title": "Grade 9 Paper 1 (2023 Q7 - Word Equation, Step Check & Solving Equations [7 Marks])",
-            "image_url": "/static/papers/g9_math_p1_2023_q7.png",
+            "image_url": "",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (1,
@@ -326,40 +227,6 @@ EXAM_PAPERS_MATH_G9 = {
             ],
         },
 
-        {
-            "paper_id": "g9_math_eq_2023",
-            "title": "Grade 9 Paper 1 (Q4 - Linear, Fractional & Quadratic Equations [14 Marks])",
-            "image_url": "/static/papers/g9_math_eq_2023.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q4.1] Solve for x: (2x - 1)/3 - (x + 2)/2 = 1.", "numeric", "14",
-                 ["Multiply through by LCD = 6: 2(2x - 1) - 3(x + 2) = 6.",
-                  "4x - 2 - 3x - 6 = 6 → x - 8 = 6 → x = 14."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 2(2x - 1) - 3(x + 2) = 6 → x - 8 = 6 → x = 14 (✓✓✓)"),
-                (3, "[Q4.2] Solve for x: x² - 3x - 10 = 0 (enter both roots separated by a comma, e.g. 5, -2).", "text",
-                 "5, -2",
-                 ["(x - 5)(x + 2) = 0.", "x = 5 or x = -2."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• (x - 5)(x + 2) = 0 → x = 5 or x = -2 (✓✓✓)"),
-                (3, "[Q4.3] Solve for x: 3^(2x - 1) = 27.", "numeric", "2",
-                 ["Write 27 = 3³.", "2x - 1 = 3 → 2x = 4 → x = 2."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 3^(2x - 1) = 3³ → x = 2 (✓✓✓)"),
-            ],
-        },
-        {
-            "paper_id": "g9_math_eq_2022",
-            "title": "Grade 9 Paper 1 (Q4 - Word Problems & Exponential Equations [12 Marks])",
-            "image_url": "/static/papers/g9_math_eq_2022.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q4.1] Sipho is 4 years older than his sister. The sum of their ages is 28. How old is Sipho?",
-                 "numeric", "16",
-                 ["x + (x + 4) = 28 → 2x = 24 → x = 12.", "Sipho = 12 + 4 = 16."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 2x + 4 = 28 → x = 12 → Sipho = 16 (✓✓✓)"),
-                (3, "[Q4.2] Solve for x: 5ˣ · 5² = 125.", "numeric", "1",
-                 ["5^(x + 2) = 5³.", "x + 2 = 3 → x = 1."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 5^(x + 2) = 5³ → x = 1 (✓✓✓)"),
-            ],
-        },
     ],
     "5. Functions & Graphs (Linear)": [
         {
@@ -393,38 +260,6 @@ EXAM_PAPERS_MATH_G9 = {
             ],
         },
 
-        {
-            "paper_id": "g9_math_func_2023",
-            "title": "Grade 9 Paper 1 (Q5 - Straight Line Graphs & Equations [11 Marks])",
-            "image_url": "/static/papers/g9_math_func_2023.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3,
-                 "[Q5.1] Determine the equation of the straight line with gradient m = -2 passing through (3 ; 1) (enter e.g. y = -2x + 7).",
-                 "text", "y = -2x + 7",
-                 ["Substitute m = -2 and (3 ; 1) into y = mx + c: 1 = -2(3) + c.", "1 = -6 + c → c = 7 → y = -2x + 7."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 1 = -2(3) + c → c = 7 → y = -2x + 7 (✓✓✓)"),
-                (2, "[Q5.2] Write down the gradient of a line parallel to 3y - 6x = 9.", "numeric", "2",
-                 ["Rewrite in y = mx + c form: 3y = 6x + 9 → y = 2x + 3.",
-                  "Parallel lines have equal gradients: m = 2."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• y = 2x + 3 → m = 2 (✓✓)"),
-            ],
-        },
-        {
-            "paper_id": "g9_math_func_2022",
-            "title": "Grade 9 Paper 1 (Q5 - Intercepts & Point of Intersection [10 Marks])",
-            "image_url": "/static/papers/g9_math_func_2022.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q5.1] Find the x-coordinate where the lines y = 2x + 1 and y = -x + 10 intersect.", "numeric",
-                 "3",
-                 ["Equate the two equations: 2x + 1 = -x + 10.", "3x = 9 → x = 3."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 2x + 1 = -x + 10 → 3x = 9 → x = 3 (✓✓✓)"),
-                (2, "[Q5.2] Does the point (2 ; 5) lie on the line y = 3x - 1? Answer YES or NO.", "text", "yes",
-                 ["Substitute x = 2 into y = 3x - 1: 3(2) - 1 = 5.", "Yes, LHS = RHS = 5."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• y = 3(2) - 1 = 5 → YES (✓✓)"),
-            ],
-        },
     ],
     # ==================== MATHEMATICS (PAPER 2) ====================
     "6. Geometry of Straight Lines & 2D Shapes": [
@@ -485,41 +320,7 @@ EXAM_PAPERS_MATH_G9 = {
             ],
         },
 
-        {
-            "paper_id": "g9_math_geom_2023",
-            "title": "Grade 9 Paper 2 (Q1 & Q2 - Parallel Lines, Triangles & Congruence [16 Marks])",
-            "image_url": "/static/papers/g9_math_geom_2023.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3,
-                 "[Q1.1] In isosceles ΔPQR, PQ = PR and vertex angle ∠P = 44°. Calculate the size of base angle ∠Q (in degrees).",
-                 "numeric", "68",
-                 ["Base angles opposite equal sides are equal: ∠Q = ∠R.", "∠Q = (180° - 44°) / 2 = 68°."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• ∠Q = (180° - 44°) / 2 = 68° (✓✓✓)"),
-                (3,
-                 "[Q2.1] Two triangles ΔABC and ΔDEF have AB = DE, BC = EF, and included angle ∠B = ∠E. State the case of congruence (e.g. SAS).",
-                 "text", "sas",
-                 ["Two pairs of sides and the angle between them are equal.", "SAS (Side-Angle-Side)."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• ΔABC ≡ ΔDEF (SAS) (✓✓✓)"),
-            ],
-        },
-        {
-            "paper_id": "g9_math_geom_2022",
-            "title": "Grade 9 Paper 2 (Q1 & Q2 - Similarity & Quadrilaterals [14 Marks])",
-            "image_url": "/static/papers/g9_math_geom_2022.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3,
-                 "[Q1.1] ΔABC ||| ΔDEF (similar). If AB = 4 cm, DE = 10 cm, and BC = 6 cm, calculate the length of EF (in cm).",
-                 "numeric", "15",
-                 ["AB / DE = BC / EF → 4 / 10 = 6 / EF.", "EF = (6 × 10) / 4 = 15 cm."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• 4 / 10 = 6 / EF → EF = 15 cm (✓✓✓)"),
-                (2, "[Q2.1] In rhombus ABCD, ∠A = 70°. Calculate the size of adjacent angle ∠B (in degrees).",
-                 "numeric", "110",
-                 ["Co-interior angles between parallel sides sum to 180°.", "180° - 70° = 110°."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• ∠B = 180° - 70° = 110° (✓✓)"),
-            ],
-        },
+
         {
             "paper_id": "g9_math_p2_2023_q2b",
             "title": "Grade 9 Paper 2 (Exemplar Q2.2.2 & Q2.3 - Parallel Lines QWR || SZAT [8 Marks])",
@@ -682,40 +483,13 @@ EXAM_PAPERS_MATH_G9 = {
             ],
         },
 
-        {
-            "paper_id": "g9_math_meas_2023",
-            "title": "Grade 9 Paper 2 (Q3 - Pythagoras & Cylinder Volume/Surface Area [12 Marks])",
-            "image_url": "/static/papers/g9_math_meas_2023.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q3.1] A ladder of length 10 m leans against a vertical wall with its foot 6 m from the wall. How high up the wall (in m) does the ladder reach?", "numeric", "8",
-                 ["Use Pythagoras: h² + 6² = 10².", "h² = 100 - 36 = 64 → h = 8 m."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• h² = 10² - 6² = 64 → h = 8 m (✓✓✓)"),
-                (4, "[Q3.2] Calculate the volume (in cm³) of a cylinder with radius r = 7 cm and height h = 10 cm (use π = 3,14; round to 2 decimal places).", "numeric", "1538.6",
-                 ["Use V = π · r² · h = 3,14 × 7² × 10.", "3,14 × 49 × 10 = 1 538,6 cm³."],
-                 "STEP-BY-STEP MEMO [4 marks]:\n• V = 3,14 × 7² × 10 = 1 538,6 cm³ (✓✓✓✓)"),
-            ],
-        },
-        {
-            "paper_id": "g9_math_meas_2022",
-            "title": "Grade 9 Paper 2 (Q3 - Circle Area & Cube Scaling [11 Marks])",
-            "image_url": "/static/papers/g9_math_meas_2022.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q3.1] A circle has a diameter of 14 cm. Calculate its area (in cm²) using π = 22/7.", "numeric", "154",
-                 ["Radius r = 14 / 2 = 7 cm.", "A = (22/7) × 7² = 22 × 7 = 154 cm²."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• A = (22/7) × 49 = 154 cm² (✓✓✓)"),
-                (3, "[Q3.2] If all dimensions of a cube are doubled, by what factor does its volume increase?", "numeric", "8",
-                 ["V_new = (2s)³ = 8s³.", "Volume increases by a factor of 8."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• (2s)³ / s³ = 8 (✓✓✓)"),
-            ],
-        },
+
     ],
     "8. Data Handling & Probability": [
         {
             "paper_id": "g9_math_stat_2023",
             "title": "Grade 9 Paper 2 (Q4 - Measures of Central Tendency & Probability [10 Marks])",
-            "image_url": "/static/papers/g9_math_stat_2023.png",
+            "image_url": "",
             "youtube_url": "https://youtube.com",
             "questions": [
                 (3, "[Q4.1] Determine the median of the test scores: 42 ; 68 ; 55 ; 71 ; 49 ; 60.", "numeric", "57.5",
@@ -726,20 +500,7 @@ EXAM_PAPERS_MATH_G9 = {
                  "STEP-BY-STEP MEMO [3 marks]:\n• P(blue) = 5 / 10 = 0,5 (✓✓✓)"),
             ],
         },
-        {
-            "paper_id": "g9_math_stat_2022",
-            "title": "Grade 9 Paper 2 (Q4 - Compound Events & Mean [9 Marks])",
-            "image_url": "/static/papers/g9_math_stat_2022.png",
-            "youtube_url": "https://youtube.com",
-            "questions": [
-                (3, "[Q4.1] Two fair coins are tossed together. What is the probability of getting TWO Heads (HH)? (Enter as a decimal, e.g. 0.25).", "numeric", "0.25",
-                 ["Sample space: {HH, HT, TH, TT}.", "P(HH) = 1 / 4 = 0,25."],
-                 "STEP-BY-STEP MEMO [3 marks]:\n• P(HH) = 1/4 = 0,25 (✓✓✓)"),
-                (2, "[Q4.2] The mean of 4 numbers is 15. If a 5th number, 25, is added, calculate the new mean.", "numeric", "17",
-                 ["Sum = 4 × 15 + 25 = 85.", "85 / 5 = 17."],
-                 "STEP-BY-STEP MEMO [2 marks]:\n• 85 / 5 = 17 (✓✓)"),
-            ],
-        },
+
     ],
 }
 
