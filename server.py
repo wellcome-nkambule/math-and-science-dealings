@@ -15,6 +15,11 @@ from syllabus_g11 import TOPIC_VIDEOS
 from syllabus_g10 import TOPIC_VIDEOS_G10, TOPICS_DATA_G10
 from past_papers_g10 import PAST_PAPERS_G10, EXAM_PAPERS_G10
 from past_papers_g10_math import PAST_PAPERS_MATH_G10, EXAM_PAPERS_MATH_G10
+from syllabus_g9 import TOPIC_VIDEOS_G9, TOPICS_DATA_G9
+from past_papers_g9_math import PAST_PAPERS_MATH_G9, EXAM_PAPERS_MATH_G9
+from syllabus_g8 import TOPIC_VIDEOS_G8, TOPICS_DATA_G8
+from past_papers_g8_math import PAST_PAPERS_MATH_G8, EXAM_PAPERS_MATH_G8
+
 
 PAST_PAPERS_G11.update(PAST_PAPERS_MATH_G11)
 EXAM_PAPERS_P1.update(EXAM_PAPERS_MATH_G11)
@@ -402,6 +407,10 @@ def seed_sample_questions():
         ]
         topics_data.extend(TOPICS_DATA_G10)
 
+        topics_data.extend(TOPICS_DATA_G9)
+        topics_data.extend(TOPICS_DATA_G8)
+
+
         valid_topics_by_grade = {}
         for grade, subj, tname, _, _ in topics_data:
             valid_topics_by_grade.setdefault(grade, set()).add((subj, tname))
@@ -416,8 +425,10 @@ def seed_sample_questions():
                     db.delete(old_t)
 
         for grade, subj, tname, notes, questions in topics_data:
-            video_map = TOPIC_VIDEOS_G10 if grade == 10 else TOPIC_VIDEOS
-            papers_map = PAST_PAPERS_G10 if grade == 10 else PAST_PAPERS_G11
+            video_map = {11: TOPIC_VIDEOS, 10: TOPIC_VIDEOS_G10, 9: TOPIC_VIDEOS_G9, 8: TOPIC_VIDEOS_G8}.get(grade, {})
+            papers_map = {11: PAST_PAPERS_G11, 10: PAST_PAPERS_G10, 9: PAST_PAPERS_MATH_G9, 8: PAST_PAPERS_MATH_G8}.get(
+                grade, {})
+
             video_url = video_map.get(tname, "")
 
             topic = db.query(Topic).filter(Topic.grade == grade, Topic.subject == subj, Topic.name == tname).first()
@@ -569,7 +580,13 @@ def login_or_register(payload: StudentLogin, db: Session = Depends(get_db)):
 
 @app.get("/exam-papers/{grade}")
 def get_exam_papers_by_grade(grade: int, db: Session = Depends(get_db)):
-    source_papers = EXAM_PAPERS_G10 if grade == 10 else EXAM_PAPERS_P1
+    source_papers = {
+        11: EXAM_PAPERS_P1,
+        10: EXAM_PAPERS_G10,
+        9: EXAM_PAPERS_MATH_G9,
+        8: EXAM_PAPERS_MATH_G8,
+    }.get(grade, {})
+
     structured = {}
     for topic_name, papers in source_papers.items():
         topic = db.query(Topic).filter(Topic.grade == grade, Topic.name == topic_name).first()
