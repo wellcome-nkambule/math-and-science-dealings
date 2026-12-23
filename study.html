@@ -876,15 +876,22 @@
       const paper = p1PapersData[topicName].papers[idx];
       document.getElementById('activePaperArea').style.display = 'block';
 
+           const imgWrap = document.getElementById('paperImgContainer');
       const imgEl = document.getElementById('paperImg');
       const fallbackEl = document.getElementById('imgFallbackNote');
-      imgEl.style.display = 'inline-block';
-      imgEl.src = paper.image_url;
-      fallbackEl.textContent = 'Tap diagram to zoom full screen';
-      imgEl.onerror = () => {
-        imgEl.style.display = 'none';
-        fallbackEl.textContent = `📷 Question Paper Image Slot (${paper.image_url}) — Read sub-questions below:`;
-      };
+
+      if (!paper.image_url) {
+        imgWrap.style.display = 'none';
+      } else {
+        imgWrap.style.display = 'block';
+        imgEl.style.display = 'inline-block';
+        imgEl.src = paper.image_url;
+        fallbackEl.textContent = 'Tap diagram to zoom full screen';
+        imgEl.onerror = () => {
+          imgWrap.style.display = 'none';
+        };
+      }
+
 
       const subContainer = document.getElementById('examSubQuestions');
       subContainer.innerHTML = '';
