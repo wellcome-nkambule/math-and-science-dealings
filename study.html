@@ -654,6 +654,15 @@
       const data = await res.json();
       studentId = data.student_id;
       studentGrade = grade;
+            studentId = data.student_id;
+      studentGrade = grade;
+
+      const isMathOnly = (grade === 8 || grade === 9);
+      document.getElementById('tabExamP1').style.display = isMathOnly ? 'none' : 'inline-block';
+      document.getElementById('tabExamP2').style.display = isMathOnly ? 'none' : 'inline-block';
+
+      document.getElementById('loginCard').style.display = 'none';
+
 
       document.getElementById('loginCard').style.display = 'none';
       document.getElementById('modeSwitcher').style.display = 'flex';
